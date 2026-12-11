@@ -787,8 +787,7 @@ const newsSeg = j => ep.segments.findIndex(s => s.kind === "news" && s.index ===
 // while it plays it plays on from there; while it is stopped it only moves there, so the show reads like an article too
 function jumpTo(i) {
   const s = ep?.segments[i]; if (!s) return;
-  const go = () => { audio.currentTime = s.start; };
-  if (audio.readyState >= 1) go(); else audio.addEventListener("loadedmetadata", go, { once: true });
+  whenReady(() => { audio.currentTime = s.start; });
   $("cover").hidden = true;
 }
 document.addEventListener("click", e => {
@@ -991,12 +990,23 @@ try { const s = JSON.parse(localStorage.getItem(SOUND_KEY) || "null"); if (s) { 
 showSound();
 
 // ---------- episodes ----------
+// episodes picked one after another load at the same time and can arrive out of order: only the last one picked is
+// shown, and a seek waiting for an earlier episode's voice is dropped instead of moving the one now loaded
+let loadSeq = 0;
+function whenReady(fn) {
+  const seq = loadSeq, go = () => { if (seq === loadSeq) fn(); };
+  if (audio.readyState >= 1) go(); else audio.addEventListener("loadedmetadata", go, { once: true });
+}
+// resolves true when this episode is the one now shown, false when a later pick took its place
 async function load(date, lang = LANG, at = 0) {
+  const seq = ++loadSeq;
   const entry = EPS.find(e => e.date === date), langs = langsOf(entry);
   const L = langs.length ? (langs.includes(lang) ? lang : langs[0]) : null;
   const name = L ? `${date}-${L}` : date;
   savePos(true);   // the episode being left: where it stopped
-  ep = await (await fetch(`episodes/${name}.json`, { cache: "no-store" })).json();
+  const next = await (await fetch(`episodes/${name}.json`, { cache: "no-store" })).json();
+  if (seq !== loadSeq) return false;
+  ep = next;
   setLang(L || ep.lang || STATION.language || LANG);
   // speech intervals; short pauses inside a part count as speaking, so her mouth does not flicker shut
   speech = [];
@@ -1033,8 +1043,7 @@ async function load(date, lang = LANG, at = 0) {
   document.querySelectorAll("#eps a").forEach(a => a.classList.toggle("cur", a.dataset.date === date));
   $("loading").textContent = "";
   // switching the language keeps the place in the show: the same part, from its start
-  if (at > 0 && ep.segments[at]) { const go = () => { audio.currentTime = ep.segments[at].start; };
-    if (audio.readyState >= 1) go(); else audio.addEventListener("loadedmetadata", go, { once: true }); $("cover").hidden = true; }
+  if (at > 0 && ep.segments[at]) { const s = ep.segments[at]; whenReady(() => { audio.currentTime = s.start; }); $("cover").hidden = true; }
   else {
     $("cover").hidden = false;
     // stopped partway last time: the play button goes on from there
@@ -1042,8 +1051,7 @@ async function load(date, lang = LANG, at = 0) {
     $("resume").hidden = !(back > 3 && back < ep.seconds - 3);
     if (!$("resume").hidden) {
       $("resume").querySelector("span").textContent = tr("resumeAt")(mmss(back)); $("from0").textContent = tr("from0");
-      const go = () => { audio.currentTime = back; };
-      if (audio.readyState >= 1) go(); else audio.addEventListener("loadedmetadata", go, { once: true });
+      whenReady(() => { audio.currentTime = back; });
     }
   }
   if (at > 0) $("resume").hidden = true;
@@ -1053,6 +1061,7 @@ async function load(date, lang = LANG, at = 0) {
   SHARE = new URL(`share/${name}.html`, location.href).href;
   $("share").hidden = true;
   fetch(SHARE, { method: "HEAD", cache: "no-store" }).then(r => { if (r.ok && SHARE.includes(name)) $("share").hidden = false; }).catch(() => {});
+  return true;
 }
 // share: a small menu - the phone's share sheet (where there is one), copy the link, copy the code to embed the player
 let SHARE = "";
@@ -1142,7 +1151,7 @@ $("langsw").onclick = e => {
   const b = e.target.closest("[data-lang]"); if (!b || b.dataset.lang === LANG || !ep) return;
   const t = audio.currentTime, at = t > 0 ? Math.max(0, ep.segments.findIndex(x => t >= x.start && t < x.end)) : 0;
   const playing = !audio.paused;
-  audio.pause(); load(ep.date, b.dataset.lang, at).then(() => { if (playing) audio.play().catch(() => {}); });
+  audio.pause(); load(ep.date, b.dataset.lang, at).then(shown => { if (shown && playing) audio.play().catch(() => {}); });
 };
 // ---------- today's weather (station.json "weather": true) ----------
 // where: a city guessed from the browser's time zone, until the viewer picks a city or their own area from the list
