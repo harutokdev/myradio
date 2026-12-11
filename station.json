@@ -4,8 +4,8 @@
  "description": "電子工作・3Dプリンター・AI の、きのうの気になるニュースを、毎朝 90 秒で。",
  "tagline": "AI・3D 朝のニュース",
  "logo": "logo.svg",
- "url": "https://monoradio102.github.io/myradio/",
- "repo": "https://github.com/monoradio102/myradio",
+ "url": "https://harutokdev.github.io/myradio/",
+ "repo": "https://github.com/harutokdev/myradio",
  "language": "ja",
  "languages": [
   "ja",
@@ -36,14 +36,6 @@
   "keep_days": 30
  },
  "weather": true,
- "comments": {
-  "giscus": {
-   "repo": "monoradio102/myradio",
-   "repoId": "R_kgDOVjfh2A",
-   "category": "Comments",
-   "categoryId": "DIC_kwDOVjfh2M4DKdQF"
-  }
- },
  "i18n": {
   "en": {
    "name": "Mono Radio",
