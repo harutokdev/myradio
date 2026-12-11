@@ -559,7 +559,8 @@ new ResizeObserver(([e]) => { $("stage").style.transform = `scale(${e.contentRec
 //   "clips"   short talking clips that start and end in the still's pose (idle), so they chain without a jump
 //   "sprites" a base image with small mouth / eye images laid on it, drawn through WebGL: a depth map turns the head a
 //             little toward the pointer, the body breathes and the back hair sways (a pseudo Live2D)
-let CHAR = { type: "clips", idle: "idle.webp", talk: [], background: "#161a26" };
+const DEFAULT_BG = "#161a26";
+let CHAR = { type: "clips", idle: "idle.webp", talk: [], background: DEFAULT_BG };
 const charUrl = f => `character/${f}`;
 const vids = [$("va"), $("vb")];
 let active = 0, talking = false, lastUnit = "";
@@ -620,6 +621,12 @@ void main() {
 // an image of the character; one retry, since a busy server can drop one of the many small requests
 const loadImg = (src, tries = 2) => new Promise((ok, ng) => { const i = new Image(); i.onload = () => ok(i); i.onerror = ng; i.src = charUrl(src); })
   .catch(e => tries > 1 ? loadImg(src, tries - 1) : Promise.reject(e));
+// any CSS colour ("#161a26", "#fff", "white", "rgb(…)") as 0-1 red, green, blue; one the browser does not know is the default
+function colorRGB(color) {
+  const c = Object.assign(document.createElement("canvas"), { width: 1, height: 1 }).getContext("2d");
+  c.fillStyle = DEFAULT_BG; c.fillStyle = String(color); c.fillRect(0, 0, 1, 1);
+  return [...c.getImageData(0, 0, 1, 1).data.slice(0, 3)].map(x => x / 255);
+}
 async function initSprites() {
   const [w, h] = CHAR.size;
   SP.base = await loadImg(CHAR.base);
@@ -649,8 +656,7 @@ async function initSprites() {
     SP.colTex = tex(0, null); SP.depTex = tex(1, SP.depth);
     gl.uniform1i(gl.getUniformLocation(pr, "col"), 0); gl.uniform1i(gl.getUniformLocation(pr, "dep"), 1);
     gl.uniform1f(gl.getUniformLocation(pr, "hasDep"), SP.depth ? 1 : 0);
-    const bg = CHAR.background.match(/\w\w/g).map(x => parseInt(x, 16) / 255);
-    gl.uniform3f(gl.getUniformLocation(pr, "bg"), ...bg);
+    gl.uniform3f(gl.getUniformLocation(pr, "bg"), ...colorRGB(CHAR.background));
     SP.u = { look: gl.getUniformLocation(pr, "look"), t: gl.getUniformLocation(pr, "t") };
   }
   SP.ready = true;
@@ -879,13 +885,19 @@ requestAnimationFrame(tick);
 
 // ---------- controls ----------
 let seeking = false;
-function toggle() { audio.paused ? audio.play() : audio.pause(); }
+// a voice that cannot play is told on screen by the "error" handler below; the refused play() needs no more
+const playVoice = () => audio.play().catch(() => {});
+function toggle() { audio.paused ? playVoice() : audio.pause(); }
 $("cover").querySelector(".play").onclick = toggle; $("pp").onclick = toggle;
 audio.addEventListener("play", () => { $("cover").hidden = true; $("resume").hidden = true; $("frame").classList.add("playing"); $("ppIcon").innerHTML = PAUSE; });
 audio.addEventListener("pause", () => { $("frame").classList.remove("playing"); $("ppIcon").innerHTML = PLAY; });
 audio.addEventListener("ended", () => { $("cover").hidden = false; });
 // audio is kept for a while only (the script stays): tell the viewer instead of failing silently
-audio.addEventListener("error", () => { if (ep) $("loading").textContent = tr("expired"); });
+// a voice from another site that does not allow Web Audio (above, in load): a fresh page plays it without Web Audio
+audio.addEventListener("error", () => {
+  if (audio.crossOrigin && VOICE.ctx && ep) { location.reload(); return; }
+  if (ep) $("loading").textContent = tr("expired");
+});
 $("seek").addEventListener("input", () => { seeking = true; audio.currentTime = $("seek").value / 1000 * ep.seconds; });
 $("seek").addEventListener("change", () => { seeking = false; });
 // playback speed (kept in this browser); the browser keeps the voice's pitch
@@ -911,7 +923,7 @@ function savePos(force) {
 audio.addEventListener("timeupdate", () => { if (!audio.paused) savePos(); });
 audio.addEventListener("pause", () => { savePos(true); listEpisodes(); });
 audio.addEventListener("ended", () => { savePos(true); listEpisodes(); });
-$("from0").onclick = () => { audio.currentTime = 0; $("resume").hidden = true; audio.play(); };
+$("from0").onclick = () => { audio.currentTime = 0; $("resume").hidden = true; playVoice(); };
 // the lock screen, a headset's buttons, a car: previous / next go by topic
 function stepPart(d) {
   if (!ep) return;
@@ -1017,7 +1029,12 @@ async function load(date, lang = LANG, at = 0) {
   curPart = -1;
   // an episode can be remade under the same name: the made_at stamp keeps the browser from playing a cached older voice
   curName = name;
-  audio.src = (ep.audio || `audio/${name}.mp3`) + `?v=${encodeURIComponent(ep.made_at || "")}`;
+  const voice = new URL(ep.audio || `audio/${name}.mp3`, location.href);
+  voice.searchParams.set("v", ep.made_at || "");
+  // once a voice on this site has gone through Web Audio (for the mouth), this element plays through it for good, and a
+  // voice from another site is silent there unless that site allows it (CORS): ask for that; if it does not, see "error"
+  if (VOICE.ctx && voice.origin !== location.origin) audio.crossOrigin = "anonymous"; else audio.removeAttribute("crossorigin");
+  audio.src = voice.href;
   $("sdate").querySelector("span").textContent = dateFmt(date);
   $("langsw").hidden = langs.length < 2;
   $("langsw").innerHTML = langs.map(l => `<button data-lang="${l}" aria-pressed="${l === L}" title="${NAMES[l] || l}">${l.toUpperCase()}</button>`).join("");
@@ -1151,8 +1168,14 @@ $("langsw").onclick = e => {
   const b = e.target.closest("[data-lang]"); if (!b || b.dataset.lang === LANG || !ep) return;
   const t = audio.currentTime, at = t > 0 ? Math.max(0, ep.segments.findIndex(x => t >= x.start && t < x.end)) : 0;
   const playing = !audio.paused;
-  audio.pause(); load(ep.date, b.dataset.lang, at).then(shown => { if (shown && playing) audio.play().catch(() => {}); });
+  audio.pause(); load(ep.date, b.dataset.lang, at).then(shown => { if (shown && playing) playVoice(); });
 };
+// #<date>/<lang> typed into the address, or the browser's back / forward over it: open that episode
+window.addEventListener("hashchange", () => {
+  const [d, l] = location.hash.slice(1).split("/");
+  if (!EPS.some(e => e.date === d) || (ep && d === ep.date && (!l || l === LANG))) return;
+  audio.pause(); load(d, l || LANG);
+});
 // ---------- today's weather (station.json "weather": true) ----------
 // where: a city guessed from the browser's time zone, until the viewer picks a city or their own area from the list
 // (the browser asks for the location only then; the choice is kept in this browser). Forecast: Open-Meteo (no key; CC BY 4.0, credited)
