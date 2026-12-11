@@ -75,7 +75,8 @@
    ],
    "details": [
     "It uses a distributed architecture built to handle huge numbers of branches and simultaneous pushes.",
-    "OpenAI says it cut median push latency by about 80 percent in its own environment, and that agents such as Codex handled implementation and testing."
+    "OpenAI says it cut median push latency by about 80 percent in its own environment.",
+    "It says agents such as Codex handled implementation and testing."
    ],
    "lines": [
     {
@@ -152,7 +153,8 @@
    ],
    "details": [
     "You give instructions by chat or voice.",
-    "It works out where communication is possible and which routes to enter by, then presents action plans for walking, driving and drone units, and the village search shown publicly was a fictional simulation, though some testing is under way on four-wheeled and four-legged robots."
+    "It works out where communication is possible and which routes to enter by, then presents action plans for walking, driving and drone units.",
+    "The village search shown publicly was a fictional simulation, though some testing is under way on four-wheeled and four-legged robots."
    ],
    "lines": [
     {

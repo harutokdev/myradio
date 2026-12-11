@@ -30,7 +30,8 @@
    ],
    "details": [
     "The inference library libllama and its foundation, ggml, have both reached version 1.0.0.",
-    "The project has made clear that any breaking change to the public C API will come with a major version bump. It supports more than 150 model architectures and runs on macOS, Linux, Windows, mobile, and more."
+    "The project has made clear that any breaking change to the public C API will come with a major version bump.",
+    "It supports more than 150 model architectures and runs on macOS, Linux, Windows, mobile, and more."
    ],
    "lines": [
     {
@@ -65,7 +66,8 @@
    ],
    "details": [
     "A hands-on guide has been published for fine-tuning TRELLIS.2, which generates 3D models from images, using LoRA.",
-    "One experiment used 188 shoe 3D models to improve sole shapes, which are often inaccurate. Docker containers and scripts for preprocessing and training are provided, and the example uses an A100 80 gigabyte GPU."
+    "One experiment used 188 shoe 3D models to improve sole shapes, which are often inaccurate.",
+    "Docker containers and scripts for preprocessing and training are provided, and the example uses an A100 80 gigabyte GPU."
    ],
    "lines": [
     {
@@ -100,7 +102,8 @@
    ],
    "details": [
     "It supports AI tracking, background separation, and markerless scanning.",
-    "It combines thirty cross laser lines, a single laser for fine detail, and infrared scanning. It connects wirelessly to smartphones and tablets and runs for up to about two hours on battery."
+    "It combines thirty cross laser lines, a single laser for fine detail, and infrared scanning.",
+    "It connects wirelessly to smartphones and tablets and runs for up to about two hours on battery."
    ],
    "lines": [
     {
@@ -134,7 +137,8 @@
     "Supports 5 robot types"
    ],
    "details": [
-    "It converts BVH motion data using inverse kinematics, adapting it to a robot's body proportions and joint limits, and exports each frame's joint angles as CSV.",
+    "It converts BVH motion data using inverse kinematics, adapting it to a robot's body proportions and joint limits.",
+    "It exports each frame's joint angles as CSV.",
     "Version zero point two provides example configurations and sample motions for five robots, including the Unitree G1 and H2."
    ],
    "lines": [
@@ -166,7 +170,8 @@
    ],
    "details": [
     "You review the item, the total, and the payment card, then approve with biometrics or similar, and the purchase goes ahead.",
-    "The agent never receives your actual card details and uses a payment token instead. It launches first for ChatGPT Pro users in the US aged eighteen and over, and will roll out gradually through Dots."
+    "The agent never receives your actual card details and uses a payment token instead.",
+    "It launches first for ChatGPT Pro users in the US aged eighteen and over, and will roll out gradually through Dots."
    ],
    "lines": [
     {
