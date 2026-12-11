@@ -1,0 +1,90 @@
+# 原稿（inbox/<日付>-ja.json）が main に届いたら、声を付けて回を作り、GitHub Pages に放送する。
+# 声は VOICEVOX ENGINE（この中で動かす）。どの声かは station.json の "voice"（tools/voices.py）。
+# PC は要らない：原稿を書くエージェントが inbox/ に原稿を置くだけで、ここから先は全部 GitHub の中で動く。
+name: 回をつくって放送する
+
+on:
+  push:
+    branches: [main]
+    paths: ["inbox/*.json"]
+  workflow_dispatch:          # Actions の画面から手で動かすこともできる
+
+permissions:
+  contents: write             # 回を main に記録し、gh-pages を作り直す
+  pages: write                # 公開ページの作り直しを頼む
+
+concurrency:                  # 2 つの原稿が続けて届いても、順に 1 つずつ
+  group: make-episode
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      voicevox:
+        image: voicevox/voicevox_engine:cpu-latest
+        ports: ["50021:50021"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 道具を入れる（音声の変換、共有カードの日本語フォント）
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg fonts-noto-cjk
+          pip install -q requests pillow
+
+      - name: 声のエンジンが起きるのを待つ
+        run: |
+          for i in $(seq 1 60); do
+            if curl -sf http://127.0.0.1:50021/version; then echo; exit 0; fi
+            sleep 5
+          done
+          echo "::error::VOICEVOX ENGINE が起動しませんでした"
+          exit 1
+
+      - name: 声の確認（1 文だけ読んでみる）
+        env:
+          VOICE_ENGINE: voicevox
+          VOICE_URL: http://127.0.0.1:50021
+        run: python tools/voices.py --check
+
+      - name: 原稿から回を作る
+        env:
+          VOICE_ENGINE: voicevox
+          VOICE_URL: http://127.0.0.1:50021
+        run: python tools/make_episode.py
+
+      - name: 回を main に記録する（原稿は inbox/done/ か inbox/failed/ へ）
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A episodes episodes.json inbox
+          if git diff --cached --quiet; then echo "記録することはありません"; exit 0; fi
+          git commit -q -m "episode: $(TZ=Asia/Tokyo date +%F)"
+          git pull -q --rebase    # 作っている間に次の原稿が届いていても、その上に記録する
+          git push -q
+
+      - name: 放送中の音声を戻す（直近の回の音声は gh-pages にだけある）
+        run: |
+          if git fetch -q origin gh-pages 2>/dev/null; then
+            git archive FETCH_HEAD audio 2>/dev/null | tar -x --skip-old-files || echo "gh-pages に音声はまだありません"
+          fi
+
+      - name: 放送する（gh-pages を作り直す）
+        env:
+          SHARE_PYTHON: python
+          SHARE_FONT: /usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # publish.sh は別の作業フォルダから push するので、この実行の鍵をそちらでも使えるようにする
+          git config --global url."https://x-access-token:${GH_TOKEN}@github.com/".insteadOf "https://github.com/"
+          bash tools/publish.sh
+          # この実行の鍵での push では公開ページが作り直されないことがあるので、はっきり頼む
+          curl -sf -X POST -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/pages/builds" > /dev/null \
+            || echo "::warning::公開ページの作り直しを頼めませんでした（Settings → Pages の設定を確かめる）"

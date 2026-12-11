@@ -23,9 +23,14 @@
   "note": "AIで生成したキャラクターです"
  },
  "credits": [
+  "声：VOICEVOX:小夜/SAYO",
   "声：COEIROINK:リリンちゃん"
  ],
- "caster": "声：COEIROINK:リリンちゃん",
+ "caster": "声：VOICEVOX:小夜/SAYO",
+ "voice": {
+  "engine": "voicevox",
+  "speaker": "小夜/SAYO"
+ },
  "audio": {
   "dir": "audio",
   "keep_days": 30
