@@ -109,3 +109,20 @@ def test_check_fails_on_a_too_short_voice(tmp_path, calls):
     (tmp_path / "station.json").write_text('{"voice": {"speaker": "春日部つむぎ"}}', encoding="utf-8")
     with pytest.raises(RuntimeError, match="短すぎる"):
         voices.check(str(tmp_path), {}, str(tmp_path / "c.wav"))   # the fake engine answers 8 bytes
+
+
+def test_streaming_talk_styles_can_read(tmp_path, monkeypatch):
+    """Newer engines mark talking styles "streaming_talk" (they read like "talk"); singing styles are left out."""
+    speakers = [{"name": "小夜/SAYO", "speaker_uuid": "u-sayo",
+                 "styles": [{"name": "ハミング", "id": 3001, "type": "frame_decode"},
+                            {"name": "ノーマル", "id": 46, "type": "streaming_talk"}]}]
+    seen = []
+
+    def fake(method, url, timeout=None, **kw):
+        seen.append(kw)
+        if url.endswith("/speakers"):
+            return FakeResponse(json_data=speakers)
+        return FakeResponse(json_data={}, content=b"RIFF")
+    monkeypatch.setattr(voices.requests, "request", fake)
+    voices.make_voice(voices.settings({"voice": {"speaker": "小夜/SAYO"}}, {})).synth("あ。", str(tmp_path / "a"))
+    assert seen[1]["params"]["speaker"] == 46

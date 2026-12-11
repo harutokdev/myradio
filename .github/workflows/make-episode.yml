@@ -26,9 +26,9 @@ jobs:
         image: voicevox/voicevox_engine:cpu-latest
         ports: ["50021:50021"]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 

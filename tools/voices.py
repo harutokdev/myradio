@@ -19,6 +19,7 @@ DEFAULT_SPEAKERS = {"voicevox": "春日部つむぎ", "coeiroink": "リリンち
 ENV_KEYS = {"engine": "VOICE_ENGINE", "url": "VOICE_URL", "speaker": "VOICE_SPEAKER", "style": "VOICE_STYLE",
             "speed": "VOICE_SPEED"}
 REQUEST_TIMEOUT = 120
+TALK_TYPES = ("talk", "streaming_talk")   # styles that read text (newer VOICEVOX ENGINEs say streaming_talk)
 
 
 class EngineUnavailable(RuntimeError):
@@ -74,7 +75,7 @@ class Engine:
         if not sp:
             names = "、".join(x.get(name_key, "?") for x in speakers) or "なし"
             raise EngineUnavailable(f"{self.label} に「{self.speaker}」の声がない（入っている声：{names}）")
-        styles = [x for x in sp.get("styles") or [] if x.get("type", "talk") == "talk"]
+        styles = [x for x in sp.get("styles") or [] if x.get("type", "talk") in TALK_TYPES]
         st = next((x for x in styles if x.get(style_name_key) == self.style), None) if self.style else None
         if self.style and not st:
             names = "、".join(x.get(style_name_key, "?") for x in styles)
