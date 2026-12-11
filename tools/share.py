@@ -26,6 +26,15 @@ INK, CAM, TEXT, MUTED, YELLOW, TEAL = (12, 14, 20), (22, 26, 38), (242, 243, 247
 WEEK_JA = "月火水木金土日"
 
 
+def read_json(path):
+    # the station's files are UTF-8; without saying so, Windows reads them in its own code page (cp932) and fails
+    with open(path, encoding="utf-8") as f: return json.load(f)
+
+
+def write_text(path, text):
+    with open(path, "w", encoding="utf-8", newline="\n") as f: f.write(text)
+
+
 def arg(name, default=None):
     return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else default
 
@@ -183,15 +192,15 @@ def front(root, station, base, newest):
 <meta name="twitter:card" content="summary_large_image">
 <!-- /share:front -->
 """
-    s = re.sub(r"<!-- share:front -->.*?<!-- /share:front -->\n?", "", open(ix).read(), flags=re.S)
-    open(ix, "w").write(s.replace("</head>", tags + "</head>", 1))
+    with open(ix, encoding="utf-8") as f: s = re.sub(r"<!-- share:front -->.*?<!-- /share:front -->\n?", "", f.read(), flags=re.S)
+    write_text(ix, s.replace("</head>", tags + "</head>", 1))
     print(f"share: index.html shows {newest}")
 
 
 def main():
     args = [a for i, a in enumerate(sys.argv[1:], 1) if not a.startswith("--") and sys.argv[i - 1] not in ("--url", "--font")]
     root = os.path.abspath(args[0] if args else os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-    station = json.load(open(os.path.join(root, "station.json")))
+    station = read_json(os.path.join(root, "station.json"))
     base = arg("--url", station.get("url") or "")
     if base and not base.endswith("/"): base += "/"
     if not base: print("note: no --url / station.json url: SNS need a full URL for the card image")
@@ -199,23 +208,23 @@ def main():
     pack = station.get("character", {}).get("pack")
     char = None
     if pack and os.path.exists(os.path.join(root, pack)):
-        cj = json.load(open(os.path.join(root, pack)))
+        cj = read_json(os.path.join(root, pack))
         if cj.get("base"): char = Image.open(os.path.join(root, os.path.dirname(pack), cj["base"])).convert("RGBA")
     os.makedirs(os.path.join(root, "share"), exist_ok=True)
     made, newest = 0, None
-    for entry in json.load(open(os.path.join(root, station.get("episodes", "episodes.json")))):   # newest first
+    for entry in read_json(os.path.join(root, station.get("episodes", "episodes.json"))):   # newest first
         date = entry["date"]
         langs = [k for k in entry if k != "date" and isinstance(entry[k], dict)] or [None]
         for lang in langs:
             stem = f"{date}-{lang}" if lang else date
             if not ("--all" in sys.argv) and os.path.exists(os.path.join(root, "share", f"{stem}.html")): continue
-            ep = json.load(open(os.path.join(root, "episodes", f"{stem}.json")))
+            ep = read_json(os.path.join(root, "episodes", f"{stem}.json"))
             L = lang or ep.get("lang") or station.get("language", "ja")
             st = lambda k: station.get("i18n", {}).get(L, {}).get(k, station.get(k))
             logo = logo_image(os.path.join(root, station["logo"]) if station.get("logo") else None, 40)
             card(station, st, ep, L, char, logo, fpath).save(os.path.join(root, "share", f"{stem}.jpg"), quality=88, optimize=True)
             target = f"../#{date}/{lang}" if lang else f"../#{date}"
-            open(os.path.join(root, "share", f"{stem}.html"), "w").write(page(st, ep, L, stem, target, base))
+            write_text(os.path.join(root, "share", f"{stem}.html"), page(st, ep, L, stem, target, base))
             made += 1
         if newest is None:
             pick = station.get("language") if station.get("language") in langs else langs[0]
