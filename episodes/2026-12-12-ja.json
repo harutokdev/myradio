@@ -1,0 +1,357 @@
+{
+ "title": "アストラとデュエット、印刷とマイコンの朝",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月十二日土曜日の朝のニュースをお届けします。",
+   "show": "おはようございます、ものラジオです。12月12日土曜日の朝のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "GPT-6.3 Astra登場",
+   "points": [
+    "音声と動画をそのまま理解",
+    "長時間作業向けの持続モード",
+    "API価格は前モデルから据え置き"
+   ],
+   "details": [
+    "話し声や背景音、動き、画面上の出来事の関係を捉えるとしています。",
+    "CodexとResponses APIで、複雑な問題に一日以上かけて取り組む場合もあるとしています。",
+    "入力100万トークン8ドル、出力100万トークン40ドルで、GPT-6.2 Astraから据え置きです。"
+   ],
+   "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+   "lines": [
+    {
+     "say": "まずはオープンエーアイのジーピーティーろくてんさん、アストラです。",
+     "show": "まずはOpenAIのGPT-6.3 Astraです。"
+    },
+    {
+     "say": "音声と動画をそのまま理解し、長時間の作業向けの持続モードも加わりました。",
+     "show": "音声と動画をそのまま理解し、長時間の作業向けの持続モードも加わりました。"
+    },
+    {
+     "say": "チャットジーピーティーとコーデックスへ順次展開され、エーピーアイでも使えます。",
+     "show": "ChatGPTとCodexへ順次展開され、APIでも使えます。"
+    }
+   ],
+   "link": {
+    "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+    "title": "Introducing GPT‑6.3 Astra with Stronger coding, native audio and video understanding, and persistent mode",
+    "site": "OpenAI Developer Community",
+    "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.                GPT‑6.3 Astra brings significant improvements across coding, visual design, engineering, and professional work, alongside native audio and video understanding and a new persistent mode for long-running tasks.  We’re also making our frontier intelligence more accessible:   3× the usage compared with GPT‑6.2 Astra for ChatGPT Plus, Pro, and Business users. 2...",
+    "image": "https://us1.discourse-cdn.com/openai1/optimized/4X/2/6/9/26931542963eecacf07b9f135e90c2391861e03a_2_1024x576.jpeg",
+    "icon": "https://us1.discourse-cdn.com/openai1/optimized/4X/0/9/e/09e6028ae29015201ba12d4ade0ec72250797f89_2_32x32.svg"
+   }
+  },
+  {
+   "label": "Claude Duetが正式展開",
+   "points": [
+    "研究プレビューを終了",
+    "150か国以上で待ち行列なし",
+    "支払いと削除は人の承認が必要"
+   ],
+   "details": [
+    "Pro、Max、Ultra、Teamの加入者が対象です。",
+    "iOS、Android、Mac、ウェブで使えます。",
+    "メールや予定表、文書の作業を始める前の確認は、約3分の1減ったとしています。"
+   ],
+   "url": "https://dataconomy.com/2026/12/11/anthropics-claude-duet-leaves-preview-as-ai-work-agent/",
+   "lines": [
+    {
+     "say": "次にアンソロピックのクロード・デュエットです。",
+     "show": "次にAnthropicのClaude Duetです。"
+    },
+    {
+     "say": "研究プレビューを終え、百五十か国以上で待ち行列なしに使えるようになりました。",
+     "show": "研究プレビューを終え、150か国以上で待ち行列なしに使えるようになりました。"
+    },
+    {
+     "say": "メールや予定表を見て作業を始め、支払いや削除では人の承認を求めます。",
+     "show": "メールや予定表を見て作業を始め、支払いや削除では人の承認を求めます。"
+    }
+   ],
+   "link": {
+    "url": "https://dataconomy.com/2026/12/11/anthropics-claude-duet-leaves-preview-as-ai-work-agent/",
+    "error": "HTTPError",
+    "status": 403
+   }
+  },
+  {
+   "label": "JR西日本、3Dプリント製ホーム",
+   "points": [
+    "柱と基礎を工場で一体成形",
+    "夜間の短い時間に据える構想",
+    "場所と時期は未定"
+   ],
+   "details": [
+    "JR西日本、JR西日本イノベーションズ、セレンディクスが詳細検討を始めました。",
+    "列車が走らない夜間の限られた時間に設置することを目指します。",
+    "実物はまだなく、実物大の試験と詳細設計が次の段階です。"
+   ],
+   "url": "https://filamentfeed.com/article/jr-west-3d-printed-railway-platform-detailed-design-december-2026",
+   "lines": [
+    {
+     "say": "三つ目はジェイアール西日本の三次元プリント製ホームです。",
+     "show": "三つ目はJR西日本の3Dプリント製ホームです。"
+    },
+    {
+     "say": "柱と基礎を工場で一体成形し、夜間の短い時間に据える構想で、詳細設計が始まりました。",
+     "show": "柱と基礎を工場で一体成形し、夜間の短い時間に据える構想で、詳細設計が始まりました。"
+    },
+    {
+     "say": "場所と時期は未定で、実物はまだありません。",
+     "show": "場所と時期は未定で、実物はまだありません。"
+    }
+   ],
+   "link": {
+    "url": "https://filamentfeed.com/article/jr-west-3d-printed-railway-platform-detailed-design-december-2026",
+    "title": "JR West Begins Detailed Design of a 3D-Printed Railway Platform Built From Two Factory-Made Parts",
+    "site": "FilamentFeed",
+    "description": "JR West, JR West Innovations and Serendix have started detailed design of what they call the world's first 3D-printed railway platform: printed column-and-foundation pieces made in a factory and meant to go in during the few night hours when no trains run. Only a render exists so far, and no site or date has been set.",
+    "image": "https://filamentfeed.com/static/img/articles/jr-west-3d-printed-railway-platform-detailed-design-december-2026.jpg",
+    "icon": "https://filamentfeed.com/static/img/icon-192.png"
+   }
+  },
+  {
+   "label": "Rodin、印刷向け道具を拡張",
+   "points": [
+    "生成モデルを部品に分割",
+    "色の領域を分けて確認",
+    "3MF形式で書き出し可能"
+   ],
+   "details": [
+    "手動の部品分割に加え、AIによる分割支援も追加されています。",
+    "色の数を選び、結果をプレビューできます。",
+    "色情報を持つ3MFファイルとして書き出せますが、材料への割り当ては利用者が行います。"
+   ],
+   "url": "https://www.fabbaloo.com/news/hyper3d-expands-rodins-ai-modeling-tools-for-3d-printing",
+   "lines": [
+    {
+     "say": "四つ目はハイパースリーディーのロダンです。",
+     "show": "四つ目はHyper3DのRodinです。"
+    },
+    {
+     "say": "生成したモデルを部品に分け、色の領域も分けて印刷しやすくする道具が広がっています。",
+     "show": "生成したモデルを部品に分け、色の領域も分けて印刷しやすくする道具が広がっています。"
+    },
+    {
+     "say": "色情報を持つスリーエムエフ形式で書き出せます。",
+     "show": "色情報を持つ3MF形式で書き出せます。"
+    }
+   ],
+   "link": {
+    "url": "https://www.fabbaloo.com/news/hyper3d-expands-rodins-ai-modeling-tools-for-3d-printing",
+    "title": "Hyper3D Expands Rodin’s AI Modeling Tools for 3D Printing « Fabbaloo",
+    "site": "Fabbaloo",
+    "description": "Generating a 3D model is only the beginning of making a 3D print.",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/hyper3d-ai-cover-1.jpeg"
+   }
+  },
+  {
+   "label": "ESP32-S31でLinuxが動く",
+   "points": [
+    "Linux 6.18とPython 3.12",
+    "開発者向け初期プレビュー",
+    "HTTPサーバーなどの実演あり"
+   ],
+   "details": [
+    "BuildrootベースのイメージにBusyBox、シェル、CPython 3.12が含まれます。",
+    "本番向けのESP-IDFの置き換えではなく、初期の開発者プレビューです。",
+    "HTTPサーバー、MQTTクライアント、CPUホットプラグ制御の実演が紹介されています。"
+   ],
+   "url": "https://www.opensourceforu.com/2026/12/open-source-linux-port-brings-full-os-to-esp32-s31/",
+   "lines": [
+    {
+     "say": "最後はイーエスピーさんじゅうにエスさんじゅういちで動くリナックスです。",
+     "show": "最後はESP32-S31で動くLinuxです。"
+    },
+    {
+     "say": "マイコン上でリナックスろくてんいちはちとパイソンが動く実演が公開されています。",
+     "show": "マイコン上でLinux 6.18とPythonが動く実演が公開されています。"
+    },
+    {
+     "say": "まだ開発者向けの初期プレビューです。",
+     "show": "まだ開発者向けの初期プレビューです。"
+    }
+   ],
+   "link": {
+    "url": "https://www.opensourceforu.com/2026/12/open-source-linux-port-brings-full-os-to-esp32-s31/",
+    "title": "Open-Source Linux Port Brings Full OS To ESP32-S31 - Open Source For You",
+    "site": "Open Source For You",
+    "description": "An open-source project brings Linux 6.18 and Python to a RISC-V microcontroller.",
+    "image": "https://www.opensourceforu.com/wp-content/uploads/2026/12/esp32-s31-linux-6-18-microcontroller-python-ai-illustration.png",
+    "icon": "https://www.opensourceforu.com/wp-content/uploads/2018/07/favicon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、マイコンでリナックスが動く話でした。",
+   "show": "今日の注目は、マイコンでLinuxが動く話でした。"
+  },
+  {
+   "say": "それではまた、ものラジオでした。",
+   "show": "それではまた、ものラジオでした。"
+  }
+ ],
+ "highlight": 4,
+ "format": "monoradio/news-1",
+ "date": "2026-12-12",
+ "lang": "ja",
+ "seconds": 102.06,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.907,
+   "show": "おはようございます、ものラジオです。12月12日土曜日の朝のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.957,
+   "end": 13.511,
+   "show": "まずはOpenAIのGPT-6.3 Astraです。",
+   "part": 1
+  },
+  {
+   "start": 13.761,
+   "end": 20.183,
+   "show": "音声と動画をそのまま理解し、長時間の作業向けの持続モードも加わりました。",
+   "part": 1
+  },
+  {
+   "start": 20.433,
+   "end": 26.118,
+   "show": "ChatGPTとCodexへ順次展開され、APIでも使えます。",
+   "part": 1
+  },
+  {
+   "start": 27.168,
+   "end": 30.709,
+   "show": "次にAnthropicのClaude Duetです。",
+   "part": 2
+  },
+  {
+   "start": 30.959,
+   "end": 37.594,
+   "show": "研究プレビューを終え、150か国以上で待ち行列なしに使えるようになりました。",
+   "part": 2
+  },
+  {
+   "start": 37.844,
+   "end": 44.084,
+   "show": "メールや予定表を見て作業を始め、支払いや削除では人の承認を求めます。",
+   "part": 2
+  },
+  {
+   "start": 45.134,
+   "end": 49.39,
+   "show": "三つ目はJR西日本の3Dプリント製ホームです。",
+   "part": 3
+  },
+  {
+   "start": 49.64,
+   "end": 58.323,
+   "show": "柱と基礎を工場で一体成形し、夜間の短い時間に据える構想で、詳細設計が始まりました。",
+   "part": 3
+  },
+  {
+   "start": 58.573,
+   "end": 62.231,
+   "show": "場所と時期は未定で、実物はまだありません。",
+   "part": 3
+  },
+  {
+   "start": 63.281,
+   "end": 65.991,
+   "show": "四つ目はHyper3DのRodinです。",
+   "part": 4
+  },
+  {
+   "start": 66.241,
+   "end": 73.483,
+   "show": "生成したモデルを部品に分け、色の領域も分けて印刷しやすくする道具が広がっています。",
+   "part": 4
+  },
+  {
+   "start": 73.733,
+   "end": 77.243,
+   "show": "色情報を持つ3MF形式で書き出せます。",
+   "part": 4
+  },
+  {
+   "start": 78.293,
+   "end": 82.89,
+   "show": "最後はESP32-S31で動くLinuxです。",
+   "part": 5
+  },
+  {
+   "start": 83.14,
+   "end": 88.868,
+   "show": "マイコン上でLinux 6.18とPythonが動く実演が公開されています。",
+   "part": 5
+  },
+  {
+   "start": 89.118,
+   "end": 91.731,
+   "show": "まだ開発者向けの初期プレビューです。",
+   "part": 5
+  },
+  {
+   "start": 92.781,
+   "end": 97.123,
+   "show": "今日の注目は、マイコンでLinuxが動く話でした。",
+   "part": 6
+  },
+  {
+   "start": 97.373,
+   "end": 100.007,
+   "show": "それではまた、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.957
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.957,
+   "end": 27.168
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 27.168,
+   "end": 45.134
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 45.134,
+   "end": 63.281
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 63.281,
+   "end": 78.293
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 78.293,
+   "end": 92.781
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 92.781,
+   "end": 102.057
+  }
+ ],
+ "made_at": "2026-12-11T20:59:39"
+}
