@@ -848,7 +848,10 @@ function showCard(link) {
     const t = tries.shift();
     card.classList.toggle("noimg", !t);
     card.classList.toggle("icon", !!t && t[1]);
-    img.src = t ? t[0] : "";
+    if (t) { img.src = t[0]; return; }
+    // nothing left to try: an empty src fails too and would call this again without end, so stop listening first
+    img.onerror = null;
+    img.removeAttribute("src");
   };
   img.onerror = next;
   next();
