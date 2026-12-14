@@ -1,0 +1,376 @@
+{
+ "title": "AI Takes on PCB Design, Plus a Screen Moved by Air",
+ "opening": [
+  {
+   "say": "This is Mono Radio. Good morning, it's Sunday, November twenty ninth.",
+   "show": "This is Mono Radio. Good morning, it's Sunday, November 29."
+  },
+  {
+   "say": "We have five top stories for you today.",
+   "show": "We have five top stories for you today."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights were Real P C B and the air powered display.",
+   "show": "Today's highlights were RealPCB and the air-powered display."
+  },
+  {
+   "say": "That's all for now. See you next time on Mono Radio.",
+   "show": "That's all for now. See you next time on Mono Radio."
+  }
+ ],
+ "news": [
+  {
+   "label": "AI Designs 53 Circuit Boards",
+   "points": [
+    "Benchmark of 53 production boards",
+    "Top pass rate is 69.8%",
+    "Some fail power routing checks"
+   ],
+   "details": [
+    "Esuna Labs tests how well AI agents place parts and route traces on 53 unreleased production boards.",
+    "On the public leaderboard, GPT-6.2 Astra scored 69.8%, Sol 66.0%, and Fable 5.2 60.4%.",
+    "Even top models can pass the design rule check yet fail quality checks such as power routing."
+   ],
+   "lines": [
+    {
+     "say": "Let's start with AI and circuit board design.",
+     "show": "Let's start with AI and circuit board design."
+    },
+    {
+     "say": "Esuna Labs has released Real P C B, a benchmark that tests AI design skills on fifty three production boards.",
+     "show": "Esuna Labs has released RealPCB, a benchmark testing AI design skills on 53 production boards."
+    },
+    {
+     "say": "Even the top models can fail the power routing checks.",
+     "show": "Even the top models can fail the power routing checks."
+    }
+   ],
+   "url": "https://www.esunalabs.com/realpcb/",
+   "link": {
+    "url": "https://www.esunalabs.com/realpcb/",
+    "title": "RealPCB · Esuna Labs",
+    "site": "Esuna Labs",
+    "description": "RealPCB draws on a private collection of more than 2,000 production PCB layouts that have never been published. Models are scored on 53 of them, boards no model has seen before.",
+    "image": "https://www.esunalabs.com/og-realpcb.png",
+    "icon": "https://www.esunalabs.com/icon-180.png"
+   }
+  },
+  {
+   "label": "Japan's Namazu Small LLM",
+   "points": [
+    "30B reasoning model made in Japan",
+    "Beats a 120B model",
+    "Room to improve on knowledge quiz"
+   ],
+   "details": [
+    "Built on NVIDIA Nemotron 3 Nano, it gets its own continued pretraining and post-training.",
+    "On an average of 25 benchmarks focused on web search and long-document reading, the company says it beat the 120B Nemotron 3 Super.",
+    "There is still room to improve on knowledge questions answered without outside information."
+   ],
+   "lines": [
+    {
+     "say": "Next, some AI news from Japan.",
+     "show": "Next, some AI news from Japan."
+    },
+    {
+     "say": "Sakana A I has announced Namazu Small, a thirty billion parameter reasoning model.",
+     "show": "Sakana AI has announced Namazu Small, a 30B reasoning model."
+    },
+    {
+     "say": "It reportedly beat a much larger one hundred twenty billion parameter model on search and long reading tests.",
+     "show": "It reportedly beat a much larger 120B model on search and long-reading tests."
+    }
+   ],
+   "url": "https://sakana.ai/namazu-small/",
+   "link": {
+    "url": "https://sakana.ai/namazu-small/",
+    "title": "Sakana AI",
+    "site": "sakana.ai",
+    "description": "Sakana Namazu Small",
+    "image": "https://sakana.ai/assets/home/sakana_ogp.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "Shapr3D Converts Meshes",
+   "points": [
+    "Turn STL and 3MF into solids",
+    "New thread feature added",
+    "Design history is not restored"
+   ],
+   "details": [
+    "Supported mesh shapes can now be converted into editable solids when you import them.",
+    "Threads for 3D printing gain a 90 degree profile, clearance adjustment, and automatic chamfers.",
+    "Whether a conversion works depends on the shape, and the original design history is not restored."
+   ],
+   "lines": [
+    {
+     "say": "Now for some three D C A D news.",
+     "show": "Now for some 3D CAD news."
+    },
+    {
+     "say": "Shapr three D can now convert meshes, such as S T L files, into editable solids.",
+     "show": "Shapr3D can now convert meshes, such as STL files, into editable solids."
+    },
+    {
+     "say": "One catch: the design history doesn't come back.",
+     "show": "One catch: the design history doesn't come back."
+    }
+   ],
+   "url": "https://support.shapr3d.com/hc/en-us/articles/27742043148700-26-220-New-modeling-tools-and-expanded-import-support",
+   "link": {
+    "url": "https://discourse.shapr3d.com/t/26-220-new-modeling-tools-expanded-import-support-and-workflow-improvements/42821",
+    "title": "26.220 – New modeling tools, expanded import support, and workflow improvements",
+    "site": "Shapr3D Community",
+    "description": "This release introduces new modeling tools, including Primitives, Bridge Curve, and Intersection Curve, alongside expanded import capabilities and improvements across sketching, Design History, and 2D",
+    "image": "https://us1.discourse-cdn.com/flex002/uploads/shapr3d/optimized/3X/2/2/22a4ff2e3fdc0da166e2dae077edeeb24aabb409_2_1024x576.jpeg",
+    "icon": "https://us1.discourse-cdn.com/flex002/uploads/shapr3d/optimized/3X/5/a/5a41a9fb4fe2cd2075c9e63967047110a5366e9d_2_180x180.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://support.shapr3d.com/hc/en-us/articles/27742043148700-26-220-New-modeling-tools-and-expanded-import-support",
+    "error": "HTTPError",
+    "status": 403
+   }
+  },
+  {
+   "label": "SolidCraft Sharing Site",
+   "points": [
+    "Share parametric models",
+    "Padlock with adjustable gaps",
+    "Plugins shown in 3 tiers"
+   ],
+   "details": [
+    "You can share models whose dimensions you change by number, along with plugins and part libraries.",
+    "In a published padlock example, the gaps between parts can be tuned for your 3D printer.",
+    "Plugins are labeled as official, reviewed, or unverified."
+   ],
+   "lines": [
+    {
+     "say": "Here's one more C A D story.",
+     "show": "Here's one more CAD story."
+    },
+    {
+     "say": "The free C A D tool SolidCraft has launched a site for sharing models with adjustable dimensions.",
+     "show": "The free CAD tool SolidCraft has launched a site for sharing models with adjustable dimensions."
+    },
+    {
+     "say": "Plugins are listed too, and there's a padlock example with adjustable gaps.",
+     "show": "Plugins are listed too, and there's a padlock example with adjustable gaps."
+    }
+   ],
+   "url": "https://fabscene.com/new/news/solidcraft-workshop-models-plugins-sharing-site/",
+   "link": {
+    "url": "https://fabscene.com/new/news/solidcraft-workshop-models-plugins-sharing-site/",
+    "title": "CAD「SolidCraft」がモデル共有サイト公開、プラグインは3段階で区分 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "3D CAD「SolidCraft」で作ったモデルやプラグインを共有するWebサイト「SolidCraft W",
+    "image": "https://fabscene.com/wp-content/uploads/2026/11/image-252.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  },
+  {
+   "label": "96-Pixel Screen Moved by Air",
+   "points": [
+    "Air pressure deforms silicone",
+    "20 solenoid valves control rows",
+    "PVA mold dissolved away"
+   ],
+   "details": [
+    "A new project deforms a silicone surface with air pressure to make a 96 pixel display.",
+    "Valves made from 3D printed channels and flexible membranes are driven row by row by 20 solenoid valves.",
+    "Dissolving a mold made of water-soluble PVA forms a single flexible screen."
+   ],
+   "lines": [
+    {
+     "say": "Last up is a true maker project.",
+     "show": "Last up is a true maker project."
+    },
+    {
+     "say": "A new build uses air power to raise and lower a silicone surface, making a ninety six pixel display.",
+     "show": "A new build uses air power to raise and lower a silicone surface as a 96-pixel display."
+    },
+    {
+     "say": "It shows images with shape instead of light, which is pretty neat.",
+     "show": "It shows images with shape instead of light, which is pretty neat."
+    }
+   ],
+   "url": "https://fabscene.com/new/make/soiboi-soft-air-powered-shape-display-3d-printed-fluidics/",
+   "link": {
+    "url": "https://fabscene.com/new/make/soiboi-soft-air-powered-shape-display-3d-printed-fluidics/",
+    "title": "空気で表面が盛り上がり沈む96画素のシリコーン製ディスプレイ - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "ドイツのYouTuberのsoiboi soft氏が、シリコーンの表面が空気で沈んだり盛り上がったりする96画素の表示装置を作った。3Dプリントした弁で画素に真空を閉じ込めて形を保ち、水に溶ける型を使って全画素がつながる画面を成形している。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/11/image-253.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-29",
+ "lang": "en",
+ "seconds": 87.3,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.931,
+   "show": "This is Mono Radio. Good morning, it's Sunday, November 29.",
+   "part": 0
+  },
+  {
+   "start": 5.181,
+   "end": 7.378,
+   "show": "We have five top stories for you today.",
+   "part": 0
+  },
+  {
+   "start": 8.428,
+   "end": 11.116,
+   "show": "Let's start with AI and circuit board design.",
+   "part": 1
+  },
+  {
+   "start": 11.366,
+   "end": 19.323,
+   "show": "Esuna Labs has released RealPCB, a benchmark testing AI design skills on 53 production boards.",
+   "part": 1
+  },
+  {
+   "start": 19.573,
+   "end": 22.56,
+   "show": "Even the top models can fail the power routing checks.",
+   "part": 1
+  },
+  {
+   "start": 23.61,
+   "end": 25.765,
+   "show": "Next, some AI news from Japan.",
+   "part": 2
+  },
+  {
+   "start": 26.015,
+   "end": 31.305,
+   "show": "Sakana AI has announced Namazu Small, a 30B reasoning model.",
+   "part": 2
+  },
+  {
+   "start": 31.555,
+   "end": 37.998,
+   "show": "It reportedly beat a much larger 120B model on search and long-reading tests.",
+   "part": 2
+  },
+  {
+   "start": 39.048,
+   "end": 41.011,
+   "show": "Now for some 3D CAD news.",
+   "part": 3
+  },
+  {
+   "start": 41.261,
+   "end": 46.829,
+   "show": "Shapr3D can now convert meshes, such as STL files, into editable solids.",
+   "part": 3
+  },
+  {
+   "start": 47.079,
+   "end": 49.703,
+   "show": "One catch: the design history doesn't come back.",
+   "part": 3
+  },
+  {
+   "start": 50.753,
+   "end": 52.459,
+   "show": "Here's one more CAD story.",
+   "part": 4
+  },
+  {
+   "start": 52.709,
+   "end": 59.024,
+   "show": "The free CAD tool SolidCraft has launched a site for sharing models with adjustable dimensions.",
+   "part": 4
+  },
+  {
+   "start": 59.274,
+   "end": 63.669,
+   "show": "Plugins are listed too, and there's a padlock example with adjustable gaps.",
+   "part": 4
+  },
+  {
+   "start": 64.719,
+   "end": 66.745,
+   "show": "Last up is a true maker project.",
+   "part": 5
+  },
+  {
+   "start": 66.995,
+   "end": 73.374,
+   "show": "A new build uses air power to raise and lower a silicone surface as a 96-pixel display.",
+   "part": 5
+  },
+  {
+   "start": 73.624,
+   "end": 77.123,
+   "show": "It shows images with shape instead of light, which is pretty neat.",
+   "part": 5
+  },
+  {
+   "start": 78.173,
+   "end": 81.991,
+   "show": "Today's highlights were RealPCB and the air-powered display.",
+   "part": 6
+  },
+  {
+   "start": 82.241,
+   "end": 85.249,
+   "show": "That's all for now. See you next time on Mono Radio.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.428
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.428,
+   "end": 23.61
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 23.61,
+   "end": 39.048
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 39.048,
+   "end": 50.753
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 50.753,
+   "end": 64.719
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 64.719,
+   "end": 78.173
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 78.173,
+   "end": 87.299
+  }
+ ],
+ "made_at": "2026-11-29T06:13:06"
+}

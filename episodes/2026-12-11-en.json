@@ -1,0 +1,360 @@
+{
+ "title": "Local Image Editing and Lightweight Design Tools Make Waves",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. Here is your news for Friday morning, December eleventh.",
+   "show": "Good morning, and welcome to Mono Radio. Here is your news for Friday morning, December 11."
+  },
+  {
+   "say": "We have five stories today, from image editing all the way to C A D.",
+   "show": "We have five stories today, from image editing all the way to CAD."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights are Voxwerk and Pocket J S.",
+   "show": "Today's highlights are Voxwerk and PocketJS."
+  },
+  {
+   "say": "Strength-aware part lightening and web-style screens for microcontrollers are both worth watching. That's all from Mono Radio. See you next time.",
+   "show": "Strength-aware part lightening and web-style microcontroller screens are worth watching. See you next time."
+  }
+ ],
+ "news": [
+  {
+   "label": "Ideogram 4.6 Dev released",
+   "points": [
+    "9.3B model built for repeated edits",
+    "Quantized version fits one 24GB GPU",
+    "Commercial use with conditions"
+   ],
+   "details": [
+    "It's a model built to change specified parts of an image while keeping everything else intact. It supports up to 4096 by 4096 and 12-step inference.",
+    "The weights are 38 GB in BF16, 21 GB in FP8, and 14 GB in NF4. The developer says the quantized versions run on a single 24 GB GPU.",
+    "It uses a custom license that allows commercial use under conditions such as annual revenue below one million dollars. Offering it as a hosted service requires a separate agreement."
+   ],
+   "lines": [
+    {
+     "say": "First up, Ideogram four point six Dev.",
+     "show": "First up, Ideogram 4.6 Dev."
+    },
+    {
+     "say": "The weights are out for an image editing model that fixes just the parts you point to and keeps everything else as it was.",
+     "show": "The weights are out for an editing model that changes only the parts you point to."
+    },
+    {
+     "say": "The quantized version reportedly runs on a single twenty four gigabyte G P U.",
+     "show": "The quantized version reportedly runs on a single 24GB GPU."
+    }
+   ],
+   "url": "https://ideogram.ai/models/4.6-dev/",
+   "link": {
+    "url": "https://ideogram.ai/models/4.6-dev/",
+    "title": "Ideogram 4.6 Dev: Open-Weights Image Editing Model | Ideogram",
+    "site": "Ideogram",
+    "description": "Ideogram 4.6 Dev is an open 9.3B image editing model. Download the bf16, fp8 or nf4 weights, run it on one 24 GB GPU and use it free under $1M a year.",
+    "image": "https://storage.googleapis.com/ideogram-static/website/images/ba16d402d8d0b906.jpeg",
+    "icon": "https://ideogram.ai/favicon.png?v=new-brand-20261020"
+   }
+  },
+  {
+   "label": "Voxwerk lightens parts",
+   "points": [
+    "Accounts for layer-direction strength",
+    "39 material profiles",
+    "Apache-2.0, no GPU needed"
+   ],
+   "details": [
+    "Set the fixed and load surfaces and it removes material. It accounts for strength differences along print layers and overhangs, and evaluates candidate print orientations.",
+    "It includes 39 material profiles from Bambu Lab and Polymaker, and exports to STL and STEP.",
+    "It's still in development and currently assumes nearly 100 percent infill. Strength needs to be verified on real parts."
+   ],
+   "lines": [
+    {
+     "say": "Next, Voxwerk.",
+     "show": "Next, Voxwerk."
+    },
+    {
+     "say": "It's an optimization tool that makes parts lighter while taking strength differences across print layers into account.",
+     "show": "It's an optimizer that lightens parts while considering print-layer strength differences."
+    },
+    {
+     "say": "It's licensed under Apache two point zero, and it doesn't need a G P U.",
+     "show": "It's licensed under Apache-2.0, and it doesn't need a GPU."
+    }
+   ],
+   "url": "https://fabscene.com/new/make/voxwerk-fff-3d-printing-topology-optimization-free-software/",
+   "link": {
+    "url": "https://fabscene.com/new/make/voxwerk-fff-3d-printing-topology-optimization-free-software/",
+    "title": "3Dプリント部品から力のかからない部分を削るソフト「Voxwerk」、個人が公開 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "3Dプリントで作る部品から、荷重を受けていない部分を削って軽くするソフト「Voxwerk」を、ProfessorHunter氏がGitHubで公開した。FFF方式で層と層の間が弱いことと、サポートの少ない形かどうかを計算に入れる。Windows・Linux対応で、ライセンスはApache-2.0。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-91.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  },
+  {
+   "label": "Solid Edge 2027 arrives",
+   "points": [
+    "Agent mode added",
+    "Analysis without meshing",
+    "Editing time cut by up to 50%"
+   ],
+   "details": [
+    "Added to Design Copilot, it runs multiple steps from natural language instructions. It also automates drawing creation and duplication.",
+    "With Simcenter Simsolid integration, structural analysis is possible without meshing or geometry simplification.",
+    "The 50 percent figure is the developer's claim. Whether the free personal edition gets the new features is unconfirmed."
+   ],
+   "lines": [
+    {
+     "say": "Now, Solid Edge twenty twenty seven from Siemens.",
+     "show": "Now, Solid Edge 2027 from Siemens."
+    },
+    {
+     "say": "A new agent mode lets you ask in plain language and have several tasks handled together.",
+     "show": "A new agent mode handles several tasks together from a plain-language request."
+    }
+   ],
+   "url": "https://blogs.sw.siemens.com/solidedge/whats-new-in-designcenter-solid-edge-2027/",
+   "link": {
+    "url": "https://blogs.sw.siemens.com/solidedge/whats-new-in-designcenter-solid-edge-2027/",
+    "title": "What’s New in Designcenter Solid Edge 2027 | Designcenter Solid Edge",
+    "site": "Solid Edge",
+    "description": "With the launch of Designcenter Solid Edge 2027, we’re publishing a series of blogs to spotlight the release’s most exciting new features and enhancements. In",
+    "image": "https://blogs.sw.siemens.com/wp-content/uploads/sites/8/2026/10/DcSE27-Marti-hero-v2-2-1-1-1280x720.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "M5Stack adds PocketJS support",
+   "points": [
+    "Native UI in TypeScript",
+    "Draws without a WebView",
+    "UI separate from existing firmware"
+   ],
+   "details": [
+    "The MIT-licensed PocketJS now works on Tab5 and CoreP4X. You can use syntax such as Solid and Vue Vapor, along with Flexbox.",
+    "A QuickJS and Rust rendering engine draws the screen without a WebView.",
+    "Existing firmware keeps managing the hardware, so the UI can be kept separate. Integration with individual boards needs testing."
+   ],
+   "lines": [
+    {
+     "say": "Here's one for the microcontroller fans.",
+     "show": "Here's one for the microcontroller fans."
+    },
+    {
+     "say": "M five Stack's Tab five now supports Pocket J S, which lets you build screens in TypeScript.",
+     "show": "M5Stack's Tab5 now supports PocketJS, which lets you build screens in TypeScript."
+    },
+    {
+     "say": "The fun part is that it draws without a web view.",
+     "show": "The fun part is that it draws without a WebView."
+    }
+   ],
+   "url": "https://shop.m5stack.com/blogs/news/m5stack-tab5-and-corep4x-now-support-pocketjs-for-native-typescript-ui",
+   "link": {
+    "url": "https://shop.m5stack.com/blogs/news/m5stack-tab5-and-corep4x-now-support-pocketjs-for-native-typescript-ui",
+    "title": "M5Stack Tab5 and CoreP4X Now Support PocketJS for Native TypeScript UI",
+    "site": "M5Stack-Store",
+    "description": "December 9, 2026 — M5Stack’s software ecosystem is expanding with PocketJS, the open-source native UI runtime from Pocket Nexus. PocketJS now supports the M5Stack Tab5 and CoreP4X, giving developers a",
+    "image": "http://shop.m5stack.com/cdn/shop/articles/6a0f48436f03bf48e8c7f28f9f150b4c_dc01167f-9055-4253-8b30-a37f81f92569_1200x1200.jpg?v=1796634836",
+    "icon": null
+   }
+  },
+  {
+   "label": "GenDrawer drafting AI",
+   "points": [
+    "Paper and PDF drawings to CAD",
+    "Coordinates computed by code",
+    "2D drawings from 3D models"
+   ],
+   "details": [
+    "AI reads the dimensions and shapes in drawings and outputs DXF or STEP files. It launched on December 1.",
+    "It's a practical example of separating AI recognition from deterministic geometry calculation.",
+    "It also creates 2D drawings from 3D models, generating projected views and dimensions. Missing dimensions are flagged for review."
+   ],
+   "lines": [
+    {
+     "say": "Last up, a homegrown tool called Gen Drawer, a drafting A I.",
+     "show": "Last up, a homegrown drafting AI called GenDrawer."
+    },
+    {
+     "say": "It reads paper or P D F drawings and outputs D X F or STEP files.",
+     "show": "It reads paper or PDF drawings and outputs DXF or STEP files."
+    },
+    {
+     "say": "Its key feature is that the coordinates are calculated by program.",
+     "show": "Its key feature is that the coordinates are calculated by program."
+    }
+   ],
+   "url": "https://jinbay.co.jp/news/20261207",
+   "link": {
+    "url": "https://jinbay.co.jp/news/20261207",
+    "title": "図面AI「GenDrawer」から作図に特化した「GenDrawer 作図AI」を提供開始 〜紙やPDFの図面を、使えるCADデータに〜 | ジンベイ株式会社",
+    "site": "ジンベイ株式会社",
+    "description": "自社の図面1〜3組で試せる「無料図面診断」を受付中ジンベイ株式会社（本社：神奈川県横浜市、代表取締役：上田英介）は、図面AI「ジンベイ GenDrawer」から、作図に特化した「ジンベイ GenDrawer 作図AI」の提供を開始しました。",
+    "image": "https://jinbay.co.jp/images/og/site.png",
+    "icon": null
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-11",
+ "lang": "en",
+ "seconds": 92.3,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.573,
+   "show": "Good morning, and welcome to Mono Radio. Here is your news for Friday morning, December 11.",
+   "part": 0
+  },
+  {
+   "start": 6.823,
+   "end": 10.898,
+   "show": "We have five stories today, from image editing all the way to CAD.",
+   "part": 0
+  },
+  {
+   "start": 11.948,
+   "end": 14.423,
+   "show": "First up, Ideogram 4.6 Dev.",
+   "part": 1
+  },
+  {
+   "start": 14.673,
+   "end": 21.542,
+   "show": "The weights are out for an editing model that changes only the parts you point to.",
+   "part": 1
+  },
+  {
+   "start": 21.792,
+   "end": 26.869,
+   "show": "The quantized version reportedly runs on a single 24GB GPU.",
+   "part": 1
+  },
+  {
+   "start": 27.919,
+   "end": 29.114,
+   "show": "Next, Voxwerk.",
+   "part": 2
+  },
+  {
+   "start": 29.364,
+   "end": 36.02,
+   "show": "It's an optimizer that lightens parts while considering print-layer strength differences.",
+   "part": 2
+  },
+  {
+   "start": 36.27,
+   "end": 40.643,
+   "show": "It's licensed under Apache-2.0, and it doesn't need a GPU.",
+   "part": 2
+  },
+  {
+   "start": 41.693,
+   "end": 44.701,
+   "show": "Now, Solid Edge 2027 from Siemens.",
+   "part": 3
+  },
+  {
+   "start": 44.951,
+   "end": 50.349,
+   "show": "A new agent mode handles several tasks together from a plain-language request.",
+   "part": 3
+  },
+  {
+   "start": 51.399,
+   "end": 53.639,
+   "show": "Here's one for the microcontroller fans.",
+   "part": 4
+  },
+  {
+   "start": 53.889,
+   "end": 59.947,
+   "show": "M5Stack's Tab5 now supports PocketJS, which lets you build screens in TypeScript.",
+   "part": 4
+  },
+  {
+   "start": 60.197,
+   "end": 62.864,
+   "show": "The fun part is that it draws without a WebView.",
+   "part": 4
+  },
+  {
+   "start": 63.914,
+   "end": 67.69,
+   "show": "Last up, a homegrown drafting AI called GenDrawer.",
+   "part": 5
+  },
+  {
+   "start": 67.94,
+   "end": 72.868,
+   "show": "It reads paper or PDF drawings and outputs DXF or STEP files.",
+   "part": 5
+  },
+  {
+   "start": 73.118,
+   "end": 76.915,
+   "show": "Its key feature is that the coordinates are calculated by program.",
+   "part": 5
+  },
+  {
+   "start": 77.965,
+   "end": 80.995,
+   "show": "Today's highlights are Voxwerk and PocketJS.",
+   "part": 6
+  },
+  {
+   "start": 81.245,
+   "end": 90.247,
+   "show": "Strength-aware part lightening and web-style microcontroller screens are worth watching. See you next time.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 11.948
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.948,
+   "end": 27.919
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 27.919,
+   "end": 41.693
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 41.693,
+   "end": 51.399
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 51.399,
+   "end": 63.914
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 63.914,
+   "end": 77.965
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 77.965,
+   "end": 92.297
+  }
+ ],
+ "made_at": "2026-12-11T06:12:41"
+}

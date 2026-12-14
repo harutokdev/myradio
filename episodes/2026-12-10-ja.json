@@ -1,0 +1,340 @@
+{
+ "title": "Nano Banana 3が画像をレイヤー編集",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月十日木曜日の朝のニュースです。",
+   "show": "おはようございます、ものラジオです。12月10日木曜日の朝のニュースです。"
+  },
+  {
+   "say": "今日は五本、エーアイから工作機械まで行ってみましょう。",
+   "show": "今日は5本、AIから工作機械まで行ってみましょう。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Nano Banana 3登場",
+   "points": [
+    "背景・物体・文字を分解",
+    "編集できるSVGを出力",
+    "最大8Kへアップスケール"
+   ],
+   "url": "https://blog.google/intl/ja-jp/company-news/technology/nano-banana-3/",
+   "lines": [
+    {
+     "say": "まずはグーグルから、ナノバナナスリーが登場です。",
+     "show": "まずはGoogleから、Nano Banana 3が登場です。"
+    },
+    {
+     "say": "画像を背景や物体や文字のレイヤーに分けて、編集できるエスブイジーでも出せるんですよ。",
+     "show": "画像を背景や物体や文字のレイヤーに分けて、編集できるSVGでも出せるんですよ。"
+    }
+   ],
+   "details": [
+    "隠れていた背景も補完する画像生成モデルです。",
+    "APIやGoogle Flowでは、編集可能な文字を含むSVGも出力できます。",
+    "HEXコードの色指定、フォント指定、透過背景にも対応しています。"
+   ],
+   "link": {
+    "url": "https://blog.google/intl/ja-jp/company-news/technology/nano-banana-3/",
+    "title": "Nano Banana 3 で、画像制作に緻密なクリエイティブ コントロールを",
+    "site": "Google",
+    "description": "Nano Banana 3は、透明な背景、一貫性のあるキャラクター、耐久性のある複数ターン編集機能を備えた、当社で最も精度の高い画像モデルです。",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+    "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024"
+   }
+  },
+  {
+   "label": "World Labs「Atlas」",
+   "points": [
+    "14B自己回帰型拡散モデル",
+    "128視点を標準で学習",
+    "Atlas-3Dも紹介"
+   ],
+   "url": "https://worldlabs.ai/blog/atlas-paper",
+   "lines": [
+    {
+     "say": "続いては3Dの世界から、ワールドラボズのアトラスです。",
+     "show": "続いては3Dの世界から、World LabsのAtlasです。"
+    },
+    {
+     "say": "つじつまの合った別の視点の画像を作り出す世界モデルなんですって。",
+     "show": "つじつまの合った別の視点の画像を作り出す世界モデルなんですって。"
+    },
+    {
+     "say": "コードと重みは再来年の初めに公開予定だそうです。",
+     "show": "コードと重みは2027年初頭に公開予定だそうです。"
+    }
+   ],
+   "details": [
+    "テキスト・画像・深度・カメラ位置を条件に、整合性を保った別視点の画像を生成します。",
+    "1280×720の128視点が学習コンテキストで、階層的な生成でそれ以上の連続視点にも対応します。",
+    "深度やGaussian Splattingを推定します。コードと重みは2027年初頭の公開予定です。"
+   ],
+   "link": {
+    "url": "https://worldlabs.ai/blog/atlas-paper",
+    "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
+    "site": "worldlabs.ai",
+    "description": "Atlas is an autoregressive diffusion model that unifies generation and reconstruction through view synthesis.",
+    "image": "https://worldlabs.ai/images/atlas-paper/social-card.jpg",
+    "icon": null
+   }
+  },
+  {
+   "label": "P1Sがカッターに",
+   "points": [
+    "P1Sをカッターとして利用",
+    "SVGや平面STLを読み込み",
+    "MITライセンスで3OS対応"
+   ],
+   "url": "https://github.com/seizu/seizuCutter#what-it-does",
+   "lines": [
+    {
+     "say": "お次は3Dプリンターの話題、バンブーラボのピーワンエスがカッティングプロッターに変身します。",
+     "show": "お次は3Dプリンターの話題、Bambu LabのP1Sがカッティングプロッターに変身します。"
+    },
+    {
+     "say": "その名もセイズカッターで、ステッカーやステンシルが作れちゃうんです。",
+     "show": "その名もSeizuCutterで、ステッカーやステンシルが作れちゃうんです。"
+    }
+   ],
+   "details": [
+    "3Dプリントした取り付け具と市販のドラッグナイフを使います。",
+    "加熱・押し出しをせず、LAN経由で切断動作を制御します。",
+    "Windows・macOS・Linuxに対応し、シミュレーターも内蔵しています。"
+   ],
+   "link": {
+    "url": "https://github.com/seizu/seizuCutter#what-it-does",
+    "title": "GitHub - seizu/seizuCutter: Turn your Bambu Lab printer into a vinyl cutter with a drag knife. Desktop app for Windows, macOS and Linux.",
+    "site": "GitHub",
+    "description": "Turn your Bambu Lab printer into a vinyl cutter with a drag knife. Desktop app for Windows, macOS and Linux. - seizu/seizuCutter",
+    "image": "https://opengraph.githubassets.com/c13c26ca022073a7473e842854010a3f2fd66246bd7e73efac02afe29f86c10e/seizu/seizuCutter",
+    "icon": null
+   }
+  },
+  {
+   "label": "卓上CNC MiniForge A4",
+   "points": [
+    "加工範囲60×100×50mm",
+    "別売り回転軸で4軸加工",
+    "早期支援価格269ドル"
+   ],
+   "url": "https://fabscene.com/new/news/miniforge-a4-compact-4-axis-desktop-cnc-kickstarter/",
+   "lines": [
+    {
+     "say": "そして卓上のシーエヌシー、ミニフォージエーフォーです。",
+     "show": "そして卓上のCNC、MiniForge A4です。"
+    },
+    {
+     "say": "小さな本体で、別売りの回転軸をつければ四軸加工もできるそうですよ。",
+     "show": "小さな本体で、別売りの回転軸をつければ4軸加工もできるそうですよ。"
+    },
+    {
+     "say": "支援価格は二百六十九ドルと、手が出しやすいお値段です。",
+     "show": "支援価格は269ドルと、手が出しやすいお値段です。"
+    }
+   ],
+   "details": [
+    "設置面積は280×240mmの小型CNCです。",
+    "直径50mm・長さ100mmまでの材料を加工できるとのことです。",
+    "クラウドファンディング中で、出荷予定は2027年5月です。"
+   ],
+   "link": {
+    "url": "https://fabscene.com/new/news/miniforge-a4-compact-4-axis-desktop-cnc-kickstarter/",
+    "title": "4軸加工もできるA4サイズの卓上CNC「MiniForge A4」、米企業がクラファン開始 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "米ロサンゼルスのMiniForgeは、設置面積がA4用紙ほどの卓上CNCフライス「MiniForge A4」の支援をKickstarterで募っている。アルミや銅を削れ、別売りの回転軸で4軸加工もできる。早期支援の価格は269ドル（約4万3000円）で、配送は2027年5月の予定。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-86.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  },
+  {
+   "label": "三菱電機の磁気浮上",
+   "points": [
+    "停止精度は±1〜4nm",
+    "振動を従来の26%に",
+    "発熱は比較対象の43%"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000475.000120285.html",
+   "lines": [
+    {
+     "say": "最後は日本から、三菱電機の磁気浮上アクチュエーターです。",
+     "show": "最後は日本から、三菱電機の磁気浮上アクチュエーターです。"
+    },
+    {
+     "say": "なんと停止精度はナノメートル級、浮かせて動かすことで摩擦をなくしているんです。",
+     "show": "なんと停止精度はナノメートル級、浮かせて動かすことで摩擦をなくしているんです。"
+    }
+   ],
+   "details": [
+    "社内評価でX軸±1nm、Y軸±2nm、Z軸±4nm以下を確認しました。",
+    "新型リニアモーターによる結果です。",
+    "永久磁石を併用した浮上機構で抑えました。2030年の提供を目指します。"
+   ],
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000475.000120285.html",
+    "title": "半導体製造装置でナノメートル級の位置決めを実現するアクチュエーターを開発",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "三菱電機株式会社のプレスリリース（2026年12月8日 12時30分）半導体製造装置でナノメートル級の位置決めを実現するアクチュエーターを開発",
+    "image": "https://prcdn.freetls.fastly.net/release_image/120285/475/120285-475-0e8f52b0e75c37b8fdda0d5c3c3d9ff4-1500x835.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、ナノバナナスリーとセイズカッター。エーアイで描いてそのままカットする流れが楽しそうです。",
+   "show": "今日の注目は、Nano Banana 3とSeizuCutter。AIで描いてそのままカットする流れが楽しそうです。"
+  },
+  {
+   "say": "それでは今日も一日、いってらっしゃい。ものラジオでした。",
+   "show": "それでは今日も一日、いってらっしゃい。ものラジオでした。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-10",
+ "lang": "ja",
+ "seconds": 83.45,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.797,
+   "show": "おはようございます、ものラジオです。12月10日木曜日の朝のニュースです。",
+   "part": 0
+  },
+  {
+   "start": 6.047,
+   "end": 9.561,
+   "show": "今日は5本、AIから工作機械まで行ってみましょう。",
+   "part": 0
+  },
+  {
+   "start": 10.611,
+   "end": 13.846,
+   "show": "まずはGoogleから、Nano Banana 3が登場です。",
+   "part": 1
+  },
+  {
+   "start": 14.096,
+   "end": 19.99,
+   "show": "画像を背景や物体や文字のレイヤーに分けて、編集できるSVGでも出せるんですよ。",
+   "part": 1
+  },
+  {
+   "start": 21.04,
+   "end": 24.798,
+   "show": "続いては3Dの世界から、World LabsのAtlasです。",
+   "part": 2
+  },
+  {
+   "start": 25.048,
+   "end": 29.328,
+   "show": "つじつまの合った別の視点の画像を作り出す世界モデルなんですって。",
+   "part": 2
+  },
+  {
+   "start": 29.578,
+   "end": 33.173,
+   "show": "コードと重みは2027年初頭に公開予定だそうです。",
+   "part": 2
+  },
+  {
+   "start": 34.223,
+   "end": 40.175,
+   "show": "お次は3Dプリンターの話題、Bambu LabのP1Sがカッティングプロッターに変身します。",
+   "part": 3
+  },
+  {
+   "start": 40.425,
+   "end": 44.392,
+   "show": "その名もSeizuCutterで、ステッカーやステンシルが作れちゃうんです。",
+   "part": 3
+  },
+  {
+   "start": 45.442,
+   "end": 48.782,
+   "show": "そして卓上のCNC、MiniForge A4です。",
+   "part": 4
+  },
+  {
+   "start": 49.032,
+   "end": 54.218,
+   "show": "小さな本体で、別売りの回転軸をつければ4軸加工もできるそうですよ。",
+   "part": 4
+  },
+  {
+   "start": 54.468,
+   "end": 58.806,
+   "show": "支援価格は269ドルと、手が出しやすいお値段です。",
+   "part": 4
+  },
+  {
+   "start": 59.856,
+   "end": 63.881,
+   "show": "最後は日本から、三菱電機の磁気浮上アクチュエーターです。",
+   "part": 5
+  },
+  {
+   "start": 64.131,
+   "end": 69.456,
+   "show": "なんと停止精度はナノメートル級、浮かせて動かすことで摩擦をなくしているんです。",
+   "part": 5
+  },
+  {
+   "start": 70.506,
+   "end": 77.48,
+   "show": "今日の注目は、Nano Banana 3とSeizuCutter。AIで描いてそのままカットする流れが楽しそうです。",
+   "part": 6
+  },
+  {
+   "start": 77.73,
+   "end": 81.395,
+   "show": "それでは今日も一日、いってらっしゃい。ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.611
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.611,
+   "end": 21.04
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 21.04,
+   "end": 34.223
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 34.223,
+   "end": 45.442
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 45.442,
+   "end": 59.856
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 59.856,
+   "end": 70.506
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 70.506,
+   "end": 83.445
+  }
+ ],
+ "made_at": "2026-12-10T06:11:48"
+}

@@ -1,0 +1,360 @@
+{
+ "title": "Layers and AI Spaces! 3D Creation Grows Today",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. It's Monday, November thirtieth.",
+   "show": "Good morning, and welcome to Mono Radio. It's Monday, November 30."
+  },
+  {
+   "say": "Today we have five stories on A I and three D.",
+   "show": "Today we have five stories on AI and 3D."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights were F D M fier, which lets you shape printed layers, and Arrival Space, which builds three D spaces from your words.",
+   "show": "Today's highlights: FDMfier for shaping printed layers, and Arrival.Space for building 3D spaces from words."
+  },
+  {
+   "say": "That's all for today. This was Mono Radio. See you next time!",
+   "show": "That's all for today. This was Mono Radio. See you next time!"
+  }
+ ],
+ "news": [
+  {
+   "label": "Liquid AI Decision Model",
+   "points": [
+    "Returns a probability for each option",
+    "Tied for first among 27 models",
+    "Extracts data from images and audio"
+   ],
+   "details": [
+    "Instead of generating text, this decision model returns a probability for each option given an input.",
+    "Independent evaluator Artificial Analysis lists it at 76 points, at 0.042 dollars per million input tokens.",
+    "It is also said to support extracting dates and numbers from images and audio, and locating audio segments."
+   ],
+   "lines": [
+    {
+     "say": "Let's start with A I. Liquid A I has released d one point three ultra, a model that's great at making decisions.",
+     "show": "Let's start with AI. Liquid AI has released d1.3-ultra, a model built for making decisions."
+    },
+    {
+     "say": "What's neat is that it returns a probability for each option, rather than writing out text.",
+     "show": "What's neat is that it returns a probability for each option, not text."
+    },
+    {
+     "say": "In independent evaluation, it's tied for first place among twenty seven models.",
+     "show": "In independent evaluation, it's tied for first among 27 models."
+    }
+   ],
+   "url": "https://timesof.ai/2026/11/liquid-ai-d1-3-ultra-ties-bison-31b-decision-index-60-percent-cheaper",
+   "link": {
+    "url": "https://timesof.ai/2026/11/liquid-ai-d1-3-ultra-ties-bison-31b-decision-index-60-percent-cheaper",
+    "title": "Liquid AI's d1.3-ultra Ties Bison 31B on the Decision Index at 60% Lower Cost",
+    "site": "Times of AI",
+    "description": "Artificial Analysis scores Liquid AI's d1.3-ultra 76, tied with Bison 31B at 60% lower cost per task. Liquid's audio.",
+    "image": "https://cdn.timesof.ai/covers/2026/11/liquid-ai-d1-3-ultra-ties-bison-31b-decision-index-60-percent-cheaper-v2.jpg?w=1200&q=80",
+    "icon": "https://timesof.ai/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "Arrival.Space Launches in Japan",
+   "points": [
+    "Holoeyes-style partner Hololab handles sales",
+    "Generate 3D models from instructions",
+    "Showcased at XR Kaigi"
+   ],
+   "details": [
+    "Hololab has partnered with Austria's Stratum1 and will handle sales and technical support in Japan.",
+    "You can generate and place 3D models and animations by instructing an AI agent, and even add interactive NPCs.",
+    "At the XR Kaigi exhibition on December first and second, examples from creators in Japan are also planned to be shown."
+   ],
+   "lines": [
+    {
+     "say": "Next, building three D spaces. Hololab has started offering Arrival Space in Japan.",
+     "show": "Next, building 3D spaces. Hololab has started offering Arrival.Space in Japan."
+    },
+    {
+     "say": "Apparently you can place three D models and animations just by telling it what you want in words.",
+     "show": "Apparently you can place 3D models and animations just by describing them in words."
+    }
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000162.000023638.html",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000162.000023638.html",
+    "title": "ホロラボとArrival.Spaceがパートナーシップを締結し、日本のエンタープライズ向けに「The Agentic 3D Web」を展開",
+    "site": "プレスリリース・ニュースリリ\u0000ース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社ホロラボのプレスリリース（2026年11月27日 12時00分）ホロラボとArrival.Spaceがパートナーシップを締結し、日本のエンタープライズ向けに「The Agentic 3D Web」を展開",
+    "image": "https://prcdn.freetls.fastly.net/release_image/23638/162/23638-162-f5a8ae8b451cafe7eefb9ea13b21425a-1706x987.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "FDMfier 1.1.1",
+   "points": [
+    "Turns layer lines into editable mesh",
+    "Merges walls and infill in one go",
+    "Blender 5.2 LTS or later"
+   ],
+   "details": [
+    "This free add-on generates layer lines, internal infill, supports and more as editable mesh.",
+    "It can merge walls, infill and top and bottom surfaces all at once, and infill patterns like gyroid and cross-section views have been improved.",
+    "It's available for Apple Silicon Macs, Windows and Linux."
+   ],
+   "lines": [
+    {
+     "say": "Now, an update to F D M fier, an add-on for Blender.",
+     "show": "Now, an update to FDMfier, an add-on for Blender."
+    },
+    {
+     "say": "It can create layer lines and internal infill as mesh you can edit.",
+     "show": "It can create layer lines and internal infill as editable mesh."
+    },
+    {
+     "say": "And the best part is, it's free.",
+     "show": "And the best part is, it's free."
+    }
+   ],
+   "url": "https://extensions.blender.org/add-ons/fdmfier/versions/",
+   "link": {
+    "url": "https://extensions.blender.org/add-ons/fdmfier/versions/",
+    "title": "Blender Extensions",
+    "site": "Blender Extensions",
+    "description": "Blender Extensions is a web based service developed by Blender Foundation that allows people to share open source add-ons for Blender.",
+    "image": "https://extensions.blender.org/static/common/images/extensions-website-og-image-placeholder.jpg",
+    "icon": "https://extensions.blender.org/static/icons/apple-touch-icon.1131f253faf5.png"
+   }
+  },
+  {
+   "label": "OrcaSlicer 2.5.3",
+   "points": [
+    "Fixes wasted material in multicolor prints",
+    "Better print time estimates",
+    "New profiles added"
+   ],
+   "details": [
+    "A problem where merely viewing G-code reset the flush multiplier to one and pushed out extra material has been fixed.",
+    "Time estimates for Bambu Lab printers using Arc fitting have been improved.",
+    "Printer profiles such as the Prusa MK4S MMU3 have been added."
+   ],
+   "lines": [
+    {
+     "say": "A slicer update too. Orca Slicer two point five point three is out.",
+     "show": "A slicer update too. OrcaSlicer 2.5.3 is out."
+    },
+    {
+     "say": "A bug that wasted extra material in multicolor printing has been fixed.",
+     "show": "A bug that wasted extra material in multicolor printing has been fixed."
+    },
+    {
+     "say": "Print time estimates are more accurate now, too.",
+     "show": "Print time estimates are more accurate now, too."
+    }
+   ],
+   "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3",
+   "link": {
+    "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3",
+    "title": "Release OrcaSlicer V2.5.3 Official Release · OrcaSlicer/OrcaSlicer",
+    "site": "GitHub",
+    "description": "What's Changed\nThis is the OrcaSlicer V2.5.3 release, a maintenance update on top of 2.5.2. Thank you to everyone who reported problems with 2.5.2!\nIt fixes crashes on the Calibration tab, in the M...",
+    "image": "https://opengraph.githubassets.com/973675a679192ca9bb1e6e8539bd5ab1baa0af5d4d34f94980b0cfb8c193740c/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3",
+    "icon": null
+   }
+  },
+  {
+   "label": "A Robot Hand for About $200",
+   "points": [
+    "Three-finger hand with 12 degrees of freedom",
+    "Parts cost about 200 dollars",
+    "Tested on force-based tasks"
+   ],
+   "details": [
+    "It uses PLA structural parts and twelve off-the-shelf servos.",
+    "A separately attachable three-axis force sensor is reported to cost about 170 dollars per finger.",
+    "Combining images, joint data and fingertip force, the team tested tasks like peeling and wiping."
+   ],
+   "lines": [
+    {
+     "say": "And finally, robots. York University and others have built a robot hand for about two hundred dollars.",
+     "show": "And finally, robots. York University and others built a robot hand for about $200."
+    },
+    {
+     "say": "It's made from three D printed parts and twelve off-the-shelf servos.",
+     "show": "It's made from 3D printed parts and twelve off-the-shelf servos."
+    },
+    {
+     "say": "Being able to experiment on a budget is great news for research.",
+     "show": "Being able to experiment on a budget is great news for research."
+    }
+   ],
+   "url": "https://fabscene.com/new/news/york-dexremo-3d-printed-three-finger-force-sensing-robot-hand-t-ro/",
+   "link": {
+    "url": "https://fabscene.com/new/news/york-dexremo-3d-printed-three-finger-force-sensing-robot-hand-t-ro/",
+    "title": "英York大など、3Dプリントで作る約3万2000円の3本指ロボットハンドを開発 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "英York大学などの研究チームが、貼り付いた物や埋まった物を取り除く作業向けの3本指ロボットハンド「DexRemo」を開発し、設計データを公開した。部品はPLAの3Dプリントで部品代約3万2000円。指先の力を手首基準にそろえると、作業の成功率が24％から83％に上がった。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/11/image-257.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-30",
+ "lang": "en",
+ "seconds": 93.77,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.144,
+   "show": "Good morning, and welcome to Mono Radio. It's Monday, November 30.",
+   "part": 0
+  },
+  {
+   "start": 5.394,
+   "end": 7.997,
+   "show": "Today we have five stories on AI and 3D.",
+   "part": 0
+  },
+  {
+   "start": 9.047,
+   "end": 16.193,
+   "show": "Let's start with AI. Liquid AI has released d1.3-ultra, a model built for making decisions.",
+   "part": 1
+  },
+  {
+   "start": 16.443,
+   "end": 21.606,
+   "show": "What's neat is that it returns a probability for each option, not text.",
+   "part": 1
+  },
+  {
+   "start": 21.856,
+   "end": 26.741,
+   "show": "In independent evaluation, it's tied for first among 27 models.",
+   "part": 1
+  },
+  {
+   "start": 27.791,
+   "end": 33.274,
+   "show": "Next, building 3D spaces. Hololab has started offering Arrival.Space in Japan.",
+   "part": 2
+  },
+  {
+   "start": 33.524,
+   "end": 39.241,
+   "show": "Apparently you can place 3D models and animations just by describing them in words.",
+   "part": 2
+  },
+  {
+   "start": 40.291,
+   "end": 43.769,
+   "show": "Now, an update to FDMfier, an add-on for Blender.",
+   "part": 3
+  },
+  {
+   "start": 44.019,
+   "end": 47.965,
+   "show": "It can create layer lines and internal infill as editable mesh.",
+   "part": 3
+  },
+  {
+   "start": 48.215,
+   "end": 49.922,
+   "show": "And the best part is, it's free.",
+   "part": 3
+  },
+  {
+   "start": 50.972,
+   "end": 55.388,
+   "show": "A slicer update too. OrcaSlicer 2.5.3 is out.",
+   "part": 4
+  },
+  {
+   "start": 55.638,
+   "end": 60.075,
+   "show": "A bug that wasted extra material in multicolor printing has been fixed.",
+   "part": 4
+  },
+  {
+   "start": 60.325,
+   "end": 62.928,
+   "show": "Print time estimates are more accurate now, too.",
+   "part": 4
+  },
+  {
+   "start": 63.978,
+   "end": 70.399,
+   "show": "And finally, robots. York University and others built a robot hand for about $200.",
+   "part": 5
+  },
+  {
+   "start": 70.649,
+   "end": 74.575,
+   "show": "It's made from 3D printed parts and twelve off-the-shelf servos.",
+   "part": 5
+  },
+  {
+   "start": 74.825,
+   "end": 78.515,
+   "show": "Being able to experiment on a budget is great news for research.",
+   "part": 5
+  },
+  {
+   "start": 79.565,
+   "end": 87.8,
+   "show": "Today's highlights: FDMfier for shaping printed layers, and Arrival.Space for building 3D spaces from words.",
+   "part": 6
+  },
+  {
+   "start": 88.05,
+   "end": 91.719,
+   "show": "That's all for today. This was Mono Radio. See you next time!",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.047
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.047,
+   "end": 27.791
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 27.791,
+   "end": 40.291
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 40.291,
+   "end": 50.972
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 50.972,
+   "end": 63.978
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 63.978,
+   "end": 79.565
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 79.565,
+   "end": 93.769
+  }
+ ],
+ "made_at": "2026-11-30T06:12:49"
+}

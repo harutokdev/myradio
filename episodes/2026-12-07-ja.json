@@ -1,0 +1,356 @@
+{
+ "title": "ミニマックスM4とサーキットプランの朝",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月七日月曜日の朝になりました。",
+   "show": "おはようございます、ものラジオです。12月7日月曜日の朝になりました。"
+  },
+  {
+   "say": "今日は五本、気になるニュースをお届けします。",
+   "show": "今日は5本、気になるニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "MiniMax M4発表",
+   "points": [
+    "総2.74兆パラメータ",
+    "3,000部品超のロボット犬をCAD生成",
+    "モデル重みは数週間以内に公開予定"
+   ],
+   "url": "https://www.minimax.io/blog/m4",
+   "lines": [
+    {
+     "say": "まずは中国から、ミニマックスのエムフォーが発表されました。",
+     "show": "まずは中国から、MiniMax M4が発表されました。"
+    },
+    {
+     "say": "三千点以上の部品のロボット犬を、キャドで設計してみせました。",
+     "show": "3,000点以上の部品のロボット犬を、CADで設計してみせました。"
+    },
+    {
+     "say": "仕組みまでコードで作るのが面白いです。",
+     "show": "仕組みまでコードで作るのが面白いです。"
+    }
+   ],
+   "details": [
+    "活性は660億パラメータ、コンテキストは100万トークンのマルチモーダルモデルです。",
+    "BlenderやThree.jsを活用した分解表示なども披露されました。",
+    "まだ公開されていません。デモは開発元の選定例で、製造可能性は未検証です。"
+   ],
+   "link": {
+    "url": "https://www.minimax.io/blog/m4",
+    "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
+    "site": "MiniMax",
+    "description": "Allow us to introduce MiniMax M4. Natively multimodal with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1-million-token context window, it is the most intelligent mode",
+    "image": "https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp",
+    "icon": "https://www.minimax.io/favicon.ico"
+   }
+  },
+  {
+   "label": "CircuitPlan",
+   "points": [
+    "回路図の写真から配線手順",
+    "KiCad・LTspice図面も読込",
+    "MITライセンスで公開"
+   ],
+   "url": "https://github.com/boraiks/circuitplan.com#what-it-does",
+   "lines": [
+    {
+     "say": "続いては電子工作。サーキットプランは、回路図の写真からブレッドボードの配線手順を作ります。",
+     "show": "続いては電子工作。CircuitPlanは、回路図の写真からブレッドボードの配線手順を作ります。"
+    },
+    {
+     "say": "認識はエーアイ、配置は決まりごとの処理と、役割を分けているのが実用的です。",
+     "show": "認識はAI、配置は決まりごとの処理と、役割を分けているのが実用的です。"
+    }
+   ],
+   "details": [
+    "写真からClaudeが部品と接続関係を抽出し、利用者の確認後に挿入位置と配線を決めます。",
+    "AIを使わず、ブラウザ内で読み込めます。",
+    "現時点では830穴のブレッドボードに対応しています。初期版で、電気的な正しさは保証されません。"
+   ],
+   "link": {
+    "url": "https://github.com/boraiks/circuitplan.com#what-it-does",
+    "title": "GitHub - boraiks/circuitplan.com: Snap your schematic. Build it on a breadboard, step by step.",
+    "site": "GitHub",
+    "description": "Snap your schematic. Build it on a breadboard, step by step. - boraiks/circuitplan.com",
+    "image": "https://opengraph.githubassets.com/f2d6beff2fb8409283a1996545aa505be0184a1b95b1125b478497704a6efe09/boraiks/circuitplan.com",
+    "icon": null
+   }
+  },
+  {
+   "label": "富士通 PHOTON発表",
+   "points": [
+    "推論処理量が約10倍",
+    "国産35Bモデルを発表",
+    "運用コスト削減の可能性"
+   ],
+   "url": "https://global.fujitsu/ja-JP/pr/news/2026/12/04-02",
+   "lines": [
+    {
+     "say": "お次は日本から、富士通がフォトンという新しい仕組みを発表しました。",
+     "show": "お次は日本から、富士通がPHOTONという新しい仕組みを発表しました。"
+    },
+    {
+     "say": "長い文章の処理量が、約十倍になったそうです。",
+     "show": "長い文章の処理量が、約10倍になったそうです。"
+    },
+    {
+     "say": "同じ仕組みの国産モデルも一緒に発表です。",
+     "show": "同じ仕組みの国産モデルも一緒に発表です。"
+    }
+   ],
+   "details": [
+    "約100万トークンの長文を並列処理する試験での結果です。単一応答の速度が一律10倍という意味ではありません。",
+    "Kozuchi PHOTON 35B A3Bをゼロから学習し、顧客との実証実験を始めています。",
+    "長文を扱うRAGや企業内AIで期待されます。重みの一般公開は確認できていません。"
+   ],
+   "link": {
+    "url": "https://www.techno-edge.net/article/2026/12/04/5904.html",
+    "title": "富士通が推論処理を約10倍に高速化する「Kozuchi PHOTON」発表、既存のLLMを変換してGPUサーバー10台分を1台に | テクノエッジ TechnoEdge",
+    "site": "テクノエッジ TechnoEdge",
+    "description": "富士通は、既存のLLMを変換して推論処理を約10倍に高速化するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」を発表しました。12月4日から顧客との実証実験を開始します。",
+    "image": "https://www.techno-edge.net/imgs/ogp_f/36394.jpg",
+    "icon": "https://www.techno-edge.net/base/images/touch-icon-180.png?__=2026071401",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://global.fujitsu/ja-JP/pr/news/2026/12/04-02",
+    "error": "HTTPError",
+    "status": 429
+   }
+  },
+  {
+   "label": "ロボット用AI Ash",
+   "points": [
+    "π0.5を約60%小型化",
+    "Jetson 8GBで221〜230ms",
+    "RTX 5080でも約半減"
+   ],
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "lines": [
+    {
+     "say": "ロボットの話題もどうぞ。マルチバースコンピューティングが、ロボット用エーアイのアッシュを公開しました。",
+     "show": "ロボットの話題もどうぞ。Multiverse Computingが、ロボット用AIのAshを公開しました。"
+    },
+    {
+     "say": "八ギガのジェットソンの上で、クラウドなしで動くのがうれしいですね。",
+     "show": "8GBのJetsonの上で、クラウドなしで動くのがうれしいですね。"
+    }
+   ],
+   "details": [
+    "Multiverse ComputingがAsh-DroidとAsh-Liberoを公開しました。",
+    "Orin Nano SuperでTensorRTを使った1回の推論時間です。ピークメモリは約2.9GBでした。",
+    "開発元によれば、元モデルに比べ推論時間とメモリ使用量がほぼ半減しました。"
+   ],
+   "link": {
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "site": "huggingface.co",
+    "description": "A Blog post by Multiverse Computing on Hugging Face",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "ESP32製ピンボール",
+   "points": [
+    "ESP32で9個のソレノイド制御",
+    "3Dプリント部品が約150個",
+    "STLと配線表など公開"
+   ],
+   "url": "https://github.com/JackHillmann/tabletop-pinball#where-to-start",
+   "lines": [
+    {
+     "say": "最後は、スリーディープリント。イーエスピーサンジュウニ一枚で、卓上ピンボールが作られました。",
+     "show": "最後は、3Dプリント。ESP32一枚で、卓上ピンボールが作られました。"
+    },
+    {
+     "say": "ソレノイドが九個、部品は百五十個ほどと、本格的なのがすごいです。",
+     "show": "ソレノイドが9個、部品は150個ほどと、本格的なのがすごいです。"
+    }
+   ],
+   "details": [
+    "センサー、得点表示、照明と音もESP32一枚で制御します。",
+    "盤面は約406×760mmで、複数球を使うゲームにも対応します。",
+    "CAD生成スクリプトとファームウェアも公開。造形データは非商用、ファームウェアはMITです。"
+   ],
+   "link": {
+    "url": "https://github.com/JackHillmann/tabletop-pinball#where-to-start",
+    "title": "GitHub - JackHillmann/tabletop-pinball: A fully playable 3D-printed tabletop pinball machine: printed flippers, slings, saucer, spinner, ramp and trough, 9 sole",
+    "site": "GitHub",
+    "description": "A fully playable 3D-printed tabletop pinball machine: printed flippers, slings, saucer, spinner, ramp and trough, 9 solenoids, one ESP32 - JackHillmann/tabletop-pinball",
+    "image": "https://opengraph.githubassets.com/08e5d1858cf36afff87fff39bd4d9477208122ee6636b9a355be9fb3a462c0bd/JackHillmann/tabletop-pinball",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、サーキットプランとミニマックスのエムフォーです。",
+   "show": "今日の注目は、CircuitPlanとMiniMax M4です。"
+  },
+  {
+   "say": "役割を分ける設計やコードで作る発想が面白いですね。",
+   "show": "役割を分ける設計やコードで作る発想が面白いですね。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-07",
+ "lang": "ja",
+ "seconds": 86.25,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.867,
+   "show": "おはようございます、ものラジオです。12月7日月曜日の朝になりました。",
+   "part": 0
+  },
+  {
+   "start": 6.117,
+   "end": 9.074,
+   "show": "今日は5本、気になるニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 10.124,
+   "end": 14.137,
+   "show": "まずは中国から、MiniMax M4が発表されました。",
+   "part": 1
+  },
+  {
+   "start": 14.387,
+   "end": 18.609,
+   "show": "3,000点以上の部品のロボット犬を、CADで設計してみせました。",
+   "part": 1
+  },
+  {
+   "start": 18.859,
+   "end": 21.467,
+   "show": "仕組みまでコードで作るのが面白いです。",
+   "part": 1
+  },
+  {
+   "start": 22.517,
+   "end": 29.212,
+   "show": "続いては電子工作。CircuitPlanは、回路図の写真からブレッドボードの配線手順を作ります。",
+   "part": 2
+  },
+  {
+   "start": 29.462,
+   "end": 35.135,
+   "show": "認識はAI、配置は決まりごとの処理と、役割を分けているのが実用的です。",
+   "part": 2
+  },
+  {
+   "start": 36.185,
+   "end": 40.988,
+   "show": "お次は日本から、富士通がPHOTONという新しい仕組みを発表しました。",
+   "part": 3
+  },
+  {
+   "start": 41.238,
+   "end": 44.752,
+   "show": "長い文章の処理量が、約10倍になったそうです。",
+   "part": 3
+  },
+  {
+   "start": 45.002,
+   "end": 47.935,
+   "show": "同じ仕組みの国産モデルも一緒に発表です。",
+   "part": 3
+  },
+  {
+   "start": 48.985,
+   "end": 55.459,
+   "show": "ロボットの話題もどうぞ。Multiverse Computingが、ロボット用AIのAshを公開しました。",
+   "part": 4
+  },
+  {
+   "start": 55.709,
+   "end": 60.163,
+   "show": "8GBのJetsonの上で、クラウドなしで動くのがうれしいですね。",
+   "part": 4
+  },
+  {
+   "start": 61.213,
+   "end": 67.42,
+   "show": "最後は、3Dプリント。ESP32一枚で、卓上ピンボールが作られました。",
+   "part": 5
+  },
+  {
+   "start": 67.67,
+   "end": 72.682,
+   "show": "ソレノイドが9個、部品は150個ほどと、本格的なのがすごいです。",
+   "part": 5
+  },
+  {
+   "start": 73.732,
+   "end": 77.675,
+   "show": "今日の注目は、CircuitPlanとMiniMax M4です。",
+   "part": 6
+  },
+  {
+   "start": 77.925,
+   "end": 81.95,
+   "show": "役割を分ける設計やコードで作る発想が面白いですね。",
+   "part": 6
+  },
+  {
+   "start": 82.2,
+   "end": 84.205,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.124
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.124,
+   "end": 22.517
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 22.517,
+   "end": 36.185
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 36.185,
+   "end": 48.985
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 48.985,
+   "end": 61.213
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 61.213,
+   "end": 73.732
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 73.732,
+   "end": 86.255
+  }
+ ],
+ "made_at": "2026-12-07T06:12:11"
+}

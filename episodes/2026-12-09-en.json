@@ -1,0 +1,370 @@
+{
+ "title": "3D generation in 18 seconds on average! Hi3D Flash is buzzing",
+ "opening": [
+  {
+   "say": "Good morning, this is Mono Radio. It's Wednesday morning, December ninth.",
+   "show": "Good morning, this is Mono Radio. It's Wednesday morning, December 9."
+  },
+  {
+   "say": "We have five stories for you today.",
+   "show": "We have 5 stories for you today."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights were fast three D generation and a chimney idea for fanless cooling.",
+   "show": "Today's highlights: fast 3D generation and a chimney idea for fanless cooling."
+  },
+  {
+   "say": "Have a great day. This was Mono Radio.",
+   "show": "Have a great day. This was Mono Radio."
+  }
+ ],
+ "news": [
+  {
+   "label": "Hi3D Flash generates in 18 seconds",
+   "points": [
+    "Generates 3D shapes from images",
+    "Average generation time of 18 seconds",
+    "Shape-only from about $0.003"
+   ],
+   "details": [
+    "A new model that generates 3D shapes from images has been released.",
+    "Few-step distillation, mixed-precision computation, and mesh post-processing optimization reportedly cut the time.",
+    "Textured output costs about $0.006. A standard plan at about $20 a month lets you generate up to 1,000 models."
+   ],
+   "lines": [
+    {
+     "say": "First up, Hi three D version three point zero Flash, which makes three D shapes from images.",
+     "show": "First, Hi3D V3.0 Flash, which makes 3D shapes from images."
+    },
+    {
+     "say": "Generating a shape takes eighteen seconds on average, which is really fast.",
+     "show": "Generating a shape takes 18 seconds on average, which is really fast."
+    },
+    {
+     "say": "The pricing sounds reasonable too, so you'll want to try lots of ideas.",
+     "show": "The pricing sounds reasonable too, so you'll want to try lots of ideas."
+    }
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000009.000188344.html",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000188344.html",
+    "title": "Hi3D、「Hi3D AI V3.0 Flash」を発表 ― AI 3Dモデル生成のスピードとコスト効率に新たな基準",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "OCEANO HK HOLDING LIMITEDのプレスリリース（2026年12月8日 18時29分）Hi3D、「Hi3D AI V3.0 Flash」を発表 ― AI 3Dモデル生成のスピードとコスト効率に新たな基準",
+    "image": "https://prcdn.freetls.fastly.net/release_image/188344/9/188344-9-76bf0f85a3af5da8521224fd224464af-960x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "Cohere releases speech recognition",
+   "points": [
+    "Supports 14 languages including Japanese",
+    "Two models: 2B and 450M",
+    "30% fewer English recognition errors"
+   ],
+   "details": [
+    "It also offers word-level timestamps and automatic language detection.",
+    "It's released under Apache 2.0. The compact Nano version is 450M.",
+    "The developer says the standard model cuts errors by 30% compared with the original, and Nano also beats the original's English accuracy."
+   ],
+   "lines": [
+    {
+     "say": "Next, Cohere's speech recognition AI, Transcribe two.",
+     "show": "Next, Cohere's speech recognition AI, Transcribe 2."
+    },
+    {
+     "say": "It supports fourteen languages including Japanese, and it's out under a license anyone can use.",
+     "show": "It supports 14 languages including Japanese, under a license anyone can use."
+    },
+    {
+     "say": "It's nice that there's a small Nano version too.",
+     "show": "It's nice that there's a small Nano version too."
+    }
+   ],
+   "url": "https://docs.cohere.com/changelog/transcribe-2",
+   "link": {
+    "url": "https://docs.cohere.com/changelog/transcribe-2",
+    "title": "Cohere Documentation",
+    "site": "Cohere Documentation",
+    "description": "Announcement for Cohere Transcribe 2 and Transcribe 2 Nano, open-weight speech recognition models with word-level timestamps and automatic language detection.",
+    "image": "https://docs.cohere.com/assets/images/f1cc130-cohere_meta_image.jpg",
+    "icon": null
+   }
+  },
+  {
+   "label": "Reconfigurable robot hand",
+   "points": [
+    "Power transmission via ball chain",
+    "Fingers rearranged to suit the task",
+    "On display at SI2026"
+   ],
+   "details": [
+    "It features a power transmission mechanism that uses a ball chain.",
+    "This prototype lets you change its configuration, such as the fingers, to fit the task.",
+    "At the December 10 research presentation, applications to object manipulation with a VLA model are planned to be introduced."
+   ],
+   "lines": [
+    {
+     "say": "Now for some robot news.",
+     "show": "Now for some robot news."
+    },
+    {
+     "say": "Japan's Thinker unveiled Re Chain Hand, a reconfigurable robot hand driven by a ball chain.",
+     "show": "Japan's Thinker unveiled ReChain Hand, a reconfigurable ball-chain robot hand."
+    },
+    {
+     "say": "It's fascinating that the finger layout can be changed to match the task.",
+     "show": "It's fascinating that the finger layout can change to match the task."
+    }
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000097.000106143.html",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000097.000106143.html",
+    "title": "作業フィールドに応じて組み替えて使うモジュール型ロボットハンド コンセプトモデル「ReChain Hand」をSI2026で発表",
+    "site": "プレスリ\u0000\u0000リース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社Thinkerのプレスリリース（2026年12月8日 09時30分）作業フィールドに応じて組み替えて使うモジュール型ロボットハンド コンセプトモデル「ReChain Hand」をSI2026で発表",
+    "image": "https://prcdn.freetls.fastly.net/release_image/106143/97/106143-97-0133856b1d29c37f5ab237c296ce8b1d-1917x1065.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "3D-printed chimney for cooling",
+   "points": [
+    "Detachable chimney-shaped part",
+    "Thermal resistance cut by 27.4%",
+    "A rounded inlet works better"
+   ],
+   "details": [
+    "Added to an existing radial heat sink, it improves natural convection.",
+    "The design came from conditions with a 20°C difference from the surroundings. These are computed results.",
+    "A rounded inlet tended to reduce flow separation and resistance."
+   ],
+   "lines": [
+    {
+     "say": "Let's get a little hands-on with electronics too.",
+     "show": "Let's get a little hands-on with electronics too."
+    },
+    {
+     "say": "A detachable three D printed chimney cuts an L E D heat sink's thermal resistance by twenty seven point four percent.",
+     "show": "A 3D-printed chimney cuts an LED heat sink's thermal resistance by 27.4%."
+    },
+    {
+     "say": "Cooling without a fan, that's intriguing.",
+     "show": "Cooling without a fan, that's intriguing."
+    }
+   ],
+   "url": "https://www.prnewswire.com/news-releases/seoultech-research-finds-detachable-3d-printed-chimneys-boost-passive-cooling-in-led-heat-sinks-302958065.html",
+   "link": {
+    "url": "https://www.prnewswire.com/news-releases/seoultech-research-finds-detachable-3d-printed-chimneys-boost-passive-cooling-in-led-heat-sinks-302958065.html",
+    "title": "SEOULTECH Research Finds Detachable 3D-Printed Chimneys Boost Passive Cooling in LED Heat Sinks",
+    "site": "www.prnewswire.com",
+    "description": "/PRNewswire/ -- A detachable chimney could offer a practical way to improve passive cooling in extruded radial heat sinks used in high-power light-emitting...",
+    "image": "https://mmx.prnewswire.com/media/MS2047945/Chimney-geometry.jpg?id=OA3115192&p=facebook",
+    "icon": null
+   }
+  },
+  {
+   "label": "Motion generation from video",
+   "points": [
+    "Recovers motion from markerless video",
+    "Exports to FBX, BVH, and VMD",
+    "Sends skeletons to Blender"
+   ],
+   "details": [
+    "It recovers skeletal motion for multiple people and can correct the timing of foot and hand contact.",
+    "You can retarget to characters such as Mixamo, VRM, and PMX.",
+    "You can send the skeleton and bake it to an Action. It's an open-source tool."
+   ],
+   "lines": [
+    {
+     "say": "Last up, R G B Mo Cap.",
+     "show": "Last up, RGB MoCap."
+    },
+    {
+     "say": "It recovers motion from markerless video, and you can edit it in Blender.",
+     "show": "It recovers motion from markerless video, and you can edit it in Blender."
+    },
+    {
+     "say": "It looks like it could cut down on manual keyframing work.",
+     "show": "It looks like it could cut down on manual keyframing work."
+    }
+   ],
+   "url": "https://github.com/toyxyz/toyxyz_RGBMocap/blob/main/README.md#features",
+   "link": {
+    "url": "https://github.com/toyxyz/toyxyz_RGBMocap/blob/main/README.md#features",
+    "title": "toyxyz_RGBMocap/README.md at main · toyxyz/toyxyz_RGBMocap",
+    "site": "GitHub",
+    "description": "Native Windows video motion capture, contact correction, humanoid retargeting, and FBX/VMD export. - toyxyz/toyxyz_RGBMocap",
+    "image": "https://opengraph.githubassets.com/8fba4f54a6de28a25236f5aa06795afa15e98cc602594241d31e390f74ef1d0b/toyxyz/toyxyz_RGBMocap",
+    "icon": null
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-09",
+ "lang": "en",
+ "seconds": 85.66,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.08,
+   "show": "Good morning, this is Mono Radio. It's Wednesday morning, December 9.",
+   "part": 0
+  },
+  {
+   "start": 5.33,
+   "end": 7.271,
+   "show": "We have 5 stories for you today.",
+   "part": 0
+  },
+  {
+   "start": 8.321,
+   "end": 14.167,
+   "show": "First, Hi3D V3.0 Flash, which makes 3D shapes from images.",
+   "part": 1
+  },
+  {
+   "start": 14.417,
+   "end": 18.79,
+   "show": "Generating a shape takes 18 seconds on average, which is really fast.",
+   "part": 1
+  },
+  {
+   "start": 19.04,
+   "end": 23.179,
+   "show": "The pricing sounds reasonable too, so you'll want to try lots of ideas.",
+   "part": 1
+  },
+  {
+   "start": 24.229,
+   "end": 27.599,
+   "show": "Next, Cohere's speech recognition AI, Transcribe 2.",
+   "part": 2
+  },
+  {
+   "start": 27.849,
+   "end": 33.481,
+   "show": "It supports 14 languages including Japanese, under a license anyone can use.",
+   "part": 2
+  },
+  {
+   "start": 33.731,
+   "end": 36.334,
+   "show": "It's nice that there's a small Nano version too.",
+   "part": 2
+  },
+  {
+   "start": 37.384,
+   "end": 38.92,
+   "show": "Now for some robot news.",
+   "part": 3
+  },
+  {
+   "start": 39.17,
+   "end": 45.293,
+   "show": "Japan's Thinker unveiled ReChain Hand, a reconfigurable ball-chain robot hand.",
+   "part": 3
+  },
+  {
+   "start": 45.543,
+   "end": 49.447,
+   "show": "It's fascinating that the finger layout can change to match the task.",
+   "part": 3
+  },
+  {
+   "start": 50.497,
+   "end": 53.035,
+   "show": "Let's get a little hands-on with electronics too.",
+   "part": 4
+  },
+  {
+   "start": 53.285,
+   "end": 61.328,
+   "show": "A 3D-printed chimney cuts an LED heat sink's thermal resistance by 27.4%.",
+   "part": 4
+  },
+  {
+   "start": 61.578,
+   "end": 63.775,
+   "show": "Cooling without a fan, that's intriguing.",
+   "part": 4
+  },
+  {
+   "start": 64.825,
+   "end": 66.681,
+   "show": "Last up, RGB MoCap.",
+   "part": 5
+  },
+  {
+   "start": 66.931,
+   "end": 71.091,
+   "show": "It recovers motion from markerless video, and you can edit it in Blender.",
+   "part": 5
+  },
+  {
+   "start": 71.341,
+   "end": 74.477,
+   "show": "It looks like it could cut down on manual keyframing work.",
+   "part": 5
+  },
+  {
+   "start": 75.527,
+   "end": 80.775,
+   "show": "Today's highlights: fast 3D generation and a chimney idea for fanless cooling.",
+   "part": 6
+  },
+  {
+   "start": 81.025,
+   "end": 83.607,
+   "show": "Have a great day. This was Mono Radio.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.321
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.321,
+   "end": 24.229
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 24.229,
+   "end": 37.384
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 37.384,
+   "end": 50.497
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 50.497,
+   "end": 64.825
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 64.825,
+   "end": 75.527
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 75.527,
+   "end": 85.657
+  }
+ ],
+ "made_at": "2026-12-09T06:12:48"
+}

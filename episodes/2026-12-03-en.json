@@ -1,0 +1,330 @@
+{
+ "title": "Turn Images into Editable SVG!",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. It's Thursday, December third, and here's your morning news.",
+   "show": "Good morning, and welcome to Mono Radio. It's Thursday, December 3, and here's your morning news."
+  },
+  {
+   "say": "Today we've got five stories from the worlds of A I and three D.",
+   "show": "Today we've got five stories from the worlds of AI and 3D."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights were an A I that turns images into editable data, and automation for print preparation.",
+   "show": "Today's highlights: an AI that turns images into editable data, and automated print prep."
+  },
+  {
+   "say": "That's all for today. See you tomorrow, from Mono Radio.",
+   "show": "That's all for today. See you tomorrow, from Mono Radio."
+  }
+ ],
+ "news": [
+  {
+   "label": "Baidu releases Unlimited-SVG",
+   "points": [
+    "Turns images into editable SVG",
+    "Released under the MIT license",
+    "Fine text and photos remain hard"
+   ],
+   "details": [
+    "This model analyzes the shapes, text, and colors of an image and generates editable SVG code.",
+    null,
+    "In third-party trials, logos and diagrams were reproduced well, but fine text and photos remained a challenge."
+   ],
+   "lines": [
+    {
+     "say": "Let's start with Baidu. They've released Unlimited S V G, a model that turns images into editable S V G files.",
+     "show": "Let's start with Baidu. They've released Unlimited-SVG, which turns images into editable SVG files."
+    },
+    {
+     "say": "It handles logos and diagrams nicely, but fine text and photos are still tricky.",
+     "show": "It handles logos and diagrams nicely, but fine text and photos are still tricky."
+    }
+   ],
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "link": {
+    "url": "https://huggingface.co/baidu/Unlimited-SVG",
+    "title": "baidu/Unlimited-SVG · Hugging Face",
+    "site": "huggingface.co",
+    "description": "Image-Text-to-Text model with 3B parameters. Download, explore files and run it on Hugging Face.",
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "Amazon's 1.1T-parameter model Ergo",
+   "points": [
+    "1.1 trillion parameter MoE in total",
+    "Supports a one million token context",
+    "Input is $1 per million tokens"
+   ],
+   "details": [
+    "It activates 55B parameters and targets software development and long tasks. Holding all the weights takes large-scale compute, so it isn't meant for personal GPUs.",
+    "On Amazon Bedrock, it's offered at a stated speed of over 400 output tokens per second.",
+    "Output costs $3 per million tokens. The company's DeepSWE score is 74.2 percent."
+   ],
+   "lines": [
+    {
+     "say": "Next, Amazon has released a big model too. It's called Ergo, an open weight model with one point one trillion parameters in total.",
+     "show": "Next, Amazon has released a big model too. It's called Ergo, an open-weight model with 1.1 trillion parameters in total."
+    },
+    {
+     "say": "It's built for development agents, and its selling points are speed and low cost.",
+     "show": "It's built for development agents, and its selling points are speed and low cost."
+    }
+   ],
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "link": {
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "title": "Introducing Amazon Ergo",
+    "site": "Amazon News",
+    "description": "A fast, cost-effective frontier open-weights model for software engineering and agentic workflows.",
+    "image": "https://assets.aboutamazon.com/dims4/default/d7e762c/2147483647/strip/true/crop/1920x960+0+60/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F6b%2F67%2F1ebd35c1479095515c9910b81bb5%2Famazon-ergo-amazon-news.jpg",
+    "icon": "https://www.aboutamazon.com/_next/static/media/apple-touch-icon.706b1b87.png"
+   }
+  },
+  {
+   "label": "Automating resin print prep",
+   "points": [
+    "Just give an STL and a count",
+    "From auto layout to format conversion",
+    "No output if inspection fails"
+   ],
+   "details": [
+    null,
+    "It generates tree supports, slices with PrusaSlicer, inspects each layer image, and converts formats with UVtools.",
+    "If a plate fails inspection, no print file is produced."
+   ],
+   "lines": [
+    {
+     "say": "Now to 3D printing. A tool called S L A auto prep has arrived, automating resin print preparation with a single command.",
+     "show": "Now to 3D printing. A tool called sla-autoprep automates resin print preparation with a single command."
+    },
+    {
+     "say": "It's reassuring that plates that fail inspection won't produce a file.",
+     "show": "It's reassuring that plates that fail inspection won't produce a file."
+    }
+   ],
+   "url": "https://github.com/bassknoppix/sla-autoprep#できること",
+   "link": {
+    "url": "https://github.com/bassknoppix/sla-autoprep#できること",
+    "title": "GitHub - bassknoppix/sla-autoprep: 光造形（mSLA）スライスデータ作成の自動化: STL → 配置・樹状サポート → PrusaSlicer → 検査 → UVtools → Klipper zip",
+    "site": "GitHub",
+    "description": "光造形（mSLA）スライスデータ作成の自動化: STL → 配置・樹状サポート → PrusaSlicer → 検査 → UVtools → Klipper zip - bassknoppix/sla-autoprep",
+    "image": "https://opengraph.githubassets.com/c71b6daadf035916c6c7469f96cb2270cffa520c87d3b0817ebc27f204b67885/bassknoppix/sla-autoprep",
+    "icon": null
+   }
+  },
+  {
+   "label": "AI-powered Blender fork Angelo",
+   "points": [
+    "Adds quad retopology",
+    "Rig creation and retargeting",
+    "Guide the AI by drawing on views"
+   ],
+   "details": [
+    "You can use it through the AI or by hand.",
+    "It adds UV layout, game-ready rigs, retargeting, and more.",
+    "You discuss a work plan with the AI agent before it edits the scene, and you can also give instructions by drawing on images or the 3D view."
+   ],
+   "lines": [
+    {
+     "say": "One more from the 3D world: Angelo two point one, a Blender fork with built in A I.",
+     "show": "One more from the 3D world: Angelo 2.1, a Blender fork with built-in AI."
+    },
+    {
+     "say": "It adds quad retopology and rig creation, and you can use it with the A I or by hand.",
+     "show": "It adds quad retopology and rig creation, and you can use it with the AI or by hand."
+    }
+   ],
+   "url": "https://angelo.studio/whats-new",
+   "link": {
+    "url": "https://angelo.studio/whats-new",
+    "title": "What's new in Angelo 2.1 — Angelo",
+    "site": "Angelo",
+    "description": "Angelo 2.1: Retopology that finished 42 of 42 held-out meshes where QuadriFlow finished 22, Plan first, Mark up a picture, Shape Cut, UV Layout, retargeting and game rigs, Scatter and Camera Look.",
+    "image": "https://angelo.studio/og/features.jpg",
+    "icon": null
+   }
+  },
+  {
+   "label": "Aptpod streamz beta",
+   "points": [
+    "Unifies sensors, video, and 3D",
+    "No-code dashboards",
+    "Expanding data source support"
+   ],
+   "details": [
+    "It can show sensor signals, CAN, camera video, LiDAR point clouds, ROS messages, and more, synchronized on a timeline.",
+    "You build dashboards by combining widgets for graphs, video, maps, and 3D views.",
+    "Support for MQTT, ROS, local files, and more is in progress. It's currently in beta."
+   ],
+   "lines": [
+    {
+     "say": "And finally, from Japan: Aptpod has released a beta of streamz.",
+     "show": "And finally, from Japan: Aptpod has released a beta of streamz."
+    },
+    {
+     "say": "It lines up sensors, video, and point clouds on a timeline, so you can build dashboards without writing code.",
+     "show": "It lines up sensors, video, and point clouds on a timeline, so you can build dashboards without code."
+    },
+    {
+     "say": "The appeal is seeing all kinds of data on one screen.",
+     "show": "The appeal is seeing all kinds of data on one screen."
+    }
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000049.000034585.html",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000034585.html",
+    "title": "アプトポッド、次世代の可視化アプリケーション基盤「streamz™」のベータ版をリリース",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社アプトポッドのプレスリリース（2026年12月2日 10時02分）アプトポッド、次世代の可視化アプリケーション基盤「streamz™」のベータ版をリリース",
+    "image": "https://prcdn.freetls.fastly.net/release_image/34585/49/34585-49-971ca09622eef25a946f87e220c3b1d6-1200x630.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-03",
+ "lang": "en",
+ "seconds": 93.25,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.573,
+   "show": "Good morning, and welcome to Mono Radio. It's Thursday, December 3, and here's your morning news.",
+   "part": 0
+  },
+  {
+   "start": 6.823,
+   "end": 10.599,
+   "show": "Today we've got five stories from the worlds of AI and 3D.",
+   "part": 0
+  },
+  {
+   "start": 11.649,
+   "end": 19.5,
+   "show": "Let's start with Baidu. They've released Unlimited-SVG, which turns images into editable SVG files.",
+   "part": 1
+  },
+  {
+   "start": 19.75,
+   "end": 24.913,
+   "show": "It handles logos and diagrams nicely, but fine text and photos are still tricky.",
+   "part": 1
+  },
+  {
+   "start": 25.963,
+   "end": 34.603,
+   "show": "Next, Amazon has released a big model too. It's called Ergo, an open-weight model with 1.1 trillion parameters in total.",
+   "part": 2
+  },
+  {
+   "start": 34.853,
+   "end": 39.354,
+   "show": "It's built for development agents, and its selling points are speed and low cost.",
+   "part": 2
+  },
+  {
+   "start": 40.404,
+   "end": 48.831,
+   "show": "Now to 3D printing. A tool called sla-autoprep automates resin print preparation with a single command.",
+   "part": 3
+  },
+  {
+   "start": 49.081,
+   "end": 52.942,
+   "show": "It's reassuring that plates that fail inspection won't produce a file.",
+   "part": 3
+  },
+  {
+   "start": 53.992,
+   "end": 59.624,
+   "show": "One more from the 3D world: Angelo 2.1, a Blender fork with built-in AI.",
+   "part": 4
+  },
+  {
+   "start": 59.874,
+   "end": 65.186,
+   "show": "It adds quad retopology and rig creation, and you can use it with the AI or by hand.",
+   "part": 4
+  },
+  {
+   "start": 66.236,
+   "end": 70.375,
+   "show": "And finally, from Japan: Aptpod has released a beta of streamz.",
+   "part": 5
+  },
+  {
+   "start": 70.625,
+   "end": 77.046,
+   "show": "It lines up sensors, video, and point clouds on a timeline, so you can build dashboards without code.",
+   "part": 5
+  },
+  {
+   "start": 77.296,
+   "end": 80.091,
+   "show": "The appeal is seeing all kinds of data on one screen.",
+   "part": 5
+  },
+  {
+   "start": 81.141,
+   "end": 87.541,
+   "show": "Today's highlights: an AI that turns images into editable data, and automated print prep.",
+   "part": 6
+  },
+  {
+   "start": 87.791,
+   "end": 91.204,
+   "show": "That's all for today. See you tomorrow, from Mono Radio.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 11.649
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.649,
+   "end": 25.963
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 25.963,
+   "end": 40.404
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 40.404,
+   "end": 53.992
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 53.992,
+   "end": 66.236
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 66.236,
+   "end": 81.141
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 81.141,
+   "end": 93.254
+  }
+ ],
+ "made_at": "2026-12-03T12:46:05"
+}

@@ -1,0 +1,379 @@
+{
+ "title": "From Photos to 3D! Molmo 3 and a Tool Storage Skill",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. It's Saturday, December fifth.",
+   "show": "Good morning, and welcome to Mono Radio. It's Saturday, December 5."
+  },
+  {
+   "say": "Today we have five stories on A I and three D.",
+   "show": "Today we have five stories on AI and 3D."
+  }
+ ],
+ "news": [
+  {
+   "label": "Qwen4's First Open-Weight Model",
+   "points": [
+    "Released under Apache 2.0",
+    "Supports a 1M-token context",
+    "About 3.8B active parameters"
+   ],
+   "details": [
+    "This MoE model accepts text, images, and video as input, and it has been released under Apache 2.0.",
+    "Distributions such as GGUF and FP8 were ready on day one, along with support for llama.cpp, vLLM, MLX, and more.",
+    "The core is about 35B parameters, but with extra embeddings the total size is about 56B. Active parameters alone don't determine the memory you need."
+   ],
+   "lines": [
+    {
+     "say": "First up, the very first open-weight model from Qwen four.",
+     "show": "First up, the very first open-weight model from Qwen4."
+    },
+    {
+     "say": "It takes text, images, and video as input, and it's out under the Apache two point zero license.",
+     "show": "It takes text, images, and video as input, and it's out under the Apache 2.0 license."
+    },
+    {
+     "say": "It also supports a context of one million tokens.",
+     "show": "It also supports a context of one million tokens."
+    }
+   ],
+   "url": "https://huggingface.co/blog/qwen4",
+   "link": {
+    "url": "https://huggingface.co/blog/qwen4",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "site": "huggingface.co",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+    "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "Molmo 3 Estimates 3D Positions",
+   "points": [
+    "Distance, surface orientation, 3D position",
+    "Points, masks, and 3D boxes",
+    "83.0% on Depth-Eval"
+   ],
+   "details": [
+    "These 4B and 8B vision-language models can also estimate matching points across multiple views, as well as depth.",
+    "They point to objects you describe in plain language, using points, masks, or 3D bounding boxes.",
+    "The 8B model scored 83.0%, versus 62.0% for Gemini 4 Argon. The evaluation was done by the developer."
+   ],
+   "lines": [
+    {
+     "say": "Next, Molmo three from A I two.",
+     "show": "Next, Molmo 3 from Ai2."
+    },
+    {
+     "say": "From an image, it estimates distance, surface orientation, and even three D position.",
+     "show": "From an image, it estimates distance, surface orientation, and even 3D position."
+    },
+    {
+     "say": "I love that you can describe something in words, and it points it out with dots or boxes.",
+     "show": "I love that you can describe something in words, and it points it out with dots or boxes."
+    }
+   ],
+   "url": "https://allenai.org/blog/molmo3",
+   "link": {
+    "url": "https://allenai.org/blog/molmo3",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model  | Ai2",
+    "site": "allenai.org",
+    "description": "Molmo 3 is an open vision-language model family combining 3D perception, visual grounding, and spatial and embodied reasoning with general image and video understanding, with 4B and 8B weights, traini",
+    "image": "https://www.datocms-assets.com/64837/1796287726-image4.png",
+    "icon": "https://allenai.org/icon.png?56c26b049606f4e5"
+   }
+  },
+  {
+   "label": "FreeCAD 26.3 Is Out",
+   "points": [
+    "Volume, mass, center of mass panel",
+    "Background recomputation",
+    "3+2-axis machining on tilted planes"
+   ],
+   "details": [
+    "A new panel has been added that shows volume, mass, center of mass, and inertia.",
+    "It also supports editing multiple documents in parallel, and it's the first release on the new three-times-a-year schedule.",
+    "CAM now supports 3+2-axis machining on tilted planes, and the Sketcher gains a text tool."
+   ],
+   "lines": [
+    {
+     "say": "On the CAD side, we have FreeCAD twenty-six point three.",
+     "show": "On the CAD side, we have FreeCAD 26.3."
+    },
+    {
+     "say": "There's a new panel that shows volume, mass, and center of mass.",
+     "show": "There's a new panel that shows volume, mass, and center of mass."
+    },
+    {
+     "say": "It also handles multi-axis machining on tilted planes.",
+     "show": "It also handles multi-axis machining on tilted planes."
+    }
+   ],
+   "url": "https://www.freecad.org/news/freecad-26-3-is-out/",
+   "link": {
+    "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+    "title": "Release FreeCAD 26.3 · FreeCAD/FreeCAD",
+    "site": "GitHub",
+    "description": "🎉 FreeCAD 26.3 is out!\nThis is the first release on our new schedule of three releases per year with calendar-based version numbers, so 26.3 follows 1.1: nothing was skipped and nothing was renamed...",
+    "image": "https://opengraph.githubassets.com/3aaf91ec2d30716006ee14e81b2420c4bb5a8c5470727170f504d71d1fe9690b/FreeCAD/FreeCAD/releases/tag/26.3",
+    "icon": null,
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://www.freecad.org/news/freecad-26-3-is-out/",
+    "title": "FreeCAD 26.3 is out!",
+    "site": "FreeCAD",
+    "description": "We’ve just released FreeCAD 26.3 with numerous new features, quality-of-life improvements, and fixes.\nThis is the first release on our new schedule of three releases per year with calendar-based versi",
+    "image": null,
+    "icon": "https://www.freecad.org/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "Tool Storage Generated from a Photo",
+   "points": [
+    "Photo on paper, scaled to real size",
+    "STL output via OpenSCAD",
+    "SVG and DXF output too"
+   ],
+   "details": [
+    "Place a tool on a sheet printed with markers and take a photo. The skill corrects perspective distortion and extracts the outline at real-world size.",
+    "Claude decides on the layout and the finger notches, generates Gridfinity-standard storage, and outputs an STL.",
+    "It also supports fit checks using a real-size paper print. Fit with the actual tool needs to be confirmed beforehand."
+   ],
+   "lines": [
+    {
+     "say": "Next, a Claude skill that makes storage from a photo of your tool.",
+     "show": "Next, a Claude skill that makes storage from a photo of your tool."
+    },
+    {
+     "say": "From a photo taken on a sheet of paper, it extracts the outline at real size.",
+     "show": "From a photo taken on a sheet of paper, it extracts the outline at real size."
+    },
+    {
+     "say": "Then it builds Gridfinity storage from that and outputs an S T L file.",
+     "show": "Then it builds Gridfinity storage from that and outputs an STL file."
+    }
+   ],
+   "url": "https://github.com/aaldrich29/gridfinity-workshop#example-photo-to-printed-bin",
+   "link": {
+    "url": "https://github.com/aaldrich29/gridfinity-workshop#example-photo-to-printed-bin",
+    "title": "GitHub - aaldrich29/gridfinity-workshop: Claude skill + Claude Code plugin: design Gridfinity bins, baseplates and custom tool bins traced from a photo (OpenSCA",
+    "site": "GitHub",
+    "description": "Claude skill + Claude Code plugin: design Gridfinity bins, baseplates and custom tool bins traced from a photo (OpenSCAD) - aaldrich29/gridfinity-workshop",
+    "image": "https://opengraph.githubassets.com/dd91df8b9da9d3196d717f8e6b8e783367fc471be59f6568ba8de7bd1f795e3a/aaldrich29/gridfinity-workshop",
+    "icon": null
+   }
+  },
+  {
+   "label": "Robot Joint Module RMD-X V4.1",
+   "points": [
+    "Five models launched in Japan",
+    "Daisy-chain connection",
+    "Smallest model: 54,670 yen with tax"
+   ],
+   "details": [
+    "This new series integrates a motor, reducer, drive circuit, and dual encoders.",
+    "It also supports mounting from both front and back, plus automatic PID tuning.",
+    "The smallest model is 55 millimeters in diameter, weighs 330 grams, and has a peak torque of 11 newton meters. Peak torque is not the continuous rating."
+   ],
+   "lines": [
+    {
+     "say": "And finally, a robot joint module from Switch Science.",
+     "show": "And finally, a robot joint module from Switch Science."
+    },
+    {
+     "say": "The R M D X version four point one has launched in Japan in five models.",
+     "show": "The RMD-X V4.1 has launched in Japan in five models."
+    },
+    {
+     "say": "The smallest model costs fifty-four thousand six hundred seventy yen, tax included.",
+     "show": "The smallest model costs 54,670 yen, tax included."
+    }
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000255.000064534.html",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000255.000064534.html",
+    "title": "スイッチサイエンス 、 MyActuatorのロボット向け統合型アクチュエータ「RMD-X」の最新シリーズ「V4.1」を販売開始",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社スイッチサイエンスのプレスリリース（2026年12月3日 16時57分）スイッチサイエンス 、 MyActuatorのロボット向け統合型アクチュエータ「RMD-X」の最新シリーズ「V4.1」を販売開始",
+    "image": "https://prcdn.freetls.fastly.net/release_image/64534/255/64534-255-8776822732af5268916e83a01c1639bf-1600x900.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights are Molmo three and the Gridfinity skill. It's exciting to see the flow from photos to understanding the real world, and then on to CAD.",
+   "show": "Today's highlights are Molmo 3 and the Gridfinity skill. It's exciting to see the flow from photos to understanding the real world, and on to CAD."
+  },
+  {
+   "say": "That's all from Mono Radio.",
+   "show": "That's all from Mono Radio."
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-05",
+ "lang": "en",
+ "seconds": 92.29,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.123,
+   "show": "Good morning, and welcome to Mono Radio. It's Saturday, December 5.",
+   "part": 0
+  },
+  {
+   "start": 5.373,
+   "end": 7.975,
+   "show": "Today we have five stories on AI and 3D.",
+   "part": 0
+  },
+  {
+   "start": 9.025,
+   "end": 12.481,
+   "show": "First up, the very first open-weight model from Qwen4.",
+   "part": 1
+  },
+  {
+   "start": 12.731,
+   "end": 18.982,
+   "show": "It takes text, images, and video as input, and it's out under the Apache 2.0 license.",
+   "part": 1
+  },
+  {
+   "start": 19.232,
+   "end": 22.347,
+   "show": "It also supports a context of one million tokens.",
+   "part": 1
+  },
+  {
+   "start": 23.397,
+   "end": 25.274,
+   "show": "Next, Molmo 3 from Ai2.",
+   "part": 2
+  },
+  {
+   "start": 25.524,
+   "end": 30.879,
+   "show": "From an image, it estimates distance, surface orientation, and even 3D position.",
+   "part": 2
+  },
+  {
+   "start": 31.129,
+   "end": 35.971,
+   "show": "I love that you can describe something in words, and it points it out with dots or boxes.",
+   "part": 2
+  },
+  {
+   "start": 37.021,
+   "end": 40.819,
+   "show": "On the CAD side, we have FreeCAD 26.3.",
+   "part": 3
+  },
+  {
+   "start": 41.069,
+   "end": 44.631,
+   "show": "There's a new panel that shows volume, mass, and center of mass.",
+   "part": 3
+  },
+  {
+   "start": 44.881,
+   "end": 48.487,
+   "show": "It also handles multi-axis machining on tilted planes.",
+   "part": 3
+  },
+  {
+   "start": 49.537,
+   "end": 53.206,
+   "show": "Next, a Claude skill that makes storage from a photo of your tool.",
+   "part": 4
+  },
+  {
+   "start": 53.456,
+   "end": 58.128,
+   "show": "From a photo taken on a sheet of paper, it extracts the outline at real size.",
+   "part": 4
+  },
+  {
+   "start": 58.378,
+   "end": 62.794,
+   "show": "Then it builds Gridfinity storage from that and outputs an STL file.",
+   "part": 4
+  },
+  {
+   "start": 63.844,
+   "end": 67.087,
+   "show": "And finally, a robot joint module from Switch Science.",
+   "part": 5
+  },
+  {
+   "start": 67.337,
+   "end": 72.457,
+   "show": "The RMD-X V4.1 has launched in Japan in five models.",
+   "part": 5
+  },
+  {
+   "start": 72.707,
+   "end": 77.4,
+   "show": "The smallest model costs 54,670 yen, tax included.",
+   "part": 5
+  },
+  {
+   "start": 78.45,
+   "end": 88.263,
+   "show": "Today's highlights are Molmo 3 and the Gridfinity skill. It's exciting to see the flow from photos to understanding the real world, and on to CAD.",
+   "part": 6
+  },
+  {
+   "start": 88.513,
+   "end": 90.241,
+   "show": "That's all from Mono Radio.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.025
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.025,
+   "end": 23.397
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 23.397,
+   "end": 37.021
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 37.021,
+   "end": 49.537
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 49.537,
+   "end": 63.844
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 63.844,
+   "end": 78.45
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 78.45,
+   "end": 92.291
+  }
+ ],
+ "made_at": "2026-12-05T06:13:00"
+}

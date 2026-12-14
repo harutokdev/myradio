@@ -1,0 +1,379 @@
+{
+ "title": "Tencent's New 3D AI and Automated Exploded-View Animation",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. It's Wednesday morning, December second.",
+   "show": "Good morning, and welcome to Mono Radio. It's Wednesday morning, December 2."
+  },
+  {
+   "say": "We have five stories for you today.",
+   "show": "We have five stories for you today."
+  }
+ ],
+ "news": [
+  {
+   "label": "Tencent releases Hy3D 3.6",
+   "points": [
+    "New model with less surface noise",
+    "Generates shapes and PBR textures",
+    "VAE plus diffusion Transformer"
+   ],
+   "details": [
+    "It reduces surface noise on high-poly models and produces sharper detail in faces and clothing, as well as cleaner borders between armor and accessories.",
+    "It generates geometry and PBR textures, and is available through the Tencent Cloud TokenHub API.",
+    "It combines a VAE with a diffusion Transformer, and uses SFT and DPO in post-training."
+   ],
+   "lines": [
+    {
+     "say": "First up, Tencent has released Hy three D three point six, its latest three D generation AI.",
+     "show": "First up, Tencent has released Hy3D 3.6, its latest 3D generation AI."
+    },
+    {
+     "say": "Surface noise is reduced, so details in faces and clothing come out crisp and clear.",
+     "show": "Surface noise is reduced, so details in faces and clothing come out crisp and clear."
+    },
+    {
+     "say": "It can create both the shape and the textures together.",
+     "show": "It can create both the shape and the textures together."
+    }
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000019.000169400.html",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000019.000169400.html",
+    "title": "テンセント、Hy3D 3.6をリリース",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "Tencent Holdings Ltd.のプレスリリース（2026年12月1日 17時40分）テンセント、Hy3D 3.6をリリース",
+    "image": "https://prcdn.freetls.fastly.net/release_image/169400/19/169400-19-1e6894a60ab70891da4e1a1e90346df3-1000x563.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "Creality K3 launches in Japan",
+   "points": [
+    "Four independent nozzles, swap in 5 sec",
+    "159,900 yen including tax",
+    "Up to 85% less material waste"
+   ],
+   "details": [
+    "It is a KliTek-style FDM printer with four independent material paths, and the nozzle unit can be swapped in about five seconds.",
+    "The build volume is 260 by 260 by 260 millimeters. Different nozzle diameters and some flexible materials require optional accessories sold separately.",
+    "In the manufacturer's tests, material waste dropped by up to 85 percent and total print time by up to 80 percent compared with conventional single-nozzle printers. The reductions depend on print conditions."
+   ],
+   "lines": [
+    {
+     "say": "Next, a three D printer. Creality's K three is now on sale in Japan.",
+     "show": "Next, a 3D printer. Creality's K3 is now on sale in Japan."
+    },
+    {
+     "say": "It has four independent nozzles that can be swapped in about five seconds.",
+     "show": "It has four independent nozzles that can be swapped in about five seconds."
+    },
+    {
+     "say": "Material waste is reportedly cut by up to eighty-five percent.",
+     "show": "Material waste is reportedly cut by up to 85 percent."
+    }
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000020.000134538.html",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000020.000134538.html",
+    "title": "Creality、4ノズル独立交換システム搭載の新型3Dプリンター「K3」を発売",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社クリアリティ・ジャパンのプレスリリース（2026年12月1日 10時19分）Creality、4ノズル独立交換システム搭載の新型3Dプリンター「K3」を発売",
+    "image": "https://prcdn.freetls.fastly.net/release_image/134538/20/134538-20-d284caef96e1ef938e2719fca36ec1d3-1600x1600.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "StepFun releases Step 5",
+   "points": [
+    "600B total, 27B active MoE",
+    "One-million-token context",
+    "36% lower cost"
+   ],
+   "details": [
+    "It is a new model built for agents, and an official release of the weights has not been confirmed.",
+    "It accepts text, image, and video input.",
+    "According to the developer, output tokens per task fell by 53 percent and the weighted average API cost fell by 36 percent."
+   ],
+   "lines": [
+    {
+     "say": "Now to AI. Step five has been officially released.",
+     "show": "Now to AI. Step 5 has been officially released."
+    },
+    {
+     "say": "It supports a context of one million tokens, plus image and video input.",
+     "show": "It supports a context of one million tokens, plus image and video input."
+    },
+    {
+     "say": "The lower cost is worth noting, too.",
+     "show": "The lower cost is worth noting, too."
+    }
+   ],
+   "url": "https://www.stepfun.com/step-5",
+   "link": {
+    "url": "https://www.pingwest.com/w/317594",
+    "title": "阶跃星辰发布Step 5 Preview 旗舰模型 单任务成本仅为Claude Opus 5的1/8-品玩",
+    "site": "品玩",
+    "description": "阶跃星辰官方宣布，正式发布Step 5 Preview，面向真实世界Agentic任务的旗舰基座模型。",
+    "image": "https://cdn.pingwest.com/static/pingwest-logo-cn.jpg",
+    "icon": "https://cdn.pingwest.com/touch-icon.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://www.stepfun.com/step-5",
+    "title": "阶跃星辰",
+    "site": "www.stepfun.com",
+    "description": "阶跃星辰于2023年4月成立，以“智能阶跃，十倍每个人的可能”为使命。阶跃星辰坚定自研超级模型，积极布局算力、数据等关键资源，发挥算法和人才优势，已完成 Step-1 千亿参数语言大模型和 Step-1V 千亿多模态大模型的研发，在图像理解、多轮指令跟随、数学能力、逻辑推理、文本创作等方面性能达到业界领先水平。",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "Forcesteed launches LEIVOR",
+   "points": [
+    "Unifies LeRobot and classic control",
+    "Supports ACT and VLA inference",
+    "Free evaluation version available"
+   ],
+   "details": [
+    "It brings robot teaching, imitation learning, AI inference, image processing, and real-machine control into one node-based development environment.",
+    "It supports training with LeRobot, ACT and VLA inference, and 3D simulation with imported CAD data.",
+    "A free evaluation version is also available."
+   ],
+   "lines": [
+    {
+     "say": "Next, robotics. Forcesteed has launched the full version of LEIVOR.",
+     "show": "Next, robotics. Forcesteed has launched the full version of LEIVOR."
+    },
+    {
+     "say": "Everything from teaching and learning to controlling the real machine is in one place.",
+     "show": "Everything from teaching and learning to controlling the real machine is in one place."
+    },
+    {
+     "say": "And there's a free version, too.",
+     "show": "And there's a free version, too."
+    }
+   ],
+   "url": "https://www.forcesteed.com/news/leivor-release/",
+   "link": {
+    "url": "https://www.forcesteed.com/news/leivor-release/",
+    "title": "多様なロボットを、ひとつの開発環境へ。Forcesteed Robotics、次世代ロボット開発環境「Forcesteed-LEIVOR」の製品版提供を開始 – 株式会社Forcesteed Robotics（フォースティードロボティクス）",
+    "site": "Forcesteed Robotics",
+    "description": "株式会社Forcesteed Robotics（本社：東京都江東区、代表取締役：大澤…",
+    "image": "https://www.forcesteed.com/news/leivor-release/thumbnail.jpg",
+    "icon": "https://www.forcesteed.com/wp/wp-content/uploads/2024/11/cropped-スクリーンショット-2024-11-05-9.14.15-192x192.png"
+   }
+  },
+  {
+   "label": "Blender add-on Bunkai released",
+   "points": [
+    "Auto-generates exploded-view animation",
+    "Collision checks on real mesh shapes",
+    "Supports Blender 5.0 to 5.3"
+   ],
+   "details": [
+    "From a model split into parts, such as a product or a robot, it automatically generates disassembly and assembly animations.",
+    "It checks part collisions against the actual mesh shapes and saves the result as ordinary keyframes.",
+    "It is a paid tool. Because the animation is saved as keyframes, it can be rendered even in environments without the add-on."
+   ],
+   "lines": [
+    {
+     "say": "Last up, a Blender add-on called Bunkai.",
+     "show": "Last up, a Blender add-on called Bunkai."
+    },
+    {
+     "say": "It automatically creates exploded-view animations where the parts never collide.",
+     "show": "It automatically creates exploded-view animations where the parts never collide."
+    },
+    {
+     "say": "They're plain keyframes, so you can render them even without the add-on.",
+     "show": "They're plain keyframes, so you can render them even without the add-on."
+    }
+   ],
+   "url": "https://modelingtechnote.com/2026/11/29/bunkai/",
+   "link": {
+    "url": "https://modelingtechnote.com/2026/11/29/bunkai/",
+    "title": "Bunkai｜部品どうしが当たらないメカの分解アニメを1クリックで作れるBlenderアドオン",
+    "site": "ModelingTechNote",
+    "description": "Voyde Proceduralが11月26日に公開したBunkaiは、メカが部品を1つずつ外して見せ、全体をばらしてから組み直すまでの映像を1クリックで作れるBlenderアドオンです。部品が当たるかどうかは、モデルの実際のポリゴンで判定します。手持ちのモデルの中に動く機械を仕込むMachine Insideも付いています。対応はBlender 5.0〜5.3です。",
+    "image": "https://modelingtechnote.com/wp-content/uploads/2026/11/bunkai-cover-2.png",
+    "icon": "https://modelingtechnote.com/wp-content/uploads/2026/07/mtn-icon-512-300x300.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights are Hy three D and Bunkai. Better three D quality and automated showcase animations are both exciting to see.",
+   "show": "Today's highlights are Hy3D and Bunkai. Better 3D quality and automated showcase animations are both exciting."
+  },
+  {
+   "say": "Have a great day. This was Mono Radio.",
+   "show": "Have a great day. This was Mono Radio."
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-02",
+ "lang": "en",
+ "seconds": 88.92,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.571,
+   "show": "Good morning, and welcome to Mono Radio. It's Wednesday morning, December 2.",
+   "part": 0
+  },
+  {
+   "start": 5.821,
+   "end": 7.762,
+   "show": "We have five stories for you today.",
+   "part": 0
+  },
+  {
+   "start": 8.812,
+   "end": 15.169,
+   "show": "First up, Tencent has released Hy3D 3.6, its latest 3D generation AI.",
+   "part": 1
+  },
+  {
+   "start": 15.419,
+   "end": 20.497,
+   "show": "Surface noise is reduced, so details in faces and clothing come out crisp and clear.",
+   "part": 1
+  },
+  {
+   "start": 20.747,
+   "end": 23.733,
+   "show": "It can create both the shape and the textures together.",
+   "part": 1
+  },
+  {
+   "start": 24.783,
+   "end": 29.647,
+   "show": "Next, a 3D printer. Creality's K3 is now on sale in Japan.",
+   "part": 2
+  },
+  {
+   "start": 29.897,
+   "end": 34.036,
+   "show": "It has four independent nozzles that can be swapped in about five seconds.",
+   "part": 2
+  },
+  {
+   "start": 34.286,
+   "end": 38.147,
+   "show": "Material waste is reportedly cut by up to 85 percent.",
+   "part": 2
+  },
+  {
+   "start": 39.197,
+   "end": 42.611,
+   "show": "Now to AI. Step 5 has been officially released.",
+   "part": 3
+  },
+  {
+   "start": 42.861,
+   "end": 47.447,
+   "show": "It supports a context of one million tokens, plus image and video input.",
+   "part": 3
+  },
+  {
+   "start": 47.697,
+   "end": 49.66,
+   "show": "The lower cost is worth noting, too.",
+   "part": 3
+  },
+  {
+   "start": 50.71,
+   "end": 54.934,
+   "show": "Next, robotics. Forcesteed has launched the full version of LEIVOR.",
+   "part": 4
+  },
+  {
+   "start": 55.184,
+   "end": 60.091,
+   "show": "Everything from teaching and learning to controlling the real machine is in one place.",
+   "part": 4
+  },
+  {
+   "start": 60.341,
+   "end": 61.898,
+   "show": "And there's a free version, too.",
+   "part": 4
+  },
+  {
+   "start": 62.948,
+   "end": 65.295,
+   "show": "Last up, a Blender add-on called Bunkai.",
+   "part": 5
+  },
+  {
+   "start": 65.545,
+   "end": 70.153,
+   "show": "It automatically creates exploded-view animations where the parts never collide.",
+   "part": 5
+  },
+  {
+   "start": 70.403,
+   "end": 74.179,
+   "show": "They're plain keyframes, so you can render them even without the add-on.",
+   "part": 5
+  },
+  {
+   "start": 75.229,
+   "end": 84.039,
+   "show": "Today's highlights are Hy3D and Bunkai. Better 3D quality and automated showcase animations are both exciting.",
+   "part": 6
+  },
+  {
+   "start": 84.289,
+   "end": 86.871,
+   "show": "Have a great day. This was Mono Radio.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.812
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.812,
+   "end": 24.783
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 24.783,
+   "end": 39.197
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 39.197,
+   "end": 50.71
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 50.71,
+   "end": 62.948
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 62.948,
+   "end": 75.229
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 75.229,
+   "end": 88.921
+  }
+ ],
+ "made_at": "2026-12-02T06:32:57"
+}

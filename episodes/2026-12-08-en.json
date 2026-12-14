@@ -1,0 +1,380 @@
+{
+ "title": "RF Scope Analyzes Radio Signals with Just an ESP32-P4",
+ "opening": [
+  {
+   "say": "Good morning! It's Tuesday, December eighth, and this is Mono Radio.",
+   "show": "Good morning! It's Tuesday, December 8, and this is Mono Radio."
+  },
+  {
+   "say": "We've got five stories for you today.",
+   "show": "We've got five stories for you today."
+  }
+ ],
+ "closing": [
+  {
+   "say": "My pick today is R F Scope. The way an A I runs the instrument and cycles through experiments is really fun.",
+   "show": "My pick today is RF Scope. The way an AI runs the instrument and cycles through experiments is fun."
+  },
+  {
+   "say": "That's Mono Radio. See you tomorrow!",
+   "show": "That's Mono Radio. See you tomorrow!"
+  }
+ ],
+ "news": [
+  {
+   "label": "InvokeAI 7.0 Is Here",
+   "points": [
+    "Images, video, and vectors in one app",
+    "Vector layers and PSD export",
+    "Supports video models with audio"
+   ],
+   "details": [
+    "The widget-style UI lets you arrange image generation, canvas, video, and workflows however you like.",
+    "The new canvas adds editable vector layers, 16 blend modes, and PSD export.",
+    "It supports MiniMax H3 and LTX-2.5, and you can save and move whole projects as .invk files."
+   ],
+   "lines": [
+    {
+     "say": "First up, the full release of InvokeAI seven point zero.",
+     "show": "First up, the full release of InvokeAI 7.0."
+    },
+    {
+     "say": "Images, video, and vector editing now live together in one place.",
+     "show": "Images, video, and vector editing now live together in one place."
+    },
+    {
+     "say": "You can go from generating to touching up without ever leaving the app.",
+     "show": "You can go from generating to touching up without ever leaving the app."
+    }
+   ],
+   "url": "https://invoke.ai/releases/version/invokeai-7-0-0/",
+   "link": {
+    "url": "https://invoke.ai/releases/version/invokeai-7-0-0/",
+    "title": "Releases",
+    "site": "InvokeAI Documentation",
+    "description": null,
+    "image": "https://invoke.ai/coverimage.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "FLUX 3.1 Image",
+   "points": [
+    "About 3 seconds per image (claimed)",
+    "Mask editing to fix just one area",
+    "API pricing from $0.015 per MP"
+   ],
+   "details": [
+    "The roughly three second speed is the developer's own claim, and real speed and quality depend on your inputs.",
+    "It can keep results consistent across multiple reference images, and handles generation and editing up to 16MP.",
+    "API pricing per MP is $0.015 for fast and $0.030 for quality."
+   ],
+   "lines": [
+    {
+     "say": "Next, FLUX three point one Image.",
+     "show": "Next, FLUX 3.1 Image."
+    },
+    {
+     "say": "It now supports mask editing, so you can fix just the area you choose.",
+     "show": "It now supports mask editing, so you can fix just the area you choose."
+    },
+    {
+     "say": "That three second speed is the developer's own number, so I'm curious how it does in real use.",
+     "show": "That 3-second speed is the developer's own number, so I'm curious about real use."
+    }
+   ],
+   "url": "https://bfl.ai/blog/flux-3-1/",
+   "link": {
+    "url": "https://bfl.ai/blog/flux-3-1/",
+    "title": "Introducing FLUX 3.1 Image",
+    "site": "bfl.ai",
+    "description": "FLUX 3.1 Image is the fastest frontier image model in the world.",
+    "image": "https://bfl.ai/blog/flux-3-1/hero-collage.webp",
+    "icon": "https://bfl.ai/apple-icon.png?f3e2842f59013de0"
+   }
+  },
+  {
+   "label": "Radio Analysis on an ESP32-P4",
+   "points": [
+    "Built on ESP32-P4 and RTL-SDR",
+    "Operated by an AI agent",
+    "Enclosure STL files available"
+   ],
+   "details": [
+    "It's a project that pairs a Waveshare ESP32-P4 touchscreen with an external RTL-SDR receiver.",
+    "A development example was shared where the receiver's status is read over an HTTP API to analyze test signals.",
+    "STL files for a 3D-printed enclosure are also available."
+   ],
+   "lines": [
+    {
+     "say": "Now for some electronics. R F Scope has arrived, analyzing radio signals with just an E S P thirty-two P four.",
+     "show": "Now for some electronics. RF Scope analyzes radio signals with just an ESP32-P4."
+    },
+    {
+     "say": "There's also an example of an A I agent operating the instrument.",
+     "show": "There's also an example of an AI agent operating the instrument."
+    },
+    {
+     "say": "And yes, there are files for a three D printed enclosure too.",
+     "show": "And yes, there are files for a 3D-printed enclosure too."
+    }
+   ],
+   "url": "https://github.com/thefatmoop/rf-scope-p4-c5#auto-analyzer-annotation-study",
+   "link": {
+    "url": "https://github.com/thefatmoop/rf-scope-p4-c5#auto-analyzer-annotation-study",
+    "title": "GitHub - thefatmoop/rf-scope-p4-c5: Touchscreen RF spectrum and waterfall for the Waveshare ESP32-P4 LCD-5, with RTL-SDR and an ESP32-C5 USB receiver add-on.",
+    "site": "GitHub",
+    "description": "Touchscreen RF spectrum and waterfall for the Waveshare ESP32-P4 LCD-5, with RTL-SDR and an ESP32-C5 USB receiver add-on. - thefatmoop/rf-scope-p4-c5",
+    "image": "https://opengraph.githubassets.com/3f33971204e255b0a5a559bcc4f045589c21fa73c1b7ee203f11dc9311b44ed7/thefatmoop/rf-scope-p4-c5",
+    "icon": null
+   }
+  },
+  {
+   "label": "YumeDot for Blender",
+   "points": [
+    "Turns scenes into pastel crystal looks",
+    "7 palettes, 12 effects, 9 backgrounds",
+    "Video exports as MP4 with audio"
+   ],
+   "details": [
+    "You can combine looks like rainbow outlines, nebulae, and glowing dots.",
+    "It's a free GPL-3.0 add-on that works with EEVEE in Blender 5.0 and later.",
+    "Effects can be applied to video too, and exported as MP4 with audio."
+   ],
+   "lines": [
+    {
+     "say": "Next, a Blender add-on called YumeDot.",
+     "show": "Next, a Blender add-on called YumeDot."
+    },
+    {
+     "say": "It's free and made in Japan, and it turns three D models and video into a pastel crystal style.",
+     "show": "It's free and made in Japan, turning 3D models and video into a pastel crystal style."
+    },
+    {
+     "say": "I love that you can export with sound, too.",
+     "show": "I love that you can export with sound, too."
+    }
+   ],
+   "url": "https://www.tokyoaivisuals.com/news/yumedot-release",
+   "link": {
+    "url": "https://www.tokyoaivisuals.com/news/yumedot-release",
+    "title": "無料の Blender アドオン「YumeDot」を公開 — ボタンひとつでゆめかわクリスタルに",
+    "site": "www.tokyoaivisuals.com",
+    "description": "Blender 用の無料アドオン「YumeDot」を公開。3D も動画も、ボタンひとつでゆめかわクリスタルに。",
+    "image": "https://i.ytimg.com/vi/5SOLyUjl7tE/maxresdefault.jpg",
+    "icon": "https://www.tokyoaivisuals.com/assets/favicon-192x192.png"
+   }
+  },
+  {
+   "label": "Auto-Designed 3D-Printed Shoes",
+   "points": [
+    "Shoes designed from insole shape",
+    "DIFF. and Kawamura Gishi team up",
+    "Launch targeted for early 2027"
+   ],
+   "details": [
+    "Using a 3D scan of the foot and shape data from an existing custom insole, the shoe's interior space is redesigned.",
+    "It's the first case of DIFF.'s design platform, DIFF.ENGINE, being used with external design requirements.",
+    "The goal is a process that removes the need for an individual shoe last, and the new product is still in development."
+   ],
+   "lines": [
+    {
+     "say": "And finally, a story about three D printed shoes.",
+     "show": "And finally, a story about 3D-printed shoes."
+    },
+    {
+     "say": "Diff and Kawamura Gishi have started a joint project to automatically design shoes from the shape of the foot and insole.",
+     "show": "DIFF. and Kawamura Gishi are jointly developing auto-designed shoes from foot and insole shapes."
+    },
+    {
+     "say": "They're aiming to start offering them in early twenty twenty-seven.",
+     "show": "They're aiming to start offering them in early 2027."
+    }
+   ],
+   "url": "https://www.kawamura-gishi.co.jp/news/whatsnew/2026/12/post-497/",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000020.000111515.html",
+    "title": "DIFF. と川村義肢、オーダーメイドインソール対応の3Dプリントシューズの共同開発を開始",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社DIFF.のプレスリリース（2026年12月3日 14時00分）DIFF. と川村義肢、オーダーメイドインソール対応の3Dプリントシューズの共同開発を開始",
+    "image": "https://prcdn.freetls.fastly.net/release_image/111515/20/111515-20-7a57443140151012ee03e4386aeaf2d5-1920x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://www.kawamura-gishi.co.jp/news/whatsnew/2026/12/post-497/",
+    "title": "川村義肢と DIFF.、オーダーメイドインソール対応の 3Dプリントシューズの共同開発を開始 | 川村義肢株式会社",
+    "site": "www.kawamura-gishi.co.jp",
+    "description": "福祉用具情報の発信源として常にお客様の要望にお応えできる製品をご紹介する川村義肢株式会社のホームページです。",
+    "image": null,
+    "icon": "https://www.kawamura-gishi.co.jp/wp/wp-content/themes/kawamura-corp/assets/img/common/apple-touch-icon.png"
+   }
+  }
+ ],
+ "highlight": 2,
+ "format": "monoradio/news-1",
+ "date": "2026-12-08",
+ "lang": "en",
+ "seconds": 90.22,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.589,
+   "show": "Good morning! It's Tuesday, December 8, and this is Mono Radio.",
+   "part": 0
+  },
+  {
+   "start": 4.839,
+   "end": 6.823,
+   "show": "We've got five stories for you today.",
+   "part": 0
+  },
+  {
+   "start": 7.873,
+   "end": 11.564,
+   "show": "First up, the full release of InvokeAI 7.0.",
+   "part": 1
+  },
+  {
+   "start": 11.814,
+   "end": 15.91,
+   "show": "Images, video, and vector editing now live together in one place.",
+   "part": 1
+  },
+  {
+   "start": 16.16,
+   "end": 20.192,
+   "show": "You can go from generating to touching up without ever leaving the app.",
+   "part": 1
+  },
+  {
+   "start": 21.242,
+   "end": 23.439,
+   "show": "Next, FLUX 3.1 Image.",
+   "part": 2
+  },
+  {
+   "start": 23.689,
+   "end": 27.7,
+   "show": "It now supports mask editing, so you can fix just the area you choose.",
+   "part": 2
+  },
+  {
+   "start": 27.95,
+   "end": 33.198,
+   "show": "That 3-second speed is the developer's own number, so I'm curious about real use.",
+   "part": 2
+  },
+  {
+   "start": 34.248,
+   "end": 42.291,
+   "show": "Now for some electronics. RF Scope analyzes radio signals with just an ESP32-P4.",
+   "part": 3
+  },
+  {
+   "start": 42.541,
+   "end": 46.274,
+   "show": "There's also an example of an AI agent operating the instrument.",
+   "part": 3
+  },
+  {
+   "start": 46.524,
+   "end": 49.895,
+   "show": "And yes, there are files for a 3D-printed enclosure too.",
+   "part": 3
+  },
+  {
+   "start": 50.945,
+   "end": 53.313,
+   "show": "Next, a Blender add-on called YumeDot.",
+   "part": 4
+  },
+  {
+   "start": 53.563,
+   "end": 59.365,
+   "show": "It's free and made in Japan, turning 3D models and video into a pastel crystal style.",
+   "part": 4
+  },
+  {
+   "start": 59.615,
+   "end": 61.941,
+   "show": "I love that you can export with sound, too.",
+   "part": 4
+  },
+  {
+   "start": 62.991,
+   "end": 66.02,
+   "show": "And finally, a story about 3D-printed shoes.",
+   "part": 5
+  },
+  {
+   "start": 66.27,
+   "end": 73.651,
+   "show": "DIFF. and Kawamura Gishi are jointly developing auto-designed shoes from foot and insole shapes.",
+   "part": 5
+  },
+  {
+   "start": 73.901,
+   "end": 77.464,
+   "show": "They're aiming to start offering them in early 2027.",
+   "part": 5
+  },
+  {
+   "start": 78.514,
+   "end": 85.597,
+   "show": "My pick today is RF Scope. The way an AI runs the instrument and cycles through experiments is fun.",
+   "part": 6
+  },
+  {
+   "start": 85.847,
+   "end": 88.172,
+   "show": "That's Mono Radio. See you tomorrow!",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 7.873
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 7.873,
+   "end": 21.242
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 21.242,
+   "end": 34.248
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 34.248,
+   "end": 50.945
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 50.945,
+   "end": 62.991
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 62.991,
+   "end": 78.514
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 78.514,
+   "end": 90.222
+  }
+ ],
+ "made_at": "2026-12-08T06:13:15"
+}

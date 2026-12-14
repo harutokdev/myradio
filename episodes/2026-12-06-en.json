@@ -1,0 +1,370 @@
+{
+ "title": "Tuning Forecasts with Text: Amazon's Chronos-3",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. It's Sunday morning, December sixth.",
+   "show": "Good morning, and welcome to Mono Radio. It's Sunday morning, December 6."
+  },
+  {
+   "say": "Today we've got five big stories, packed into one quick show.",
+   "show": "Today we've got five big stories, packed into one quick show."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Our pick today is the Core P four X and Klipper's vibration fix. Both look easy to try out.",
+   "show": "Our pick today is the CoreP4X and Klipper's vibration fix. Both look easy to try out."
+  },
+  {
+   "say": "That was Mono Radio. Have a great day out there!",
+   "show": "That was Mono Radio. Have a great day out there!"
+  }
+ ],
+ "news": [
+  {
+   "label": "Amazon Chronos-3 Released",
+   "points": [
+    "Forecasts now use text information",
+    "Average error down about 30 percent",
+    "Available in five model sizes"
+   ],
+   "details": [
+    "This time series foundation model can fold text details, like holidays and events, into its forecasts alongside past numerical data.",
+    "In the developer's fev-text evaluation, adding text cut average forecast error by about 30 percent.",
+    "The Base model reportedly beat the earlier Chronos-2 on 90 percent of the evaluation tasks."
+   ],
+   "lines": [
+    {
+     "say": "First up, Amazon has released Chronos-3.",
+     "show": "First up, Amazon has released Chronos-3."
+    },
+    {
+     "say": "It's a model that can bring in text, like holidays and events, when it makes time series forecasts.",
+     "show": "It's a model that can bring in text, like holidays and events, when it makes time series forecasts."
+    },
+    {
+     "say": "Being able to steer a forecast with plain text is pretty cool, right?",
+     "show": "Being able to steer a forecast with plain text is pretty cool, right?"
+    }
+   ],
+   "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+   "link": {
+    "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+    "title": "Introducing Chronos-3: Steering forecasts with natural language",
+    "site": "Amazon Science",
+    "description": "Forecast steering lets time series foundation models use textual context that numerical covariates alone can’t capture.",
+    "image": "https://cdn.amazon.science/dims4/default/a9037ec/2147483647/strip/true/crop/1200x630+0+23/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F90%2F2f%2F3662f2714528ab0c8b2b70911dff%2F02-text-forecast-easter-monday.gif",
+    "icon": "https://www.amazon.science/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "Mistral Announces Crashtral",
+   "points": [
+    "Physics AI that predicts crash deformation",
+    "Up to 1.5 billion parameters",
+    "Early preview stage"
+   ],
+   "details": [
+    "This physics foundation model was trained on about 40,000 finite element simulations and predicts vehicle body displacement, stress, and plastic strain.",
+    "It predicts in five millisecond steps, and a full crash is estimated to take about five minutes.",
+    "Weights are planned for release in January 2027. It is not a substitute for real-world measurement or rigorous analysis."
+   ],
+   "lines": [
+    {
+     "say": "Next, Mistral has announced Crashtral.",
+     "show": "Next, Mistral has announced Crashtral."
+    },
+    {
+     "say": "It's a physics model that uses A I to predict how a car's body deforms in a crash.",
+     "show": "It's a physics model that uses AI to predict how a car's body deforms in a crash."
+    },
+    {
+     "say": "But keep in mind, it's still in an early preview stage.",
+     "show": "But keep in mind, it's still in an early preview stage."
+    }
+   ],
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "link": {
+    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+    "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+    "site": "Mistral",
+    "description": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+    "image": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png",
+    "icon": null
+   }
+  },
+  {
+   "label": "M5Stack CoreP4X Announced",
+   "points": [
+    "54 millimeter square with ESP32-P4",
+    "Screen, mics, and wired LAN",
+    "Japan sales planned for December 7"
+   ],
+   "details": [
+    "This development device packs 32 megabytes of PSRAM and 16 megabytes of flash.",
+    "It features a 2.64 inch touchscreen, dual microphones with echo cancellation, a one watt speaker, and Ethernet.",
+    "Switch Science plans to sell it in Japan. Wi-Fi isn't built in, so you'll need a separate expansion module."
+   ],
+   "lines": [
+    {
+     "say": "Moving on, here's the Core P four X from M five Stack.",
+     "show": "Moving on, here's the CoreP4X from M5Stack."
+    },
+    {
+     "say": "It's a small dev device with a screen, microphones, wired LAN, and even a speaker built in.",
+     "show": "It's a small dev device with a screen, mics, wired LAN, and even a speaker built in."
+    },
+    {
+     "say": "Looks like a handy way to prototype voice A I projects.",
+     "show": "Looks like a handy way to prototype voice AI projects."
+    }
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000257.000064534.html",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000257.000064534.html",
+    "title": "スイッチサイエンス、M5Stackの新製品「M5Stack CoreP4X」を2026年12月7日に販売開始",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社スイッチサイエンスのプレスリリース（2026年12月4日 17時32分）スイッチサイエンス、M5Stackの新製品「M5Stack CoreP4X」を2026年12月7日に販売開始",
+    "image": "https://prcdn.freetls.fastly.net/release_image/64534/257/64534-257-294234def875c620b092da1002f4b2bc-1600x900.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "Klipper Vibration Fix Plugin",
+   "points": [
+    "Cuts motor vibration by 84 to 91 percent",
+    "Corrects STEP signal timing",
+    "Public test version"
+   ],
+   "details": [
+    "In testing, vibration from the two motors dropped by 84 percent and 91 percent respectively.",
+    "It uses an accelerometer to measure the periodic angle error of stepper motors and corrects for it.",
+    "There's no comparison with real printed parts yet, and only some drivers are supported."
+   ],
+   "lines": [
+    {
+     "say": "Now, a motor vibration correction plugin for Klipper.",
+     "show": "Now, a motor vibration correction plugin for Klipper."
+    },
+    {
+     "say": "Testing showed motor vibration cut by more than eighty percent.",
+     "show": "Testing showed motor vibration cut by more than 80 percent."
+    },
+    {
+     "say": "Fewer vertical stripes on your prints could be on the way, which is exciting.",
+     "show": "Fewer vertical stripes on your prints could be on the way, which is exciting."
+    }
+   ],
+   "url": "https://github.com/tetsu97/klipper-phase-correction#results",
+   "link": {
+    "url": "https://github.com/tetsu97/klipper-phase-correction#results",
+    "title": "GitHub - tetsu97/klipper-phase-correction: Step-timing phase correction for Klipper/Kalico: calibrates and cancels stepper motor harmonic errors with an acceler",
+    "site": "GitHub",
+    "description": "Step-timing phase correction for Klipper/Kalico: calibrates and cancels stepper motor harmonic errors with an accelerometer. Plugin, no firmware fork. Inspired by Prusa's phase stepping. - tets...",
+    "image": "https://opengraph.githubassets.com/86383672d58ae8640c85e244506fef70d8c79caeab6e8e7a6c3fbfe4c5c47340/tetsu97/klipper-phase-correction",
+    "icon": null
+   }
+  },
+  {
+   "label": "SolidCraft 0.55.0 Released",
+   "points": [
+    "Geometric tolerance and datum editing",
+    "Faster STEP reloading",
+    "Cable route checking"
+   ],
+   "details": [
+    "It now supports editing geometric tolerances, or GD&T, and datums on drawings.",
+    "In one developer example, reload time dropped from 281 seconds to 6 seconds.",
+    "You can check route length, bends, and clearance. This is a pre-release, and older versions can't open the new file format, so back up your files."
+   ],
+   "lines": [
+    {
+     "say": "Last up, SolidCraft, the open source C A D software.",
+     "show": "Last up, SolidCraft, the open source CAD software."
+    },
+    {
+     "say": "It now edits geometric tolerances, and fillet calculations are much faster too.",
+     "show": "It now edits geometric tolerances, and fillet calculations are much faster too."
+    },
+    {
+     "say": "A cable route checking feature is the fun surprise in this release.",
+     "show": "A cable route checking feature is the fun surprise in this release."
+    }
+   ],
+   "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.55.0",
+   "link": {
+    "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.55.0",
+    "title": "Release SolidCraft v0.55.0 · tangency-labs/solidcraft",
+    "site": "GitHub",
+    "description": "SolidCraft is open-source parametric 3D CAD in Rust: sketch, constrain, extrude, and change a\nparameter to watch the timeline rebuild. Documentation\n· try it in the browser ·\ncontributing ·\nissues....",
+    "image": "https://opengraph.githubassets.com/da405a96948369c9e5c6e3adbfbe57088f3cd22c2959648d7110d13c9c25dd5e/tangency-labs/solidcraft/releases/tag/v0.55.0",
+    "icon": null
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-06",
+ "lang": "en",
+ "seconds": 87.47,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.4,
+   "show": "Good morning, and welcome to Mono Radio. It's Sunday morning, December 6.",
+   "part": 0
+  },
+  {
+   "start": 5.65,
+   "end": 9.17,
+   "show": "Today we've got five big stories, packed into one quick show.",
+   "part": 0
+  },
+  {
+   "start": 10.22,
+   "end": 12.887,
+   "show": "First up, Amazon has released Chronos-3.",
+   "part": 1
+  },
+  {
+   "start": 13.137,
+   "end": 18.726,
+   "show": "It's a model that can bring in text, like holidays and events, when it makes time series forecasts.",
+   "part": 1
+  },
+  {
+   "start": 18.976,
+   "end": 22.773,
+   "show": "Being able to steer a forecast with plain text is pretty cool, right?",
+   "part": 1
+  },
+  {
+   "start": 23.823,
+   "end": 25.957,
+   "show": "Next, Mistral has announced Crashtral.",
+   "part": 2
+  },
+  {
+   "start": 26.207,
+   "end": 31.305,
+   "show": "It's a physics model that uses AI to predict how a car's body deforms in a crash.",
+   "part": 2
+  },
+  {
+   "start": 31.555,
+   "end": 34.606,
+   "show": "But keep in mind, it's still in an early preview stage.",
+   "part": 2
+  },
+  {
+   "start": 35.656,
+   "end": 39.005,
+   "show": "Moving on, here's the CoreP4X from M5Stack.",
+   "part": 3
+  },
+  {
+   "start": 39.255,
+   "end": 45.293,
+   "show": "It's a small dev device with a screen, mics, wired LAN, and even a speaker built in.",
+   "part": 3
+  },
+  {
+   "start": 45.543,
+   "end": 48.871,
+   "show": "Looks like a handy way to prototype voice AI projects.",
+   "part": 3
+  },
+  {
+   "start": 49.921,
+   "end": 53.121,
+   "show": "Now, a motor vibration correction plugin for Klipper.",
+   "part": 4
+  },
+  {
+   "start": 53.371,
+   "end": 57.168,
+   "show": "Testing showed motor vibration cut by more than 80 percent.",
+   "part": 4
+  },
+  {
+   "start": 57.418,
+   "end": 61.45,
+   "show": "Fewer vertical stripes on your prints could be on the way, which is exciting.",
+   "part": 4
+  },
+  {
+   "start": 62.5,
+   "end": 66.02,
+   "show": "Last up, SolidCraft, the open source CAD software.",
+   "part": 5
+  },
+  {
+   "start": 66.27,
+   "end": 71.369,
+   "show": "It now edits geometric tolerances, and fillet calculations are much faster too.",
+   "part": 5
+  },
+  {
+   "start": 71.619,
+   "end": 75.437,
+   "show": "A cable route checking feature is the fun surprise in this release.",
+   "part": 5
+  },
+  {
+   "start": 76.487,
+   "end": 82.354,
+   "show": "Our pick today is the CoreP4X and Klipper's vibration fix. Both look easy to try out.",
+   "part": 6
+  },
+  {
+   "start": 82.604,
+   "end": 85.42,
+   "show": "That was Mono Radio. Have a great day out there!",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.22
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.22,
+   "end": 23.823
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 23.823,
+   "end": 35.656
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 35.656,
+   "end": 49.921
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 49.921,
+   "end": 62.5
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 62.5,
+   "end": 76.487
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 76.487,
+   "end": 87.47
+  }
+ ],
+ "made_at": "2026-12-06T06:12:43"
+}

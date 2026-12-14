@@ -1,0 +1,379 @@
+{
+ "title": "応答0.39秒のGemini 4 Live登場",
+ "opening": [
+  {
+   "say": "12月4日、金曜日の朝です。ものラジオです。",
+   "show": "12月4日、金曜日の朝です。ものラジオです。"
+  },
+  {
+   "say": "今日はエーアイとスリーディーのニュースを、五本お届けします。",
+   "show": "今日はAIと3Dのニュースを、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Gemini 4 Live登場",
+   "points": [
+    "応答開始が0.39秒に短縮",
+    "70以上の言語を同時通訳",
+    "AI StudioとLive APIで提供"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "lines": [
+    {
+     "say": "まずはグーグル、ジェミニフォーライブです。",
+     "show": "まずはGoogle、Gemini 4 Liveです。"
+    },
+    {
+     "say": "音声の返事が始まるまで、ゼロ点三九秒と速くなりました。",
+     "show": "音声の返事が始まるまで、0.39秒と速くなりました。"
+    },
+    {
+     "say": "七十以上の言語の同時通訳モデルも、一緒に出ています。",
+     "show": "70以上の言語の同時通訳モデルも、一緒に出ています。"
+    }
+   ],
+   "details": [
+    "従来の1秒超から0.39秒へ短縮されました。思考レベルも調整できます。0.39秒はGoogleの測定値です。",
+    "同時発表のGemini 4 Live Translateが、70以上の言語のリアルタイム翻訳に対応します。",
+    "両モデルはGoogle AI StudioとLive APIで順次提供されます。"
+   ],
+   "link": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+    "site": "Google",
+    "description": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+    "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024"
+   }
+  },
+  {
+   "label": "軽量3DエンジンForma",
+   "points": [
+    "約1.2MBのRust製エンジン",
+    "合格率95.5%と報告",
+    "MCPとCLIを備える"
+   ],
+   "url": "https://github.com/wrong-nebula/forma#benchmarks",
+   "lines": [
+    {
+     "say": "続いて、エーアイエージェント向けの軽いスリーディーエンジン、フォーマです。",
+     "show": "続いて、AIエージェント向けの軽い3Dエンジン、Formaです。"
+    },
+    {
+     "say": "サイズは約一点二メガバイトと小さめです。",
+     "show": "サイズは約1.2MBと小さめです。"
+    },
+    {
+     "say": "開発者の比較では、ブレンダーのパイソンより合格率が高かったそうです。",
+     "show": "開発者の比較では、BlenderのPythonより合格率が高かったそうです。"
+    }
+   ],
+   "details": [
+    "短い専用言語から立体の生成や穴開けを行い、STLや3MF、GLBなどへ出力できます。",
+    "開発者の67組の比較試験で、3回以内の合格率はBlender Pythonの79.1%に対して95.5%でした。",
+    null
+   ],
+   "link": {
+    "url": "https://github.com/wrong-nebula/forma#benchmarks",
+    "title": "GitHub - wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "site": "GitHub",
+    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server - wrong-nebula/forma",
+    "image": "https://opengraph.githubassets.com/60eba5ff18725a2a033dd436111352b88fea852e768ab4014d46e15268957f30/wrong-nebula/forma",
+    "icon": null
+   }
+  },
+  {
+   "label": "炉内蔵の金属3DプリンタMesa 1",
+   "points": [
+    "炉で焼結する卓上機",
+    "早期支援価格は3,500ドル",
+    "出荷は2027年末の予定"
+   ],
+   "url": "https://www.studio3e8.com/post/studio-3e8-launch",
+   "lines": [
+    {
+     "say": "お次は、炉つきの卓上金属スリーディープリンター、メサワンです。",
+     "show": "お次は、炉つきの卓上金属3Dプリンター、Mesa 1です。"
+    },
+    {
+     "say": "銅と炭素鋼に対応し、早期価格は三千五百ドルです。",
+     "show": "銅と炭素鋼に対応し、早期価格は3,500ドルです。"
+    },
+    {
+     "say": "ただ出荷は二〇二七年末で、日本は対象外なんです。",
+     "show": "ただ出荷は2027年末で、日本は対象外なんです。"
+    }
+   ],
+   "details": [
+    "金属粉と支持用粉末を積層し、本体の炉で焼結します。銅と炭素鋼に対応します。",
+    "最大造形サイズは100×100×85mmで、焼結込みの所要時間は24〜48時間と報じられています。",
+    "日本は配送対象外です。高温炉を備えるため専用の作業環境も必要で、量産実績は未確認です。"
+   ],
+   "link": {
+    "url": "https://www.studio3e8.com/post/studio-3e8-launch",
+    "title": "Studio 3e8 Unveils the Mesa 1: Metal 3D Printing on Your Desktop | Studio 3e8",
+    "site": "Studio 3e8",
+    "description": "Studio 3e8 today revealed the Mesa 1, a desktop metal 3D printer that puts professional-quality metal parts within reach of any workspace. Launching on Kickstarter December 1, starting at $3,500.",
+    "image": "https://www.studio3e8.com/og/post-launch.jpg",
+    "icon": "https://www.studio3e8.com/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "3Dプリンタ監視Open Deck",
+   "points": [
+    "最大8台をまとめて表示",
+    "LANで直接通信",
+    "非商用ライセンス"
+   ],
+   "url": "https://github.com/mateomodar/Open-Deck#features",
+   "lines": [
+    {
+     "say": "電子工作からは、オープンデッキです。",
+     "show": "電子工作からは、Open Deckです。"
+    },
+    {
+     "say": "最大八台のプリンターの進捗を、七インチの画面でまとめて見られます。",
+     "show": "最大8台のプリンターの進捗を、7インチの画面でまとめて見られます。"
+    },
+    {
+     "say": "クラウドを通さず、ネットワークで直接つなぐのが面白いですね。",
+     "show": "クラウドを通さず、ネットワークで直接つなぐのが面白いですね。"
+    }
+   ],
+   "details": [
+    "7インチのタッチ画面に、造形進捗、残り時間、温度を表示します。一時停止や停止にも対応します。",
+    "クラウドやRaspberry Piを介さずに通信します。",
+    "商用利用には開発者の許可が必要です。PrusaとKlipper系の対応は実機未検証です。"
+   ],
+   "link": {
+    "url": "https://github.com/mateomodar/Open-Deck#features",
+    "title": "GitHub - mateomodar/Open-Deck: Local multi-printer dashboard on a 7\" ESP32-S3 touchscreen: progress, time left, previews, temperatures and controls for Bambu La",
+    "site": "GitHub",
+    "description": "Local multi-printer dashboard on a 7\" ESP32-S3 touchscreen: progress, time left, previews, temperatures and controls for Bambu Lab, Creality, Prusa and Snapmaker U1. No cloud, no Raspberry Pi....",
+    "image": "https://opengraph.githubassets.com/f79b89c3e62ceaa6c05f88f867330f97ea890e24961888e8ba952a241f6a9e97/mateomodar/Open-Deck",
+    "icon": null
+   }
+  },
+  {
+   "label": "安川電機の15軸双腕ロボット",
+   "points": [
+    "左右7軸ずつ＋腰の15軸",
+    "カメラとトルクセンサー内蔵",
+    "価格はオープン"
+   ],
+   "url": "https://www.yaskawa.co.jp/newsrelease/product/1850260",
+   "lines": [
+    {
+     "say": "最後は日本から、安川電機の双腕ロボットです。",
+     "show": "最後は日本から、安川電機の双腕ロボットです。"
+    },
+    {
+     "say": "左右七軸ずつの腕と腰で、合わせて十五軸もあります。",
+     "show": "左右7軸ずつの腕と腰で、合わせて15軸もあります。"
+    },
+    {
+     "say": "カメラとトルクセンサーで、状態に合わせて作業するそうです。",
+     "show": "カメラとトルクセンサーで、状態に合わせて作業するそうです。"
+    }
+   ],
+   "details": [
+    "MOTOMAN NEXT-NHC10DEは、片腕10kgの可搬質量を備えます。",
+    "対象の状態に応じた作業を行い、AI実行環境を標準搭載します。",
+    "産業向けの製品です。一般的な作業への適応性能は個別検証が必要です。"
+   ],
+   "link": {
+    "url": "https://monoist.itmedia.co.jp/mn/spv/2512/04/news059.html",
+    "title": "安川電機が新たに自律双腕ロボット、人の動作を模倣“丁寧に確かに”箱詰め",
+    "site": "MONOist",
+    "description": "安川電機は「2025国際ロボット展（iREX2025）」において、自律双腕ロボット「MOTOMAN NEXT-NHC10DE」を参考出展した。新たな双腕ロボットで、自動化領域の拡大と人手不足の解消に挑む。",
+    "image": "https://image.itmedia.co.jp/mn/articles/2512/04/l_mn1204_yaskawa_001.jpg",
+    "icon": "https://image.itmedia.co.jp/nac/spv/mn_apple-touch-icon-152x152.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://www.yaskawa.co.jp/newsrelease/product/1850260",
+    "title": "「見て、感じて、考えて、動く」双腕AIロボット「MOTOMAN NEXT-NHC10DE」を販売開始</br>－両手を使う複雑な作業の自動化で、フィジカルAIの社会実装を加速－ | Category: 新製品 | 安川電機",
+    "site": "www.yaskawa.co.jp",
+    "description": null,
+    "image": null,
+    "icon": "https://www.yaskawa.co.jp/img/common/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、フォーマとオープンデッキ。エーアイで寸法つきの3Dモデルを作る話と、プリンターをまとめて管理する話です。",
+   "show": "今日の注目は、FormaとOpen Deck。AIで寸法つきの3Dモデルを作る話と、プリンターをまとめて管理する話です。"
+  },
+  {
+   "say": "ものラジオでした、また明日です。",
+   "show": "ものラジオでした、また明日です。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-04",
+ "lang": "ja",
+ "seconds": 89.48,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.497,
+   "show": "12月4日、金曜日の朝です。ものラジオです。",
+   "part": 0
+  },
+  {
+   "start": 4.747,
+   "end": 8.354,
+   "show": "今日はAIと3Dのニュースを、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 9.404,
+   "end": 11.919,
+   "show": "まずはGoogle、Gemini 4 Liveです。",
+   "part": 1
+  },
+  {
+   "start": 12.169,
+   "end": 16.844,
+   "show": "音声の返事が始まるまで、0.39秒と速くなりました。",
+   "part": 1
+  },
+  {
+   "start": 17.094,
+   "end": 21.2,
+   "show": "70以上の言語の同時通訳モデルも、一緒に出ています。",
+   "part": 1
+  },
+  {
+   "start": 22.25,
+   "end": 26.658,
+   "show": "続いて、AIエージェント向けの軽い3Dエンジン、Formaです。",
+   "part": 2
+  },
+  {
+   "start": 26.908,
+   "end": 29.609,
+   "show": "サイズは約1.2MBと小さめです。",
+   "part": 2
+  },
+  {
+   "start": 29.859,
+   "end": 34.801,
+   "show": "開発者の比較では、BlenderのPythonより合格率が高かったそうです。",
+   "part": 2
+  },
+  {
+   "start": 35.851,
+   "end": 40.305,
+   "show": "お次は、炉つきの卓上金属3Dプリンター、Mesa 1です。",
+   "part": 3
+  },
+  {
+   "start": 40.555,
+   "end": 44.615,
+   "show": "銅と炭素鋼に対応し、早期価格は3,500ドルです。",
+   "part": 3
+  },
+  {
+   "start": 44.865,
+   "end": 49.296,
+   "show": "ただ出荷は2027年末で、日本は対象外なんです。",
+   "part": 3
+  },
+  {
+   "start": 50.346,
+   "end": 52.908,
+   "show": "電子工作からは、Open Deckです。",
+   "part": 4
+  },
+  {
+   "start": 53.158,
+   "end": 58.019,
+   "show": "最大8台のプリンターの進捗を、7インチの画面でまとめて見られます。",
+   "part": 4
+  },
+  {
+   "start": 58.269,
+   "end": 62.619,
+   "show": "クラウドを通さず、ネットワークで直接つなぐのが面白いですね。",
+   "part": 4
+  },
+  {
+   "start": 63.669,
+   "end": 67.136,
+   "show": "最後は日本から、安川電機の双腕ロボットです。",
+   "part": 5
+  },
+  {
+   "start": 67.386,
+   "end": 71.318,
+   "show": "左右7軸ずつの腕と腰で、合わせて15軸もあります。",
+   "part": 5
+  },
+  {
+   "start": 71.568,
+   "end": 75.465,
+   "show": "カメラとトルクセンサーで、状態に合わせて作業するそうです。",
+   "part": 5
+  },
+  {
+   "start": 76.515,
+   "end": 85.021,
+   "show": "今日の注目は、FormaとOpen Deck。AIで寸法つきの3Dモデルを作る話と、プリンターをまとめて管理する話です。",
+   "part": 6
+  },
+  {
+   "start": 85.271,
+   "end": 87.426,
+   "show": "ものラジオでした、また明日です。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.404
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.404,
+   "end": 22.25
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 22.25,
+   "end": 35.851
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 35.851,
+   "end": 50.346
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 50.346,
+   "end": 63.669
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 63.669,
+   "end": 76.515
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 76.515,
+   "end": 89.476
+  }
+ ],
+ "made_at": "2026-12-04T06:12:15"
+}

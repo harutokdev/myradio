@@ -1,0 +1,379 @@
+{
+ "title": "テンセントの新3D生成AIと分解アニメ自動化",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月二日、水曜日の朝です。",
+   "show": "おはようございます、ものラジオです。12月2日、水曜日の朝です。"
+  },
+  {
+   "say": "今日のニュースは五本です。",
+   "show": "今日のニュースは5本です。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Tencent「Hy3D 3.6」公開",
+   "points": [
+    "表面ノイズを抑えた新モデル",
+    "形状とPBRテクスチャを生成",
+    "VAEと拡散Transformer"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000019.000169400.html",
+   "lines": [
+    {
+     "say": "まずはテンセントの三D生成AI、ハイスリーディー三・六が公開されました。",
+     "show": "まずはTencentの3D生成AI、Hy3D 3.6が公開されました。"
+    },
+    {
+     "say": "表面のノイズが減って、顔や衣服の細部がくっきり出ます。",
+     "show": "表面のノイズが減って、顔や衣服の細部がくっきり出ます。"
+    },
+    {
+     "say": "形とテクスチャを一緒に作れます。",
+     "show": "形とテクスチャを一緒に作れます。"
+    }
+   ],
+   "details": [
+    "ハイポリモデルの表面ノイズを抑え、顔や衣服の細部、装甲やアクセサリーの境界をより明瞭に生成します。",
+    "ジオメトリとPBRテクスチャを生成し、Tencent Cloud TokenHubのAPIから利用できます。",
+    "VAEと拡散Transformerを組み合わせ、事後学習にはSFTとDPOも用いています。"
+   ],
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000019.000169400.html",
+    "title": "テンセント、Hy3D 3.6をリリース",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "Tencent Holdings Ltd.のプレスリリース（2026年12月1日 17時40分）テンセント、Hy3D 3.6をリリース",
+    "image": "https://prcdn.freetls.fastly.net/release_image/169400/19/169400-19-1e6894a60ab70891da4e1a1e90346df3-1000x563.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "Creality K3が国内発売",
+   "points": [
+    "4ノズル独立、約5秒で交換",
+    "税込159,900円",
+    "材料ロス最大85%削減"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000020.000134538.html",
+   "lines": [
+    {
+     "say": "続いて三Dプリンター、クリアリティのケースリーが国内発売です。",
+     "show": "続いて3Dプリンター、CrealityのK3が国内発売です。"
+    },
+    {
+     "say": "ノズルが四つ独立していて、約五秒で交換できます。",
+     "show": "ノズルが4つ独立していて、約5秒で交換できます。"
+    },
+    {
+     "say": "材料ロスは最大八十五パーセント減とのことです。",
+     "show": "材料ロスは最大85%減とのことです。"
+    }
+   ],
+   "details": [
+    "4つの独立した材料経路を備え、ノズルユニットを約5秒で交換するKliTek方式のFDM機です。",
+    "造形サイズは260×260×260mmです。異径ノズルや一部の柔軟性材料には別売りアクセサリーが必要です。",
+    "メーカー試験では従来の単一ノズル方式に比べ、材料ロスを最大85%、総造形時間を最大80%削減しました。削減率は造形条件に依存します。"
+   ],
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000020.000134538.html",
+    "title": "Creality、4ノズル独立交換システム搭載の新型3Dプリンター「K3」を発売",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社クリアリティ・ジャパンのプレスリリース（2026年12月1日 10時19分）Creality、4ノズル独立交換システム搭載の新型3Dプリンター「K3」を発売",
+    "image": "https://prcdn.freetls.fastly.net/release_image/134538/20/134538-20-d284caef96e1ef938e2719fca36ec1d3-1600x1600.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "StepFun「Step 5」公開",
+   "points": [
+    "総600B・活性27BのMoE",
+    "100万トークンの文脈",
+    "コストが36%減少"
+   ],
+   "url": "https://www.stepfun.com/step-5",
+   "lines": [
+    {
+     "say": "次はAI、ステップファイブが正式公開されました。",
+     "show": "次はAI、Step 5が正式公開されました。"
+    },
+    {
+     "say": "百万トークンの文脈と、画像や動画の入力に対応します。",
+     "show": "100万トークンの文脈と、画像や動画の入力に対応します。"
+    },
+    {
+     "say": "コストが下がったのも注目ですね。",
+     "show": "コストが下がったのも注目ですね。"
+    }
+   ],
+   "details": [
+    "エージェント向けの新モデルで、正式版の重み公開は確認できていません。",
+    "テキスト・画像・動画の入力に対応しています。",
+    "開発元によると、タスク当たりの出力トークンが53%、加重平均APIコストが36%減っています。"
+   ],
+   "link": {
+    "url": "https://www.pingwest.com/w/317594",
+    "title": "阶跃星辰发布Step 5 Preview 旗舰模型 单任务成本仅为Claude Opus 5的1/8-品玩",
+    "site": "品玩",
+    "description": "阶跃星辰官方宣布，正式发布Step 5 Preview，面向真实世界Agentic任务的旗舰基座模型。",
+    "image": "https://cdn.pingwest.com/static/pingwest-logo-cn.jpg",
+    "icon": "https://cdn.pingwest.com/touch-icon.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://www.stepfun.com/step-5",
+    "title": "阶跃星辰",
+    "site": "www.stepfun.com",
+    "description": "阶跃星辰于2023年4月成立，以“智能阶跃，十倍每个人的可能”为使命。阶跃星辰坚定自研超级模型，积极布局算力、数据等关键资源，发挥算法和人才优势，已完成 Step-1 千亿参数语言大模型和 Step-1V 千亿多模态大模型的研发，在图像理解、多轮指令跟随、数学能力、逻辑推理、文本创作等方面性能达到业界领先水平。",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "LEIVOR製品版を提供",
+   "points": [
+    "LeRobotと従来制御を統合",
+    "ACT・VLAの推論に対応",
+    "評価用の無料版も展開"
+   ],
+   "url": "https://www.forcesteed.com/news/leivor-release/",
+   "lines": [
+    {
+     "say": "お次はロボット、フォースティードのレイボー製品版です。",
+     "show": "お次はロボット、ForcesteedのLEIVOR製品版です。"
+    },
+    {
+     "say": "教示から学習、実機の制御までひとつにまとまっています。",
+     "show": "教示から学習、実機の制御までひとつにまとまっています。"
+    },
+    {
+     "say": "無料版もありますよ。",
+     "show": "無料版もありますよ。"
+    }
+   ],
+   "details": [
+    "ロボットの教示、模倣学習、AI推論、画像処理、実機制御をノードベースの開発環境にまとめています。",
+    "LeRobotによる学習やACT・VLAの推論、CADデータを取り込んだ3Dシミュレーションにも対応します。",
+    "12月2日からのRoboNextでは、小型アームSO-101のデモを予定しています。"
+   ],
+   "link": {
+    "url": "https://www.forcesteed.com/news/leivor-release/",
+    "title": "多様なロボットを、ひとつの開発環境へ。Forcesteed Robotics、次世代ロボット開発環境「Forcesteed-LEIVOR」の製品版提供を開始 – 株式会社Forcesteed Robotics（フォースティードロボティクス）",
+    "site": "Forcesteed Robotics",
+    "description": "株式会社Forcesteed Robotics（本社：東京都江東区、代表取締役：大澤…",
+    "image": "https://www.forcesteed.com/news/leivor-release/thumbnail.jpg",
+    "icon": "https://www.forcesteed.com/wp/wp-content/uploads/2024/11/cropped-スクリーンショット-2024-11-05-9.14.15-192x192.png"
+   }
+  },
+  {
+   "label": "Blender「Bunkai」公開",
+   "points": [
+    "分解アニメを自動生成",
+    "メッシュ形状で衝突判定",
+    "Blender 5.0〜5.3対応"
+   ],
+   "url": "https://modelingtechnote.com/2026/11/29/bunkai/",
+   "lines": [
+    {
+     "say": "最後はブレンダーのアドオン、バンカイです。",
+     "show": "最後はBlenderのアドオン、Bunkaiです。"
+    },
+    {
+     "say": "部品がぶつからない分解アニメを自動で作ってくれます。",
+     "show": "部品がぶつからない分解アニメを自動で作ってくれます。"
+    },
+    {
+     "say": "普通のキーフレームなので、アドオンなしでも描画できます。",
+     "show": "普通のキーフレームなので、アドオンなしでも描画できます。"
+    }
+   ],
+   "details": [
+    "パーツ分けした製品やロボットのモデルから、分解・組み立ての映像を自動生成します。",
+    "実際のメッシュ形状で部品の衝突を判定し、通常のキーフレームとして保存します。",
+    "有料ツールです。キーフレームで保存されるため、アドオンのない環境でもレンダリングできます。"
+   ],
+   "link": {
+    "url": "https://modelingtechnote.com/2026/11/29/bunkai/",
+    "title": "Bunkai｜部品どうしが当たらないメカの分解アニメを1クリックで作れるBlenderアドオン",
+    "site": "ModelingTechNote",
+    "description": "Voyde Proceduralが11月26日に公開したBunkaiは、メカが部品を1つずつ外して見せ、全体をばらしてから組み直すまでの映像を1クリックで作れるBlenderアドオンです。部品が当たるかどうかは、モデルの実際のポリゴンで判定します。手持ちのモデルの中に動く機械を仕込むMachine Insideも付いています。対応はBlender 5.0〜5.3です。",
+    "image": "https://modelingtechnote.com/wp-content/uploads/2026/11/bunkai-cover-2.png",
+    "icon": "https://modelingtechnote.com/wp-content/uploads/2026/07/mtn-icon-512-300x300.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、ハイスリーディーとバンカイ。三Dの質の向上と、見せる映像づくりの自動化が面白いですね。",
+   "show": "今日の注目は、Hy3DとBunkai。3Dの質の向上と、見せる映像づくりの自動化が面白いですね。"
+  },
+  {
+   "say": "それでは今日も良い一日を、ものラジオでした。",
+   "show": "それでは今日も良い一日を、ものラジオでした。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-02",
+ "lang": "ja",
+ "seconds": 81.16,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.693,
+   "show": "おはようございます、ものラジオです。12月2日、水曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 5.943,
+   "end": 7.472,
+   "show": "今日のニュースは5本です。",
+   "part": 0
+  },
+  {
+   "start": 8.522,
+   "end": 13.94,
+   "show": "まずはTencentの3D生成AI、Hy3D 3.6が公開されました。",
+   "part": 1
+  },
+  {
+   "start": 14.19,
+   "end": 18.075,
+   "show": "表面のノイズが減って、顔や衣服の細部がくっきり出ます。",
+   "part": 1
+  },
+  {
+   "start": 18.325,
+   "end": 20.585,
+   "show": "形とテクスチャを一緒に作れます。",
+   "part": 1
+  },
+  {
+   "start": 21.635,
+   "end": 26.008,
+   "show": "続いて3Dプリンター、CrealityのK3が国内発売です。",
+   "part": 2
+  },
+  {
+   "start": 26.258,
+   "end": 30.178,
+   "show": "ノズルが4つ独立していて、約5秒で交換できます。",
+   "part": 2
+  },
+  {
+   "start": 30.428,
+   "end": 34.011,
+   "show": "材料ロスは最大85%減とのことです。",
+   "part": 2
+  },
+  {
+   "start": 35.061,
+   "end": 38.598,
+   "show": "次はAI、Step 5が正式公開されました。",
+   "part": 3
+  },
+  {
+   "start": 38.848,
+   "end": 43.128,
+   "show": "100万トークンの文脈と、画像や動画の入力に対応します。",
+   "part": 3
+  },
+  {
+   "start": 43.378,
+   "end": 45.58,
+   "show": "コストが下がったのも注目ですね。",
+   "part": 3
+  },
+  {
+   "start": 46.63,
+   "end": 50.213,
+   "show": "お次はロボット、ForcesteedのLEIVOR製品版です。",
+   "part": 4
+  },
+  {
+   "start": 50.463,
+   "end": 54.29,
+   "show": "教示から学習、実機の制御までひとつにまとまっています。",
+   "part": 4
+  },
+  {
+   "start": 54.54,
+   "end": 56.01,
+   "show": "無料版もありますよ。",
+   "part": 4
+  },
+  {
+   "start": 57.06,
+   "end": 59.552,
+   "show": "最後はBlenderのアドオン、Bunkaiです。",
+   "part": 5
+  },
+  {
+   "start": 59.802,
+   "end": 63.211,
+   "show": "部品がぶつからない分解アニメを自動で作ってくれます。",
+   "part": 5
+  },
+  {
+   "start": 63.461,
+   "end": 67.044,
+   "show": "普通のキーフレームなので、アドオンなしでも描画できます。",
+   "part": 5
+  },
+  {
+   "start": 68.094,
+   "end": 75.799,
+   "show": "今日の注目は、Hy3DとBunkai。3Dの質の向上と、見せる映像づくりの自動化が面白いですね。",
+   "part": 6
+  },
+  {
+   "start": 76.049,
+   "end": 79.11,
+   "show": "それでは今日も良い一日を、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.522
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.522,
+   "end": 21.635
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 21.635,
+   "end": 35.061
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 35.061,
+   "end": 46.63
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 46.63,
+   "end": 57.06
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 57.06,
+   "end": 68.094
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 68.094,
+   "end": 81.16
+  }
+ ],
+ "made_at": "2026-12-02T06:32:05"
+}

@@ -1,0 +1,376 @@
+{
+ "title": "AIが基板設計に挑戦！RealPCBと空気で動く画面",
+ "opening": [
+  {
+   "say": "ものラジオです。11月29日日曜日の朝、おはようございます。",
+   "show": "ものラジオです。11月29日日曜日の朝、おはようございます。"
+  },
+  {
+   "say": "今日は注目のニュースを5本お届けします。",
+   "show": "今日は注目のニュースを5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "AIが基板53枚を設計",
+   "points": [
+    "量産基板53枚のベンチマーク",
+    "最高の合格率は69.8%",
+    "電源配線の検査で不合格も"
+   ],
+   "url": "https://www.esunalabs.com/realpcb/",
+   "lines": [
+    {
+     "say": "まずはAI基板設計の話題です。",
+     "show": "まずはAI基板設計の話題です。"
+    },
+    {
+     "say": "エスナラボが、量産基板53枚でAIの設計力を測るリアルピーシービーを公開しました。",
+     "show": "Esuna Labsが、量産基板53枚でAIの設計力を測るRealPCBを公開しました。"
+    },
+    {
+     "say": "上位モデルでも、電源配線の検査で落ちる例があるそうです。",
+     "show": "上位モデルでも、電源配線の検査で落ちる例があるそうです。"
+    }
+   ],
+   "details": [
+    "Esuna Labsが未公開の量産基板53枚で、AIエージェントの部品配置と配線の力を測ります。",
+    "公開ランキングではGPT-6.2 Astraが69.8%、Solが66.0%、Fable 5.2が60.4%でした。",
+    "上位モデルでもDRCを通過しながら、電源配線などの品質検査で不合格になる例があります。"
+   ],
+   "link": {
+    "url": "https://www.esunalabs.com/realpcb/",
+    "title": "RealPCB · Esuna Labs",
+    "site": "Esuna Labs",
+    "description": "RealPCB draws on a private collection of more than 2,000 production PCB layouts that have never been published. Models are scored on 53 of them, boards no model has seen before.",
+    "image": "https://www.esunalabs.com/og-realpcb.png",
+    "icon": "https://www.esunalabs.com/icon-180.png"
+   }
+  },
+  {
+   "label": "国内LLM Namazu Small",
+   "points": [
+    "30Bの国内推論モデル",
+    "120Bのモデルを上回る",
+    "知識問題には改善の余地"
+   ],
+   "url": "https://sakana.ai/namazu-small/",
+   "lines": [
+    {
+     "say": "続いては国内のAIです。",
+     "show": "続いては国内のAIです。"
+    },
+    {
+     "say": "サカナエーアイが、三十ビーの推論モデル、サカナナマズスモールを発表しました。",
+     "show": "Sakana AIが、30Bの推論モデル、Sakana Namazu Smallを発表しました。"
+    },
+    {
+     "say": "検索と長文読解の評価で、大きな百二十ビーのモデルを上回ったそうです。",
+     "show": "検索と長文読解の評価で、大きな120Bのモデルを上回ったそうです。"
+    }
+   ],
+   "details": [
+    "NVIDIA Nemotron 3 Nanoを基に、継続事前学習と事後学習を独自に実施しています。",
+    "Web検索と長文読解中心の25種類の評価平均で、同社によると120BのNemotron 3 Superを上回りました。",
+    "外部情報を使わない知識問題には改善の余地が残っています。"
+   ],
+   "link": {
+    "url": "https://sakana.ai/namazu-small/",
+    "title": "Sakana AI",
+    "site": "sakana.ai",
+    "description": "Sakana Namazu Small",
+    "image": "https://sakana.ai/assets/home/sakana_ogp.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "Shapr3Dがメッシュ変換",
+   "points": [
+    "STL・3MFをソリッドへ変換",
+    "ねじ形状の機能を追加",
+    "設計履歴は復元されない"
+   ],
+   "url": "https://support.shapr3d.com/hc/en-us/articles/27742043148700-26-220-New-modeling-tools-and-expanded-import-support",
+   "lines": [
+    {
+     "say": "次はスリーディーキャドです。",
+     "show": "次は3D CADです。"
+    },
+    {
+     "say": "シェイパースリーディーが、エスティーエルなどのメッシュを編集できるソリッドに変換できるようになりました。",
+     "show": "Shapr3Dが、STLなどのメッシュを編集できるソリッドに変換できるようになりました。"
+    },
+    {
+     "say": "ただし設計履歴までは戻らない点に注意です。",
+     "show": "ただし設計履歴までは戻らない点に注意です。"
+    }
+   ],
+   "details": [
+    "対応するメッシュ形状を、読み込み時に編集可能なソリッドへ変換できるようになりました。",
+    "3Dプリント用のねじに、90度のプロファイル、クリアランス調整、自動面取りが加わりました。",
+    "変換の可否は形状に依存し、元の設計履歴が復元されるわけではありません。"
+   ],
+   "link": {
+    "url": "https://discourse.shapr3d.com/t/26-220-new-modeling-tools-expanded-import-support-and-workflow-improvements/42821",
+    "title": "26.220 – New modeling tools, expanded import support, and workflow improvements",
+    "site": "Shapr3D Community",
+    "description": "This release introduces new modeling tools, including Primitives, Bridge Curve, and Intersection Curve, alongside expanded import capabilities and improvements across sketching, Design History, and 2D",
+    "image": "https://us1.discourse-cdn.com/flex002/uploads/shapr3d/optimized/3X/2/2/22a4ff2e3fdc0da166e2dae077edeeb24aabb409_2_1024x576.jpeg",
+    "icon": "https://us1.discourse-cdn.com/flex002/uploads/shapr3d/optimized/3X/5/a/5a41a9fb4fe2cd2075c9e63967047110a5366e9d_2_180x180.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://support.shapr3d.com/hc/en-us/articles/27742043148700-26-220-New-modeling-tools-and-expanded-import-support",
+    "error": "HTTPError",
+    "status": 403
+   }
+  },
+  {
+   "label": "SolidCraftの共有サイト",
+   "points": [
+    "パラメトリックモデルを共有",
+    "隙間を調整できる南京錠",
+    "プラグインは3区分で表示"
+   ],
+   "url": "https://fabscene.com/new/news/solidcraft-workshop-models-plugins-sharing-site/",
+   "lines": [
+    {
+     "say": "もうひとつキャドの話です。",
+     "show": "もうひとつCADの話です。"
+    },
+    {
+     "say": "無料キャドのソリッドクラフトが、寸法を変えられるモデルの共有サイトを公開しました。",
+     "show": "無料CADのSolidCraftが、寸法を変えられるモデルの共有サイトを公開しました。"
+    },
+    {
+     "say": "プラグインも並び、隙間を調整できる南京錠の作例もあります。",
+     "show": "プラグインも並び、隙間を調整できる南京錠の作例もあります。"
+    }
+   ],
+   "details": [
+    "数値で寸法を変更できるモデルやプラグイン、部品ライブラリーを共有できます。",
+    "公開された南京錠の作例では、3Dプリンタに合わせて部品の隙間を調整できます。",
+    "プラグインは公式・審査済み・未検証の3区分で表示されます。"
+   ],
+   "link": {
+    "url": "https://fabscene.com/new/news/solidcraft-workshop-models-plugins-sharing-site/",
+    "title": "CAD「SolidCraft」がモデル共有サイト公開、プラグインは3段階で区分 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "3D CAD「SolidCraft」で作ったモデルやプラグインを共有するWebサイト「SolidCraft W",
+    "image": "https://fabscene.com/wp-content/uploads/2026/11/image-252.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  },
+  {
+   "label": "空気で動く96画素画面",
+   "points": [
+    "空気圧でシリコーンが変形",
+    "20個の電磁弁で行単位制御",
+    "PVAの型を溶かして成形"
+   ],
+   "url": "https://fabscene.com/new/make/soiboi-soft-air-powered-shape-display-3d-printed-fluidics/",
+   "lines": [
+    {
+     "say": "最後は電子工作ならではの一本です。",
+     "show": "最後は電子工作ならではの一本です。"
+    },
+    {
+     "say": "ソイボイソフトが、空気の力でシリコーンの表面を凹凸させる、九十六画素のディスプレイを作りました。",
+     "show": "soiboi softが、空気の力でシリコーンの表面を凹凸させる、96画素のディスプレイを作りました。"
+    },
+    {
+     "say": "光ではなく形で見せるのが面白いですね。",
+     "show": "光ではなく形で見せるのが面白いですね。"
+    }
+   ],
+   "details": [
+    "soiboi softが、空気圧でシリコーンの表面を変形させる96画素の装置を制作しました。",
+    "3Dプリントした流路と柔軟な膜で弁を作り、20個の電磁弁で行ごとに制御します。",
+    "水溶性PVAで作った型を溶かすことで、一体化した柔軟な画面を成形しています。"
+   ],
+   "link": {
+    "url": "https://fabscene.com/new/make/soiboi-soft-air-powered-shape-display-3d-printed-fluidics/",
+    "title": "空気で表面が盛り上がり沈む96画素のシリコーン製ディスプレイ - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "ドイツのYouTuberのsoiboi soft氏が、シリコーンの表面が空気で沈んだり盛り上がったりする96画素の表示装置を作った。3Dプリントした弁で画素に真空を閉じ込めて形を保ち、水に溶ける型を使って全画素がつながる画面を成形している。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/11/image-253.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、リアルピーシービーと空気圧ディスプレイの二本です。",
+   "show": "今日の注目は、RealPCBと空気圧ディスプレイの二本です。"
+  },
+  {
+   "say": "それではまた、ものラジオでお会いしましょう。",
+   "show": "それではまた、ものラジオでお会いしましょう。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-29",
+ "lang": "ja",
+ "seconds": 87.79,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.67,
+   "show": "ものラジオです。11月29日日曜日の朝、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.92,
+   "end": 8.691,
+   "show": "今日は注目のニュースを5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 9.741,
+   "end": 12.024,
+   "show": "まずはAI基板設計の話題です。",
+   "part": 1
+  },
+  {
+   "start": 12.274,
+   "end": 18.923,
+   "show": "Esuna Labsが、量産基板53枚でAIの設計力を測るRealPCBを公開しました。",
+   "part": 1
+  },
+  {
+   "start": 19.173,
+   "end": 23.302,
+   "show": "上位モデルでも、電源配線の検査で落ちる例があるそうです。",
+   "part": 1
+  },
+  {
+   "start": 24.352,
+   "end": 26.229,
+   "show": "続いては国内のAIです。",
+   "part": 2
+  },
+  {
+   "start": 26.479,
+   "end": 31.943,
+   "show": "Sakana AIが、30Bの推論モデル、Sakana Namazu Smallを発表しました。",
+   "part": 2
+  },
+  {
+   "start": 32.193,
+   "end": 37.611,
+   "show": "検索と長文読解の評価で、大きな120Bのモデルを上回ったそうです。",
+   "part": 2
+  },
+  {
+   "start": 38.661,
+   "end": 40.097,
+   "show": "次は3D CADです。",
+   "part": 3
+  },
+  {
+   "start": 40.347,
+   "end": 46.461,
+   "show": "Shapr3Dが、STLなどのメッシュを編集できるソリッドに変換できるようになりました。",
+   "part": 3
+  },
+  {
+   "start": 46.711,
+   "end": 49.795,
+   "show": "ただし設計履歴までは戻らない点に注意です。",
+   "part": 3
+  },
+  {
+   "start": 50.845,
+   "end": 52.501,
+   "show": "もうひとつCADの話です。",
+   "part": 4
+  },
+  {
+   "start": 52.751,
+   "end": 58.436,
+   "show": "無料CADのSolidCraftが、寸法を変えられるモデルの共有サイトを公開しました。",
+   "part": 4
+  },
+  {
+   "start": 58.686,
+   "end": 63.21,
+   "show": "プラグインも並び、隙間を調整できる南京錠の作例もあります。",
+   "part": 4
+  },
+  {
+   "start": 64.26,
+   "end": 66.787,
+   "show": "最後は電子工作ならではの一本です。",
+   "part": 5
+  },
+  {
+   "start": 67.037,
+   "end": 74.057,
+   "show": "soiboi softが、空気の力でシリコーンの表面を凹凸させる、96画素のディスプレイを作りました。",
+   "part": 5
+  },
+  {
+   "start": 74.307,
+   "end": 77.217,
+   "show": "光ではなく形で見せるのが面白いですね。",
+   "part": 5
+  },
+  {
+   "start": 78.267,
+   "end": 82.71,
+   "show": "今日の注目は、RealPCBと空気圧ディスプレイの二本です。",
+   "part": 6
+  },
+  {
+   "start": 82.96,
+   "end": 85.742,
+   "show": "それではまた、ものラジオでお会いしましょう。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.741
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.741,
+   "end": 24.352
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 24.352,
+   "end": 38.661
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 38.661,
+   "end": 50.845
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 50.845,
+   "end": 64.26
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 64.26,
+   "end": 78.267
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 78.267,
+   "end": 87.792
+  }
+ ],
+ "made_at": "2026-11-29T06:12:12"
+}

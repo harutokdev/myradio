@@ -1,0 +1,380 @@
+{
+ "title": "ESP32-P4だけで電波解析！RF Scope登場",
+ "opening": [
+  {
+   "say": "じゅうにがつようか、かようびの朝です。ものラジオです。",
+   "show": "12月8日、火曜日の朝です。ものラジオです。"
+  },
+  {
+   "say": "今日は五本のニュースをお届けします。",
+   "show": "今日は5本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "InvokeAI 7.0 正式版",
+   "points": [
+    "画像・動画・ベクターを統合",
+    "ベクターレイヤーとPSD出力",
+    "音声付き動画モデルに対応"
+   ],
+   "url": "https://invoke.ai/releases/version/invokeai-7-0-0/",
+   "lines": [
+    {
+     "say": "まずはインボークエーアイ、ななてんぜろの正式版です。",
+     "show": "まずはInvokeAI、7.0の正式版です。"
+    },
+    {
+     "say": "画像も動画もベクター編集も、ひとつの環境にまとまりました。",
+     "show": "画像も動画もベクター編集も、ひとつの環境にまとまりました。"
+    },
+    {
+     "say": "生成から手直しまで、ぜんぶ中で完結しますよ。",
+     "show": "生成から手直しまで、ぜんぶ中で完結しますよ。"
+    }
+   ],
+   "details": [
+    "画像生成、キャンバス、動画、ワークフローを自由に配置できるウィジェット式のUIを採用しています。",
+    "新キャンバスには編集可能なベクターレイヤー、16種類の合成モード、PSD出力が加わりました。",
+    "MiniMax H3やLTX-2.5に対応し、プロジェクト全体を.invkファイルで保存・移行できます。"
+   ],
+   "link": {
+    "url": "https://invoke.ai/releases/version/invokeai-7-0-0/",
+    "title": "Releases",
+    "site": "InvokeAI Documentation",
+    "description": null,
+    "image": "https://invoke.ai/coverimage.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "FLUX 3.1 Image",
+   "points": [
+    "約3秒の画像生成（公称値）",
+    "指定範囲だけを直すマスク編集",
+    "API料金は1MPあたり0.015ドル〜"
+   ],
+   "url": "https://bfl.ai/blog/flux-3-1/",
+   "lines": [
+    {
+     "say": "続いてフラックス三てん一イメージ。",
+     "show": "続いてFLUX 3.1 Image。"
+    },
+    {
+     "say": "指定した範囲だけ直せるマスク編集に対応しました。",
+     "show": "指定した範囲だけ直せるマスク編集に対応しました。"
+    },
+    {
+     "say": "約三秒という速さは公称値なので、実力が気になります。",
+     "show": "約3秒という速さは公称値なので、実力が気になります。"
+    }
+   ],
+   "details": [
+    "約3秒という速度は開発元の公称値で、実際の速度や精度は入力条件に依存します。",
+    "複数の参照画像で一貫性を保つこともでき、最大16MPの画像生成・編集に対応します。",
+    "1MPあたりのAPI料金は、fastが0.015ドル、qualityが0.030ドルです。"
+   ],
+   "link": {
+    "url": "https://bfl.ai/blog/flux-3-1/",
+    "title": "Introducing FLUX 3.1 Image",
+    "site": "bfl.ai",
+    "description": "FLUX 3.1 Image is the fastest frontier image model in the world.",
+    "image": "https://bfl.ai/blog/flux-3-1/hero-collage.webp",
+    "icon": "https://bfl.ai/apple-icon.png?f3e2842f59013de0"
+   }
+  },
+  {
+   "label": "ESP32-P4で電波解析",
+   "points": [
+    "ESP32-P4とRTL-SDRで構成",
+    "AIエージェントが操作",
+    "筐体のSTLも配布"
+   ],
+   "url": "https://github.com/thefatmoop/rf-scope-p4-c5#auto-analyzer-annotation-study",
+   "lines": [
+    {
+     "say": "電子工作の話題です。イーエスピーサンジュウニピーフォーだけで電波を解析する、アールエフスコープが登場。",
+     "show": "電子工作の話題です。ESP32-P4だけで電波を解析する、RF Scopeが登場。"
+    },
+    {
+     "say": "エーアイエージェントが測定器を操作する事例も公開されました。",
+     "show": "AIエージェントが測定器を操作する事例も公開されました。"
+    },
+    {
+     "say": "スリーディープリント用の筐体データもありますよ。",
+     "show": "3Dプリント用の筐体データもありますよ。"
+    }
+   ],
+   "details": [
+    "WaveshareのESP32-P4タッチ画面と外部のRTL-SDR受信機を組み合わせた個人制作プロジェクトです。",
+    "HTTP APIで受信機の状態を取得し、実験用信号を解析する開発事例が公開されました。",
+    "3Dプリント用の筐体のSTLデータも配布されています。"
+   ],
+   "link": {
+    "url": "https://github.com/thefatmoop/rf-scope-p4-c5#auto-analyzer-annotation-study",
+    "title": "GitHub - thefatmoop/rf-scope-p4-c5: Touchscreen RF spectrum and waterfall for the Waveshare ESP32-P4 LCD-5, with RTL-SDR and an ESP32-C5 USB receiver add-on.",
+    "site": "GitHub",
+    "description": "Touchscreen RF spectrum and waterfall for the Waveshare ESP32-P4 LCD-5, with RTL-SDR and an ESP32-C5 USB receiver add-on. - thefatmoop/rf-scope-p4-c5",
+    "image": "https://opengraph.githubassets.com/3f33971204e255b0a5a559bcc4f045589c21fa73c1b7ee203f11dc9311b44ed7/thefatmoop/rf-scope-p4-c5",
+    "icon": null
+   }
+  },
+  {
+   "label": "YumeDot（Blender）",
+   "points": [
+    "パステルクリスタル風に変換",
+    "7配色・12エフェクト・9背景",
+    "動画も音声付きMP4で出力"
+   ],
+   "url": "https://www.tokyoaivisuals.com/news/yumedot-release",
+   "lines": [
+    {
+     "say": "次はブレンダーのアドオン、ユメドットです。",
+     "show": "次はBlenderのアドオン、YumeDotです。"
+    },
+    {
+     "say": "国産で無料、スリーディーモデルや動画をパステルのクリスタル風に変えます。",
+     "show": "国産で無料、3Dモデルや動画をパステルのクリスタル風に変えます。"
+    },
+    {
+     "say": "音声つきで書き出せるのもうれしい点です。",
+     "show": "音声つきで書き出せるのもうれしい点です。"
+    }
+   ],
+   "details": [
+    "虹色の輪郭、星雲、発光ドットなどの表現を組み合わせられます。",
+    "GPL-3.0の無料アドオンで、Blender 5.0以降のEEVEEに対応します。",
+    "動画にもエフェクトを適用して、音声付きのMP4に出力できます。"
+   ],
+   "link": {
+    "url": "https://www.tokyoaivisuals.com/news/yumedot-release",
+    "title": "無料の Blender アドオン「YumeDot」を公開 — ボタンひとつでゆめかわクリスタルに",
+    "site": "www.tokyoaivisuals.com",
+    "description": "Blender 用の無料アドオン「YumeDot」を公開。3D も動画も、ボタンひとつでゆめかわクリスタルに。",
+    "image": "https://i.ytimg.com/vi/5SOLyUjl7tE/maxresdefault.jpg",
+    "icon": "https://www.tokyoaivisuals.com/assets/favicon-192x192.png"
+   }
+  },
+  {
+   "label": "3Dプリント靴を自動設計",
+   "points": [
+    "インソール形状から靴を設計",
+    "DIFF.と川村義肢の共同開発",
+    "提供開始は2027年早期が目標"
+   ],
+   "url": "https://www.kawamura-gishi.co.jp/news/whatsnew/2026/12/post-497/",
+   "lines": [
+    {
+     "say": "最後はスリーディープリントの靴の話題。",
+     "show": "最後は3Dプリントの靴の話題。"
+    },
+    {
+     "say": "ディフと川村義肢が、足型とインソールの形から靴を自動設計する共同開発を始めました。",
+     "show": "DIFF.と川村義肢が、足型とインソールの形から靴を自動設計する共同開発を始めました。"
+    },
+    {
+     "say": "提供開始は二千二十七年の早期が目標です。",
+     "show": "提供開始は2027年の早期が目標です。"
+    }
+   ],
+   "details": [
+    "足型の3Dスキャンと既存のオーダーメイドインソールの形状データから、靴の内部空間を再設計します。",
+    "DIFF.の設計基盤DIFF.ENGINEを外部の設計要件に利用する初の事例です。",
+    "個別の木型製作を不要にする工程を目指しており、新製品はまだ開発段階です。"
+   ],
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000020.000111515.html",
+    "title": "DIFF. と川村義肢、オーダーメイドインソール対応の3Dプリントシューズの共同開発を開始",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社DIFF.のプレスリリース（2026年12月3日 14時00分）DIFF. と川村義肢、オーダーメイドインソール対応の3Dプリントシューズの共同開発を開始",
+    "image": "https://prcdn.freetls.fastly.net/release_image/111515/20/111515-20-7a57443140151012ee03e4386aeaf2d5-1920x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://www.kawamura-gishi.co.jp/news/whatsnew/2026/12/post-497/",
+    "title": "川村義肢と DIFF.、オーダーメイドインソール対応の 3Dプリントシューズの共同開発を開始 | 川村義肢株式会社",
+    "site": "www.kawamura-gishi.co.jp",
+    "description": "福祉用具情報の発信源として常にお客様の要望にお応えできる製品をご紹介する川村義肢株式会社のホームページです。",
+    "image": null,
+    "icon": "https://www.kawamura-gishi.co.jp/wp/wp-content/themes/kawamura-corp/assets/img/common/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目はアールエフスコープ。エーアイが測定器を動かして実験を回す仕組みが面白いです。",
+   "show": "今日の注目はRF Scope。AIが測定器を動かして実験を回す仕組みが面白いです。"
+  },
+  {
+   "say": "ものラジオでした、また明日。",
+   "show": "ものラジオでした、また明日。"
+  }
+ ],
+ "highlight": 2,
+ "format": "monoradio/news-1",
+ "date": "2026-12-08",
+ "lang": "ja",
+ "seconds": 83.99,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.183,
+   "show": "12月8日、火曜日の朝です。ものラジオです。",
+   "part": 0
+  },
+  {
+   "start": 4.433,
+   "end": 6.612,
+   "show": "今日は5本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 7.662,
+   "end": 11.153,
+   "show": "まずはInvokeAI、7.0の正式版です。",
+   "part": 1
+  },
+  {
+   "start": 11.403,
+   "end": 15.683,
+   "show": "画像も動画もベクター編集も、ひとつの環境にまとまりました。",
+   "part": 1
+  },
+  {
+   "start": 15.933,
+   "end": 19.493,
+   "show": "生成から手直しまで、ぜんぶ中で完結しますよ。",
+   "part": 1
+  },
+  {
+   "start": 20.543,
+   "end": 22.919,
+   "show": "続いてFLUX 3.1 Image。",
+   "part": 2
+  },
+  {
+   "start": 23.169,
+   "end": 26.671,
+   "show": "指定した範囲だけ直せるマスク編集に対応しました。",
+   "part": 2
+  },
+  {
+   "start": 26.921,
+   "end": 31.236,
+   "show": "約3秒という速さは公称値なので、実力が気になります。",
+   "part": 2
+  },
+  {
+   "start": 32.286,
+   "end": 39.318,
+   "show": "電子工作の話題です。ESP32-P4だけで電波を解析する、RF Scopeが登場。",
+   "part": 3
+  },
+  {
+   "start": 39.568,
+   "end": 43.581,
+   "show": "AIエージェントが測定器を操作する事例も公開されました。",
+   "part": 3
+  },
+  {
+   "start": 43.831,
+   "end": 46.764,
+   "show": "3Dプリント用の筐体データもありますよ。",
+   "part": 3
+  },
+  {
+   "start": 47.814,
+   "end": 50.538,
+   "show": "次はBlenderのアドオン、YumeDotです。",
+   "part": 4
+  },
+  {
+   "start": 50.788,
+   "end": 55.428,
+   "show": "国産で無料、3Dモデルや動画をパステルのクリスタル風に変えます。",
+   "part": 4
+  },
+  {
+   "start": 55.678,
+   "end": 58.298,
+   "show": "音声つきで書き出せるのもうれしい点です。",
+   "part": 4
+  },
+  {
+   "start": 59.348,
+   "end": 61.747,
+   "show": "最後は3Dプリントの靴の話題。",
+   "part": 5
+  },
+  {
+   "start": 61.997,
+   "end": 68.541,
+   "show": "DIFF.と川村義肢が、足型とインソールの形から靴を自動設計する共同開発を始めました。",
+   "part": 5
+  },
+  {
+   "start": 68.791,
+   "end": 72.316,
+   "show": "提供開始は2027年の早期が目標です。",
+   "part": 5
+  },
+  {
+   "start": 73.366,
+   "end": 79.678,
+   "show": "今日の注目はRF Scope。AIが測定器を動かして実験を回す仕組みが面白いです。",
+   "part": 6
+  },
+  {
+   "start": 79.928,
+   "end": 81.944,
+   "show": "ものラジオでした、また明日。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 7.662
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 7.662,
+   "end": 20.543
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 20.543,
+   "end": 32.286
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 32.286,
+   "end": 47.814
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 47.814,
+   "end": 59.348
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 59.348,
+   "end": 73.366
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 73.366,
+   "end": 83.994
+  }
+ ],
+ "made_at": "2026-12-08T06:12:21"
+}

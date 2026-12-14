@@ -1,0 +1,330 @@
+{
+ "title": "画像が編集できるSVGに変身！",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。12月3日木曜日の朝のニュースをお届けします。",
+   "show": "おはようございます、ものラジオです。12月3日木曜日の朝のニュースをお届けします。"
+  },
+  {
+   "say": "今日はエーアイとスリーディーの話題を、5本まとめてどうぞ。",
+   "show": "今日はAIと3Dの話題を、5本まとめてどうぞ。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Baidu Unlimited-SVG公開",
+   "points": [
+    "画像を編集可能なSVGに",
+    "MITライセンスで公開",
+    "細かい文字や写真は課題"
+   ],
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "lines": [
+    {
+     "say": "まずはバイドゥから。画像を編集できるエスブイジーに変えてくれる、アンリミテッドエスブイジーが公開されました。",
+     "show": "まずはBaiduから。画像を編集できるSVGに変えてくれる、Unlimited-SVGが公開されました。"
+    },
+    {
+     "say": "ロゴや図表はうまく再現できる一方で、細かい文字や写真はまだ苦手みたいです。",
+     "show": "ロゴや図表はうまく再現できる一方で、細かい文字や写真はまだ苦手みたいです。"
+    }
+   ],
+   "details": [
+    "画像の形状や文字、色を解析して、編集可能なSVGコードを生成するモデルです。",
+    null,
+    "第三者の試用ではロゴや図表の再現性が良好な一方、細かな文字や写真の再現には課題が残りました。"
+   ],
+   "link": {
+    "url": "https://huggingface.co/baidu/Unlimited-SVG",
+    "title": "baidu/Unlimited-SVG · Hugging Face",
+    "site": "huggingface.co",
+    "description": "Image-Text-to-Text model with 3B parameters. Download, explore files and run it on Hugging Face.",
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "Amazon 1.1兆モデルErgo",
+   "points": [
+    "総1.1兆パラメータのMoE",
+    "100万トークンの文脈に対応",
+    "入力は100万トークン1ドル"
+   ],
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "lines": [
+    {
+     "say": "続いてアマゾンも大きなモデルを出しました。その名もエルゴ、合計で1.1兆パラメータのオープンウェイトモデルです。",
+     "show": "続いてAmazonも大きなモデルを出しました。その名もErgo、合計で1.1兆パラメータのオープンウェイトモデルです。"
+    },
+    {
+     "say": "開発エージェント向けで、速くて安いのが売りなんです。",
+     "show": "開発エージェント向けで、速くて安いのが売りなんです。"
+    }
+   ],
+   "details": [
+    "活性は55Bで、ソフトウェア開発や長いタスクが対象です。全重みの保持には大規模な計算資源が必要で、個人用GPU向けではありません。",
+    "Amazon Bedrockでは公称毎秒400出力トークン超で提供されます。",
+    "出力は100万トークン当たり3ドルです。同社のDeepSWE評価は74.2%です。"
+   ],
+   "link": {
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "title": "Introducing Amazon Ergo",
+    "site": "Amazon News",
+    "description": "A fast, cost-effective frontier open-weights model for software engineering and agentic workflows.",
+    "image": "https://assets.aboutamazon.com/dims4/default/d7e762c/2147483647/strip/true/crop/1920x960+0+60/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F6b%2F67%2F1ebd35c1479095515c9910b81bb5%2Famazon-ergo-amazon-news.jpg",
+    "icon": "https://www.aboutamazon.com/_next/static/media/apple-touch-icon.706b1b87.png"
+   }
+  },
+  {
+   "label": "光造形準備を自動化",
+   "points": [
+    "STLと個数を指定するだけ",
+    "自動配置から形式変換まで",
+    "検査に失敗したら出力なし"
+   ],
+   "url": "https://github.com/bassknoppix/sla-autoprep#できること",
+   "lines": [
+    {
+     "say": "ここからは3Dプリンターの話です。光造形の準備を1コマンドで自動化する、エスエルエーオートプレップが登場しました。",
+     "show": "ここからは3Dプリンターの話です。光造形の準備を1コマンドで自動化する、sla-autoprepが登場しました。"
+    },
+    {
+     "say": "検査に通らなかったプレートは、ファイルを出さない仕組みなのも安心ですね。",
+     "show": "検査に通らなかったプレートは、ファイルを出さない仕組みなのも安心ですね。"
+    }
+   ],
+   "details": [
+    null,
+    "樹状サポートの生成、PrusaSlicerでのスライス、各層画像の検査、UVtoolsでの形式変換まで実行します。",
+    "検査に失敗したプレートの印刷ファイルは出力されません。"
+   ],
+   "link": {
+    "url": "https://github.com/bassknoppix/sla-autoprep#できること",
+    "title": "GitHub - bassknoppix/sla-autoprep: 光造形（mSLA）スライスデータ作成の自動化: STL → 配置・樹状サポート → PrusaSlicer → 検査 → UVtools → Klipper zip",
+    "site": "GitHub",
+    "description": "光造形（mSLA）スライスデータ作成の自動化: STL → 配置・樹状サポート → PrusaSlicer → 検査 → UVtools → Klipper zip - bassknoppix/sla-autoprep",
+    "image": "https://opengraph.githubassets.com/c71b6daadf035916c6c7469f96cb2270cffa520c87d3b0817ebc27f204b67885/bassknoppix/sla-autoprep",
+    "icon": null
+   }
+  },
+  {
+   "label": "AI内蔵Blender Angelo",
+   "points": [
+    "四角面リトポロジーを追加",
+    "リグ作成とリターゲティング",
+    "描き込みでAIに指示"
+   ],
+   "url": "https://angelo.studio/whats-new",
+   "lines": [
+    {
+     "say": "もうひとつ3Dから、エーアイ内蔵のブレンダーフォーク、アンジェロ2.1です。",
+     "show": "もうひとつ3Dから、AI内蔵のBlenderフォーク、Angelo 2.1です。"
+    },
+    {
+     "say": "四角面のリトポロジーやリグ作成が加わって、エーアイでも手動でも使えます。",
+     "show": "四角面のリトポロジーやリグ作成が加わって、AIでも手動でも使えます。"
+    }
+   ],
+   "details": [
+    "AI経由でも手動でも利用できます。",
+    "UVレイアウト、ゲーム向けリグ、リターゲティングなどが追加されました。",
+    "AIエージェントと作業計画を相談してからシーンを編集し、画像や3Dビューへの描き込みでも指示できます。"
+   ],
+   "link": {
+    "url": "https://angelo.studio/whats-new",
+    "title": "What's new in Angelo 2.1 — Angelo",
+    "site": "Angelo",
+    "description": "Angelo 2.1: Retopology that finished 42 of 42 held-out meshes where QuadriFlow finished 22, Plan first, Mark up a picture, Shape Cut, UV Layout, retargeting and game rigs, Scatter and Camera Look.",
+    "image": "https://angelo.studio/og/features.jpg",
+    "icon": null
+   }
+  },
+  {
+   "label": "アプトポッドstreamz",
+   "points": [
+    "センサーと映像と3Dを統合",
+    "ノーコードでダッシュボード",
+    "データソース対応を拡大中"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000049.000034585.html",
+   "lines": [
+    {
+     "say": "最後は日本から、アプトポッドのストリームズがベータ版を公開しました。",
+     "show": "最後は日本から、アプトポッドのstreamzがベータ版を公開しました。"
+    },
+    {
+     "say": "センサーや映像、点群を時系列でそろえて、ノーコードでダッシュボードにできます。",
+     "show": "センサーや映像、点群を時系列でそろえて、ノーコードでダッシュボードにできます。"
+    },
+    {
+     "say": "いろんなデータを一画面で見られるのが魅力です。",
+     "show": "いろんなデータを一画面で見られるのが魅力です。"
+    }
+   ],
+   "details": [
+    "センサー信号、CAN、カメラ映像、LiDAR点群、ROSメッセージなどを時系列で同期表示できます。",
+    "グラフや映像、マップ、3D表示のウィジェットを組み合わせて構築できます。",
+    "MQTTやROS、ローカルファイルなどへの対応を進めています。現時点はベータ版です。"
+   ],
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000049.000034585.html",
+    "title": "アプトポッド、次世代の可視化アプリケーション基盤「streamz™」のベータ版をリリース",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社アプトポッドのプレスリリース（2026年12月2日 10時02分）アプトポッド、次世代の可視化アプリケーション基盤「streamz™」のベータ版をリリース",
+    "image": "https://prcdn.freetls.fastly.net/release_image/34585/49/34585-49-971ca09622eef25a946f87e220c3b1d6-1200x630.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、画像から編集できるデータを作るエーアイと、造形準備の自動化の2つでした。",
+   "show": "今日の注目は、画像から編集できるデータを作るAIと、造形準備の自動化の2つでした。"
+  },
+  {
+   "say": "それではまた明日、ものラジオでした。",
+   "show": "それではまた明日、ものラジオでした。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-03",
+ "lang": "ja",
+ "seconds": 89.55,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.598,
+   "show": "おはようございます、ものラジオです。12月3日木曜日の朝のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 6.848,
+   "end": 10.501,
+   "show": "今日はAIと3Dの話題を、5本まとめてどうぞ。",
+   "part": 0
+  },
+  {
+   "start": 11.551,
+   "end": 18.374,
+   "show": "まずはBaiduから。画像を編集できるSVGに変えてくれる、Unlimited-SVGが公開されました。",
+   "part": 1
+  },
+  {
+   "start": 18.624,
+   "end": 24.158,
+   "show": "ロゴや図表はうまく再現できる一方で、細かい文字や写真はまだ苦手みたいです。",
+   "part": 1
+  },
+  {
+   "start": 25.208,
+   "end": 32.727,
+   "show": "続いてAmazonも大きなモデルを出しました。その名もErgo、合計で1.1兆パラメータのオープンウェイトモデルです。",
+   "part": 2
+  },
+  {
+   "start": 32.977,
+   "end": 36.502,
+   "show": "開発エージェント向けで、速くて安いのが売りなんです。",
+   "part": 2
+  },
+  {
+   "start": 37.552,
+   "end": 46.093,
+   "show": "ここからは3Dプリンターの話です。光造形の準備を1コマンドで自動化する、sla-autoprepが登場しました。",
+   "part": 3
+  },
+  {
+   "start": 46.343,
+   "end": 51.064,
+   "show": "検査に通らなかったプレートは、ファイルを出さない仕組みなのも安心ですね。",
+   "part": 3
+  },
+  {
+   "start": 52.114,
+   "end": 57.218,
+   "show": "もうひとつ3Dから、AI内蔵のBlenderフォーク、Angelo 2.1です。",
+   "part": 4
+  },
+  {
+   "start": 57.468,
+   "end": 62.538,
+   "show": "四角面のリトポロジーやリグ作成が加わって、AIでも手動でも使えます。",
+   "part": 4
+  },
+  {
+   "start": 63.588,
+   "end": 68.298,
+   "show": "最後は日本から、アプトポッドのstreamzがベータ版を公開しました。",
+   "part": 5
+  },
+  {
+   "start": 68.548,
+   "end": 73.873,
+   "show": "センサーや映像、点群を時系列でそろえて、ノーコードでダッシュボードにできます。",
+   "part": 5
+  },
+  {
+   "start": 74.123,
+   "end": 77.091,
+   "show": "いろんなデータを一画面で見られるのが魅力です。",
+   "part": 5
+  },
+  {
+   "start": 78.141,
+   "end": 84.778,
+   "show": "今日の注目は、画像から編集できるデータを作るAIと、造形準備の自動化の2つでした。",
+   "part": 6
+  },
+  {
+   "start": 85.028,
+   "end": 87.497,
+   "show": "それではまた明日、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 11.551
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.551,
+   "end": 25.208
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 25.208,
+   "end": 37.552
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 37.552,
+   "end": 52.114
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 52.114,
+   "end": 63.588
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 63.588,
+   "end": 78.141
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 78.141,
+   "end": 89.547
+  }
+ ],
+ "made_at": "2026-12-03T12:45:19"
+}

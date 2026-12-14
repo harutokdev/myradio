@@ -1,0 +1,367 @@
+{
+ "title": "AIが3Dプリントを動かす！PrusaのMCP登場",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月一日、火曜日の朝です。",
+   "show": "おはようございます、ものラジオです。12月1日、火曜日の朝です。"
+  },
+  {
+   "say": "今日はエーアイとスリーディーのニュースを五本お届けします。",
+   "show": "今日はAIと3Dのニュースを5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Prusa公式MCPを公開",
+   "points": [
+    "会話でモデル検索・スライス",
+    "印刷開始・進捗確認も可能",
+    "Prusaアカウントで認証"
+   ],
+   "url": "https://fabscene.com/new/news/prusa-mcp-claude-chatgpt-ai-assistant-3d-printer-control/",
+   "lines": [
+    {
+     "say": "まずはプルーサの公式エムシーピーが公開されました。",
+     "show": "まずはPrusaの公式MCPが公開されました。"
+    },
+    {
+     "say": "会話だけで、モデル探しからスライス、印刷開始まで進められます。",
+     "show": "会話だけで、モデル探しからスライス、印刷開始まで進められます。"
+    },
+    {
+     "say": "最後の確認は人が残したいところですね。",
+     "show": "最後の確認は人が残したいところですね。"
+    }
+   ],
+   "details": [
+    "ClaudeやChatGPTなどからPrintablesのモデル検索、EasyPrintによるスライスを一つの会話で行えます。",
+    "Prusa Connect経由で印刷開始や進捗確認ができ、フィラメント残量の確認や一時停止にも対応します。",
+    null
+   ],
+   "link": {
+    "url": "https://fabscene.com/new/news/prusa-mcp-claude-chatgpt-ai-assistant-3d-printer-control/",
+    "title": "Prusa、AIとの会話で3Dプリンターを操作できる「Prusa MCP」公開 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "チェコのPrusa Researchは、ClaudeやChatGPTなどのAIアシスタントから3Dプリンターを操作できる公式のMCPサーバー「Prusa MCP」をベータ版として無料で公開している。会話の中で、Printablesでのモデル探しからスライス、印刷の開始、進み具合の確認までを済ませられる。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/11/image-262.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  },
+  {
+   "label": "Meshy 7.5を提供開始",
+   "points": [
+    "高精細と軽量を同時生成",
+    "軽量版にUVと法線マップ",
+    "刻印文字の再現性が向上"
+   ],
+   "url": "https://www.meshy.ai/ja/blog/meshy-7-5-launch",
+   "lines": [
+    {
+     "say": "続いてメッシーのバージョン七・五です。",
+     "show": "続いてMeshyのバージョン7.5です。"
+    },
+    {
+     "say": "高精細モデルと軽量モデルを、一度の生成で同時に作れます。",
+     "show": "高精細モデルと軽量モデルを、一度の生成で同時に作れます。"
+    },
+    {
+     "say": "ブレンダーでの減面の手間が減りそうです。",
+     "show": "Blenderでの減面の手間が減りそうです。"
+    }
+   ],
+   "details": [
+    "高精細なメッシュと、面数を約2%に抑えた軽量メッシュを一度の生成で取得できます。",
+    "軽量版にはUVと、高精細モデルからベイクしたノーマルマップが付属します。",
+    "浮き彫りや刻印文字の再現性も改善されました。"
+   ],
+   "link": {
+    "url": "https://www.meshy.ai/ja/blog/meshy-7-5-launch",
+    "error": "HTTPError",
+    "status": 403
+   }
+  },
+  {
+   "label": "Granite Docling V2公開",
+   "points": [
+    "ページ画像を構造データ化",
+    "500M版と2B版をApache 2.0で",
+    "vLLMやMLX-VLMに対応"
+   ],
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "lines": [
+    {
+     "say": "次はアイビーエムの文書解析モデル、グラナイトドクリングブイツーです。",
+     "show": "次はIBMの文書解析モデル、Granite Docling V2です。"
+    },
+    {
+     "say": "ページ画像から表や数式まで構造ごと読み取れます。",
+     "show": "ページ画像から表や数式まで構造ごと読み取れます。"
+    },
+    {
+     "say": "ローカルで動かせるのもうれしいですね。",
+     "show": "ローカルで動かせるのもうれしいですね。"
+    }
+   ],
+   "details": [
+    "文章・表・数式・読み順などの構造を保持したデータへ変換します。",
+    "500M版は同社の測定でGPU1基あたり毎秒18.49ページを処理し、2B版は精度を重視しています。",
+    null
+   ],
+   "link": {
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "site": "huggingface.co",
+    "description": "A Blog post by IBM Granite on Hugging Face",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "Ai2の小型LLM Olmicro",
+   "points": [
+    "275M〜2.7Bの5種類",
+    "学習データと途中重みも公開",
+    "全モデルが64K対応"
+   ],
+   "url": "https://huggingface.co/blog/allenai/olmicro",
+   "lines": [
+    {
+     "say": "エーアイツーは、小さな言語モデルのオルミクロを五種類公開しました。",
+     "show": "Ai2は、小さな言語モデルのOlmicroを5種類公開しました。"
+    },
+    {
+     "say": "学習データや途中の重みまで出ているのが太っ腹です。",
+     "show": "学習データや途中の重みまで出ているのが太っ腹です。"
+    },
+    {
+     "say": "どれも長い文脈に対応しているのも面白いですね。",
+     "show": "どれも長い文脈に対応しているのも面白いですね。"
+    }
+   ],
+   "details": [
+    "5種類のベースモデルを公開し、公開モデルはベースモデルである点に注意が必要です。",
+    "学習データ、コード、1,707個の中間チェックポイントも提供されました。",
+    "2.7B版の64Kコンテキスト保持メモリは推定1.55GiBで、全Attention構成の7.50GiBより小さいです。"
+   ],
+   "link": {
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "site": "huggingface.co",
+    "description": "A Blog post by Ai2 on Hugging Face",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "双腕ロボットAirZero",
+   "points": [
+    "4輪独立ステアリング",
+    "双腕と昇降機構を搭載",
+    "構成例は税込715万円"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000116.000038478.html",
+   "lines": [
+    {
+     "say": "最後は日本からロボットです。ヴイストンのエアゼロの受注が始まりました。",
+     "show": "最後は日本からロボットです。ヴイストンのAirZeroの受注が始まりました。"
+    },
+    {
+     "say": "四つの車輪が独立して向きを変え、全方向に動けます。",
+     "show": "4つの車輪が独立して向きを変え、全方向に動けます。"
+    },
+    {
+     "say": "二足歩行にこだわらない設計が新鮮です。",
+     "show": "二足歩行にこだわらない設計が新鮮です。"
+    }
+   ],
+   "details": [
+    "機体の向きを変えずに全方向へ移動できます。",
+    null,
+    "移動台車付きの構成例の価格で、研究・開発向けの受注生産品です。"
+   ],
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000116.000038478.html",
+    "title": "【フィジカルAI対応】上半身はヒューマノイド、足元は4輪独立ステアリング。双腕ロボット「AirZero（エアゼロ）」販売開始",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "ヴイストン株式会社のプレスリリース（2026年11月30日 17時00分）【フィジカルAI対応】上半身はヒューマノイド、足元は4輪独立ステアリング。双腕ロボット「AirZero（エアゼロ）」販売開始",
+    "image": "https://prcdn.freetls.fastly.net/release_image/38478/116/38478-116-b09979e94a66c5c67053004774785bc3-3200x2400.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、プルーサのエムシーピーとメッシー七・五です。モデルが実物になるまでの道が、どんどんつながっていますね。",
+   "show": "今日の注目は、PrusaのMCPとMeshy 7.5です。モデルが実物になるまでの道が、どんどんつながっていますね。"
+  },
+  {
+   "say": "ものラジオでした、また明日。",
+   "show": "ものラジオでした、また明日。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-01",
+ "lang": "ja",
+ "seconds": 85.25,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.67,
+   "show": "おはようございます、ものラジオです。12月1日、火曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 5.92,
+   "end": 9.225,
+   "show": "今日はAIと3Dのニュースを5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 10.275,
+   "end": 13.708,
+   "show": "まずはPrusaの公式MCPが公開されました。",
+   "part": 1
+  },
+  {
+   "start": 13.958,
+   "end": 18.784,
+   "show": "会話だけで、モデル探しからスライス、印刷開始まで進められます。",
+   "part": 1
+  },
+  {
+   "start": 19.034,
+   "end": 21.886,
+   "show": "最後の確認は人が残したいところですね。",
+   "part": 1
+  },
+  {
+   "start": 22.936,
+   "end": 25.266,
+   "show": "続いてMeshyのバージョン7.5です。",
+   "part": 2
+  },
+  {
+   "start": 25.516,
+   "end": 29.993,
+   "show": "高精細モデルと軽量モデルを、一度の生成で同時に作れます。",
+   "part": 2
+  },
+  {
+   "start": 30.243,
+   "end": 32.782,
+   "show": "Blenderでの減面の手間が減りそうです。",
+   "part": 2
+  },
+  {
+   "start": 33.832,
+   "end": 38.449,
+   "show": "次はIBMの文書解析モデル、Granite Docling V2です。",
+   "part": 3
+  },
+  {
+   "start": 38.699,
+   "end": 42.201,
+   "show": "ページ画像から表や数式まで構造ごと読み取れます。",
+   "part": 3
+  },
+  {
+   "start": 42.451,
+   "end": 44.92,
+   "show": "ローカルで動かせるのもうれしいですね。",
+   "part": 3
+  },
+  {
+   "start": 45.97,
+   "end": 50.552,
+   "show": "Ai2は、小さな言語モデルのOlmicroを5種類公開しました。",
+   "part": 4
+  },
+  {
+   "start": 50.802,
+   "end": 54.362,
+   "show": "学習データや途中の重みまで出ているのが太っ腹です。",
+   "part": 4
+  },
+  {
+   "start": 54.612,
+   "end": 58.056,
+   "show": "どれも長い文脈に対応しているのも面白いですね。",
+   "part": 4
+  },
+  {
+   "start": 59.106,
+   "end": 64.025,
+   "show": "最後は日本からロボットです。ヴイストンのAirZeroの受注が始まりました。",
+   "part": 5
+  },
+  {
+   "start": 64.275,
+   "end": 68.358,
+   "show": "4つの車輪が独立して向きを変え、全方向に動けます。",
+   "part": 5
+  },
+  {
+   "start": 68.608,
+   "end": 71.483,
+   "show": "二足歩行にこだわらない設計が新鮮です。",
+   "part": 5
+  },
+  {
+   "start": 72.533,
+   "end": 80.935,
+   "show": "今日の注目は、PrusaのMCPとMeshy 7.5です。モデルが実物になるまでの道が、どんどんつながっていますね。",
+   "part": 6
+  },
+  {
+   "start": 81.185,
+   "end": 83.201,
+   "show": "ものラジオでした、また明日。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.275
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.275,
+   "end": 22.936
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 22.936,
+   "end": 33.832
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 33.832,
+   "end": 45.97
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 45.97,
+   "end": 59.106
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 59.106,
+   "end": 72.533
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 72.533,
+   "end": 85.251
+  }
+ ],
+ "made_at": "2026-12-01T06:12:02"
+}
