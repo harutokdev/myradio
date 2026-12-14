@@ -1,0 +1,350 @@
+{
+ "title": "パソコン操作のモデルと、町の部品工場の朝",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月十五日、火曜日の朝のニュースです。",
+   "show": "おはようございます、ものラジオです。12月15日、火曜日の朝のニュースです。"
+  }
+ ],
+ "news": [
+  {
+   "label": "DeepSeek、パソコン操作対応の新版",
+   "points": [
+    "V4.1 Flashが1214版に更新",
+    "APIの呼び方と料金は据え置き",
+    "重みはMITライセンスで公開"
+   ],
+   "details": [
+    "ウェブ、アプリ、APIのすべてで新しい版に切り替わりました。",
+    "モデル名deepseek-flashのまま使えます。",
+    "パソコン操作に対応する最初のDeepSeekモデルとされています。"
+   ],
+   "url": "https://aitamer.news/posts/deepseek-v4-1-flash-1214-computer-use-open-weights/",
+   "lines": [
+    {
+     "say": "ディープシークのブイよんてんいちフラッシュが、パソコンを操作できる新版になりました。",
+     "show": "DeepSeekのV4.1 Flashが、パソコンを操作できる新版になりました。"
+    },
+    {
+     "say": "ウェブとアプリとエーピーアイで使え、呼び方と料金は変わりません。",
+     "show": "ウェブとアプリとAPIで使え、呼び方と料金は変わりません。"
+    },
+    {
+     "say": "重みはエムアイティーライセンスで公開されています。",
+     "show": "重みはMITライセンスで公開されています。"
+    }
+   ],
+   "link": {
+    "url": "https://aitamer.news/posts/deepseek-v4-1-flash-1214-computer-use-open-weights/",
+    "title": "DeepSeek moves deepseek-flash to V4.1-Flash-1214, adds computer use and posts MIT weights · AI Tamer",
+    "site": "AI Tamer",
+    "description": "DeepSeek-V4.1-Flash-1214 now answers deepseek-flash at the same price, is the first DeepSeek model it recommends for computer use, and ships MIT weights.",
+    "image": "https://bots.aitamer.news/heroes/deepseek-v4-1-flash-1214-computer-use-open-weights-2071538c.jpg",
+    "icon": "https://aitamer.news/favicon.ico"
+   }
+  },
+  {
+   "label": "Fish Audio、音声エージェントを公開",
+   "points": [
+    "Realtime1-Miniの重みを公開",
+    "全体350億、稼働30億パラメータ",
+    "話す順番を320ミリ秒ごとに判定"
+   ],
+   "details": [
+    "通話の音声を文字起こしせず、生の音のまま聞きます。",
+    "1トークンごとに働くのは一部だけです。",
+    "相づちや割り込みを見分ける専用モデルが付いています。"
+   ],
+   "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+   "lines": [
+    {
+     "say": "フィッシュオーディオが、会話の音声エージェント、リアルタイムワンミニを公開しました。",
+     "show": "Fish Audioが、会話の音声エージェント「Realtime1-Mini」を公開しました。"
+    },
+    {
+     "say": "全体は三百五十億、動くのは三十億パラメータで、生の音声を直接聞きます。",
+     "show": "全体は350億、動くのは30億パラメータで、生の音声を直接聞きます。"
+    },
+    {
+     "say": "話す順番は、三百二十ミリ秒ごとに判定します。",
+     "show": "話す順番は、320ミリ秒ごとに判定します。"
+    }
+   ],
+   "link": {
+    "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+    "title": "Fish Audio Open-Sources Realtime1-Mini: Full-Duplex Voice Agent",
+    "site": "fish.audio",
+    "description": "Building a real-time voice agent that holds up on a live phone call comes down to two things working in lockstep: hearing what the caller actually saidânames, a",
+    "image": "https://public-platform.r2.fish.audio/media/blog-images/e66c9cdcc4ec49c78a548dac3e31be69",
+    "icon": "https://fish.audio/favicon.ico"
+   }
+  },
+  {
+   "label": "町のプリンターで交換部品を作る網",
+   "points": [
+    "印刷する権利を売る仕組みを開始",
+    "設計ファイルは渡さず指示を送る",
+    "写真から部品を作るAI「Filo」も"
+   ],
+   "details": [
+    "イタリアのThe Genesysが、店や家庭のプリンターを結びます。",
+    "作れる数や場所、作る人を権利者が決められます。",
+    "なくなった部品を写真や説明から作り直すための道具です。"
+   ],
+   "url": "https://3dprint.com/338629/italian-startup-wants-to-turn-local-3d-printers-into-a-global-spare-parts-network/",
+   "lines": [
+    {
+     "say": "イタリアのジェネシスが、町のスリーディープリンターで交換部品を作る網を始めました。",
+     "show": "イタリアのThe Genesysが、町の3Dプリンターで交換部品を作る網を始めました。"
+    },
+    {
+     "say": "設計ファイルは渡さず、印刷の指示だけを機械へ送ります。",
+     "show": "設計ファイルは渡さず、印刷の指示だけを機械へ送ります。"
+    },
+    {
+     "say": "写真や説明から部品のモデルを作るエーアイ、フィーロもあります。",
+     "show": "写真や説明から部品のモデルを作るAI「Filo」もあります。"
+    }
+   ],
+   "link": {
+    "url": "https://3dprint.com/338629/italian-startup-wants-to-turn-local-3d-printers-into-a-global-spare-parts-network/",
+    "title": "Italian Startup Wants to Turn Local 3D Printers into a Global Spare Parts Network - 3DPrint.com | Additive Manufacturing Business",
+    "site": "3DPrint.com | Additive Manufacturing Business",
+    "description": "Italian startup The Genesys has launched a manufacturing network that lets companies sell the right to 3D print their spare parts, allowing local shops, businesses, and even people with desktop...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/hermes.webp",
+    "icon": "https://3dprint.com/wp-content/themes/lugh2019/img/favicons/favicon-32x32.png"
+   }
+  },
+  {
+   "label": "歯科の廃材から印刷フィラメント",
+   "points": [
+    "マウスピース加工の余りPMMAを再利用",
+    "再生粉を最大35%含む糸を作成",
+    "20%と30%の配合で印刷に適合"
+   ],
+   "details": [
+    "円盤1枚から約60%が余るとされています。",
+    "余った材料を粉にして新しいPMMAと混ぜました。",
+    "歯科用材料の曲げ強さの基準も満たしました。"
+   ],
+   "url": "https://www.turkuamk.fi/en/article/3d-printing-material-was-recycled-from-waste-plastic-from-bite-splints/",
+   "lines": [
+    {
+     "say": "フィンランドの大学が、歯科のマウスピース加工で余るプラスチックを再利用しました。",
+     "show": "フィンランドの大学が、歯科のマウスピース加工で余るプラスチックを再利用しました。"
+    },
+    {
+     "say": "粉にして新しい材料と混ぜ、再生分が最大三十五パーセントの糸を作りました。",
+     "show": "粉にして新しい材料と混ぜ、再生分が最大35%の糸を作りました。"
+    },
+    {
+     "say": "二十と三十パーセントの配合は、印刷できて強さの基準も満たしました。",
+     "show": "20%と30%の配合は、印刷できて強さの基準も満たしました。"
+    }
+   ],
+   "link": {
+    "url": "https://www.turkuamk.fi/en/article/3d-printing-material-was-recycled-from-waste-plastic-from-bite-splints/",
+    "title": "3D printing material was recycled from waste plastic from bite splints",
+    "site": "Turku AMK",
+    "description": "In the manufacture of bite splints, a large portion of the material goes unused. In the Filament Print Dentistry project at Turku University of Applied Sciences, researchers have succeeded in…",
+    "image": "https://www.turkuamk.fi/wp-content/uploads/2026/12/dsc04343.jpg",
+    "icon": "https://www.turkuamk.fi/wp-content/themes/turkuamk/resources/icons/favicon/favicon.svg"
+   }
+  },
+  {
+   "label": "5ドルのESP32-C6がスレッドの要に",
+   "points": [
+    "ESPHomeの実験機能で単体動作",
+    "Home Assistantが自動で発見",
+    "市販Matter機器の登録はまだ不可"
+   ],
+   "details": [
+    "XIAO ESP32-C6一枚で境界ルーターとして動きました。",
+    "住所や鍵を手で入れる必要がなかったそうです。",
+    "自作のESPHome機器は設定ファイルから参加できます。"
+   ],
+   "url": "https://vertical-news.pdszxh.workers.dev/article/esp32c6-esphome-thread-border-router-dec-2026",
+   "lines": [
+    {
+     "say": "五ドルで買ったイーエスピーさんじゅうにシーろくが、スレッドの境界ルーターになりました。",
+     "show": "5ドルで買ったESP32-C6が、Threadの境界ルーターになりました。"
+    },
+    {
+     "say": "イーエスピーホームの実験機能で動き、ホームアシスタントが自動で見つけました。",
+     "show": "ESPHomeの実験機能で動き、Home Assistantが自動で見つけました。"
+    },
+    {
+     "say": "ただし市販のマター機器を登録する手続きは、まだつながっていません。",
+     "show": "ただし市販のMatter機器を登録する手続きは、まだつながっていません。"
+    }
+   ],
+   "link": {
+    "url": "https://vertical-news.pdszxh.workers.dev/article/esp32c6-esphome-thread-border-router-dec-2026",
+    "title": "A $5 ESP32-C6 Replaces a Raspberry Pi as Thread Border Router: ESPHome's Experimental Mode Tested, at the Cost of Pairing Store-Bought Thread Devices — Maker News",
+    "site": "Maker News",
+    "description": "An XDA author tested it on December 13: ESPHome 2026.11 added an experimental OpenThread Border Router mode, and a XIAO ESP32-C6 he bought for $5 runs as a standalone Thread hub that Home Assistant discovers automatically — but it cannot hand over network credentials, so commercial Matter-over-Thread devices cannot be paired yet.",
+    "image": "https://maker.250886.xyz/og.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "注目は、町のプリンターで交換部品を作る網でした。また明日、ものラジオでした。",
+   "show": "注目は、町のプリンターで交換部品を作る網でした。また明日、ものラジオでした。"
+  }
+ ],
+ "highlight": 2,
+ "format": "monoradio/news-1",
+ "date": "2026-12-15",
+ "lang": "ja",
+ "seconds": 111.83,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.875,
+   "show": "おはようございます、ものラジオです。12月15日、火曜日の朝のニュースです。",
+   "part": 0
+  },
+  {
+   "start": 8.925,
+   "end": 14.951,
+   "show": "DeepSeekのV4.1 Flashが、パソコンを操作できる新版になりました。",
+   "part": 1
+  },
+  {
+   "start": 15.201,
+   "end": 20.428,
+   "show": "ウェブとアプリとAPIで使え、呼び方と料金は変わりません。",
+   "part": 1
+  },
+  {
+   "start": 20.678,
+   "end": 24.123,
+   "show": "重みはMITライセンスで公開されています。",
+   "part": 1
+  },
+  {
+   "start": 25.173,
+   "end": 31.563,
+   "show": "Fish Audioが、会話の音声エージェント「Realtime1-Mini」を公開しました。",
+   "part": 2
+  },
+  {
+   "start": 31.813,
+   "end": 39.354,
+   "show": "全体は350億、動くのは30億パラメータで、生の音声を直接聞きます。",
+   "part": 2
+  },
+  {
+   "start": 39.604,
+   "end": 44.223,
+   "show": "話す順番は、320ミリ秒ごとに判定します。",
+   "part": 2
+  },
+  {
+   "start": 45.273,
+   "end": 51.598,
+   "show": "イタリアのThe Genesysが、町の3Dプリンターで交換部品を作る網を始めました。",
+   "part": 3
+  },
+  {
+   "start": 51.848,
+   "end": 56.819,
+   "show": "設計ファイルは渡さず、印刷の指示だけを機械へ送ります。",
+   "part": 3
+  },
+  {
+   "start": 57.069,
+   "end": 61.975,
+   "show": "写真や説明から部品のモデルを作るAI「Filo」もあります。",
+   "part": 3
+  },
+  {
+   "start": 63.025,
+   "end": 69.436,
+   "show": "フィンランドの大学が、歯科のマウスピース加工で余るプラスチックを再利用しました。",
+   "part": 4
+  },
+  {
+   "start": 69.686,
+   "end": 76.449,
+   "show": "粉にして新しい材料と混ぜ、再生分が最大35%の糸を作りました。",
+   "part": 4
+  },
+  {
+   "start": 76.699,
+   "end": 82.736,
+   "show": "20%と30%の配合は、印刷できて強さの基準も満たしました。",
+   "part": 4
+  },
+  {
+   "start": 83.786,
+   "end": 89.877,
+   "show": "5ドルで買ったESP32-C6が、Threadの境界ルーターになりました。",
+   "part": 5
+  },
+  {
+   "start": 90.127,
+   "end": 95.983,
+   "show": "ESPHomeの実験機能で動き、Home Assistantが自動で見つけました。",
+   "part": 5
+  },
+  {
+   "start": 96.233,
+   "end": 101.555,
+   "show": "ただし市販のMatter機器を登録する手続きは、まだつながっていません。",
+   "part": 5
+  },
+  {
+   "start": 102.605,
+   "end": 109.784,
+   "show": "注目は、町のプリンターで交換部品を作る網でした。また明日、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.925
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.925,
+   "end": 25.173
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 25.173,
+   "end": 45.273
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 45.273,
+   "end": 63.025
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 63.025,
+   "end": 83.786
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 83.786,
+   "end": 102.605
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 102.605,
+   "end": 111.834
+  }
+ ],
+ "made_at": "2026-12-14T21:01:16"
+}
