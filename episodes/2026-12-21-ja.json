@@ -1,0 +1,301 @@
+{
+ "title": "開いたモデルとコードの地図、印刷見守りと電話の朝",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月二十一日月曜日の朝のニュースをお届けします。",
+   "show": "おはようございます、ものラジオです。12月21日月曜日の朝のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "INTELLECT-4、284BをMITで公開",
+   "points": [
+    "全体284B、稼働は13B",
+    "文脈は100万トークン、文字のみ",
+    "重みと訓練の道具を公開"
+   ],
+   "details": [
+    "Prime Intellectが、長いエージェント作業向けに公開しました。",
+    "DeepSeek-V4-Flashの基盤モデルから後段の訓練をしています。",
+    "重みはMITライセンスで、prime-rlなども一緒に出ています。"
+   ],
+   "url": "https://tsnmedia.org/prime-intellect-intellect-4-recursive-model/",
+   "lines": [
+    {
+     "say": "まずはプライム・インテレクトのインテレクト・フォーです。全体は二千八百四十億、動くのは百三十億パラメータです。",
+     "show": "まずはPrime IntellectのINTELLECT-4です。全体は2840億、動くのは130億パラメータです。"
+    },
+    {
+     "say": "文脈は百万トークンで文字のみ。重みはエムアイティーライセンスで、長い仕事を分けて進める作りです。",
+     "show": "文脈は100万トークンで文字のみ。重みはMITライセンスで、長い仕事を分けて進める作りです。"
+    }
+   ],
+   "link": {
+    "url": "https://tsnmedia.org/prime-intellect-intellect-4-recursive-model/",
+    "title": "Prime Intellect Releases INTELLECT-4 Recursive Model",
+    "site": "TSN",
+    "description": "INTELLECT-4, Prime Intellect's 284B MIT-licensed recursive language model, is out with open training code, though its benchmark scores are self-reported.",
+    "image": "https://tsnmedia.org/wp-content/uploads/2026/12/prime-intellect-intellect-4-recursive-model.png",
+    "icon": "https://tsnmedia.org/wp-content/uploads/2026/11/site-icon-512-32x32.png"
+   }
+  },
+  {
+   "label": "SpannerCG、コードの地図を共有",
+   "points": [
+    "MITライセンスで公開",
+    "35言語のつながりを索引化",
+    "社内試験でトークン最大5割減"
+   ],
+   "details": [
+    "Google Cloudがコードグラフの索引とMCPサーバーを公開しました。",
+    "記号の定義や呼び出しの道筋、リポジトリ間の依存を入れます。",
+    "道具の呼び出しも最大65%減ったと、Googleが報告しています。"
+   ],
+   "url": "https://aitamer.news/posts/google-cloud-spannercg-open-source-code-graph-mcp-coding-agents/",
+   "lines": [
+    {
+     "say": "グーグルはスパナーシージーを開きました。コードのつながりを地図にして、エージェントが探す手間を減らします。",
+     "show": "GoogleはSpannerCGを開きました。コードのつながりを地図にして、エージェントが探す手間を減らします。"
+    },
+    {
+     "say": "社内試験ではトークンが最大五割、道具の呼び出しが最大六割五分減ったそうです。対象は三十五言語です。",
+     "show": "社内試験ではトークンが最大5割、道具の呼び出しが最大65%減ったそうです。対象は35言語です。"
+    }
+   ],
+   "link": {
+    "url": "https://aitamer.news/posts/google-cloud-spannercg-open-source-code-graph-mcp-coding-agents/",
+    "title": "Google Cloud open-sources SpannerCG to cut coding agent token costs with shared code graphs · AI Tamer",
+    "site": "AI Tamer",
+    "description": "Google Cloud released SpannerCG, an MIT-licensed code-graph indexer and MCP server on Spanner that cuts coding agent tokens by up to 50% in Google tests.",
+    "image": "https://bots.aitamer.news/heroes/google-cloud-spannercg-open-source-code-graph-mcp-coding-agents-ac13424f.jpg",
+    "icon": "https://aitamer.news/favicon.ico"
+   }
+  },
+  {
+   "label": "Pika、写真から3Dモデルを作る",
+   "points": [
+    "文章や最大6枚の写真が入力",
+    "他社の7モデルから選べる",
+    "GLBなど5形式で書き出し"
+   ],
+   "details": [
+    "3D StudioがアプリとAPI、MCPで使えます。",
+    "Tripo、Meshy、ByteDanceのSeed 3Dなどを使います。",
+    "無料プランでは商用利用は含まれません。"
+   ],
+   "url": "https://senrama.com/articles/news/pika-3d-studio-text-image-to-3d-tripo-meshy-seed3d/",
+   "lines": [
+    {
+     "say": "ピカにスリーディー・スタジオが加わりました。文章や最大六枚の写真から、質感のある立体モデルを作れます。",
+     "show": "Pikaに3D Studioが加わりました。文章や最大6枚の写真から、質感のある立体モデルを作れます。"
+    },
+    {
+     "say": "中身はトリポやメッシーなど七つのモデルで、ジーエルビーなど五つの形式で書き出せます。",
+     "show": "中身はTripoやMeshyなど7つのモデルで、GLBなど5つの形式で書き出せます。"
+    }
+   ],
+   "link": {
+    "url": "https://senrama.com/articles/news/pika-3d-studio-text-image-to-3d-tripo-meshy-seed3d/",
+    "title": "Pika 3D Studio: text or photos to game-ready 3D models | Senrama Blog",
+    "site": "Senrama",
+    "description": "Pika has added 3D generation to its app, API and MCP. It turns a prompt or up to six photos into a textured model using Tripo, Meshy or ByteDance's Seed 3D, and exports to GLB, OBJ, STL, USDZ or 3MF.",
+    "image": "https://senrama.com/articles/images/news/pika-3d-studio-text-image-to-3d-tripo-meshy-seed3d.jpg",
+    "icon": "https://res.cloudinary.com/djcaqpb87/image/upload/v1742485800/KShXc0r_ymscid.png"
+   }
+  },
+  {
+   "label": "印刷の失敗、予想図と見比べて止める",
+   "points": [
+    "Gコードの予想図とカメラを比較",
+    "直近8回の中央値が50%未満で停止",
+    "明るい糸とLinuxが今の条件"
+   ],
+   "details": [
+    "Bambu Lab P1S向けの3D-print-monitorです。",
+    "物ごとに点数を付け、倒れた物があれば止めます。",
+    "別に常時つないだコンピューターも必要です。"
+   ],
+   "url": "https://chipdispatch.com/articles/open-source-print-watcher-catches-bambu-lab-failures-without-ai",
+   "lines": [
+    {
+     "say": "印刷の失敗を見守る道具も出ました。ジーコードの予想図とカメラ映像を比べ、合わなければ止めます。",
+     "show": "印刷の失敗を見守る道具も出ました。Gコードの予想図とカメラ映像を比べ、合わなければ止めます。"
+    },
+    {
+     "say": "直近八回の中央値が五割を切ると失敗とみなします。明るい色の糸とリナックスが今の条件です。",
+     "show": "直近8回の中央値が50%を切ると失敗とみなします。明るい色の糸とLinuxが今の条件です。"
+    }
+   ],
+   "link": {
+    "url": "https://chipdispatch.com/articles/open-source-print-watcher-catches-bambu-lab-failures-without-ai",
+    "title": "Open-Source 3D-Print-Monitor Catches Bambu Lab Print Failures Without AI",
+    "site": "Chip Dispatch",
+    "description": "A new open-source tool pauses failing prints on the Bambu Lab P1S by comparing camera frames to a G-code simulation, flagging failures at a 50% geometry mismatch — no AI model required.",
+    "image": "https://chipdispatch.com/media/18/187489c4f7794f45.1280.webp",
+    "icon": "https://chipdispatch.com/api/favicon"
+   }
+  },
+  {
+   "label": "ESP32-S3がコードレス電話の親機に",
+   "points": [
+    "Wi-Fi無線をソフトウェアで転用",
+    "子機の登録と通話を確認",
+    "型式承認のない実験"
+   ],
+   "details": [
+    "約5ドルのESP32-S3基板を使うESP-DECTです。",
+    "Linuxのパソコンが通話先への接続を受け持ちます。",
+    "試した構成では、最低出力で5〜10メートル届きました。"
+   ],
+   "url": "https://news.0xhw.com/en/posts/show-hn-esp-dect-a-dect-base-station-on-a-5-esp32-s3-no-dect-chip-0c866cbd",
+   "lines": [
+    {
+     "say": "最後は五ドルほどのイーエスピーさんじゅうにエススリーです。無線をソフトウェアで操り、コードレス電話の親機になりました。",
+     "show": "最後は5ドルほどのESP32-S3です。無線をソフトウェアで操り、コードレス電話の親機になりました。"
+    },
+    {
+     "say": "子機の登録や通話を確認していますが、型式の承認はない実験です。送信には注意が要ります。",
+     "show": "子機の登録や通話を確認していますが、型式の承認はない実験です。送信には注意が要ります。"
+    }
+   ],
+   "link": {
+    "url": "https://news.0xhw.com/en/posts/show-hn-esp-dect-a-dect-base-station-on-a-5-esp32-s3-no-dect-chip-0c866cbd",
+    "title": "A $5 ESP32-S3 Runs a DECT Base Station—But It’s an Experiment, Not a Home-Phone Upgrade",
+    "site": "0xhw News",
+    "description": "A developer has made a real DECT cordless phone register to a roughly $5 ESP32-S3 board and place calls—without adding a DECT chip. The open-source project, ESP-DECT, repurposes the board’s Wi-Fi radio as a software-defined radio, while a Linux PC handles call routing to services such as an echo test, internet radio, Home Assistant or SIP.",
+    "image": "https://news.0xhw.com/og/v/351068045072eeaa67741f04/en/posts/show-hn-esp-dect-a-dect-base-station-on-a-5-esp32-s3-no-dect-chip-0c866cbd.png",
+    "icon": "https://news.0xhw.com/favicon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、専用チップなしで電話の親機になった小さな基板でした。それではまた、ものラジオでした。",
+   "show": "今日の注目は、専用チップなしで電話の親機になった小さな基板でした。それではまた、ものラジオでした。"
+  }
+ ],
+ "highlight": 4,
+ "format": "monoradio/news-1",
+ "date": "2026-12-21",
+ "lang": "ja",
+ "seconds": 112.64,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 8.301,
+   "show": "おはようございます、ものラジオです。12月21日月曜日の朝のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 9.351,
+   "end": 20.231,
+   "show": "まずはPrime IntellectのINTELLECT-4です。全体は2840億、動くのは130億パラメータです。",
+   "part": 1
+  },
+  {
+   "start": 20.481,
+   "end": 28.823,
+   "show": "文脈は100万トークンで文字のみ。重みはMITライセンスで、長い仕事を分けて進める作りです。",
+   "part": 1
+  },
+  {
+   "start": 29.873,
+   "end": 37.627,
+   "show": "GoogleはSpannerCGを開きました。コードのつながりを地図にして、エージェントが探す手間を減らします。",
+   "part": 2
+  },
+  {
+   "start": 37.877,
+   "end": 47.392,
+   "show": "社内試験ではトークンが最大5割、道具の呼び出しが最大65%減ったそうです。対象は35言語です。",
+   "part": 2
+  },
+  {
+   "start": 48.442,
+   "end": 57.818,
+   "show": "Pikaに3D Studioが加わりました。文章や最大6枚の写真から、質感のある立体モデルを作れます。",
+   "part": 3
+  },
+  {
+   "start": 58.068,
+   "end": 64.66,
+   "show": "中身はTripoやMeshyなど7つのモデルで、GLBなど5つの形式で書き出せます。",
+   "part": 3
+  },
+  {
+   "start": 65.71,
+   "end": 73.891,
+   "show": "印刷の失敗を見守る道具も出ました。Gコードの予想図とカメラ映像を比べ、合わなければ止めます。",
+   "part": 4
+  },
+  {
+   "start": 74.141,
+   "end": 82.291,
+   "show": "直近8回の中央値が50%を切ると失敗とみなします。明るい色の糸とLinuxが今の条件です。",
+   "part": 4
+  },
+  {
+   "start": 83.341,
+   "end": 92.418,
+   "show": "最後は5ドルほどのESP32-S3です。無線をソフトウェアで操り、コードレス電話の親機になりました。",
+   "part": 5
+  },
+  {
+   "start": 92.668,
+   "end": 100.892,
+   "show": "子機の登録や通話を確認していますが、型式の承認はない実験です。送信には注意が要ります。",
+   "part": 5
+  },
+  {
+   "start": 101.942,
+   "end": 110.593,
+   "show": "今日の注目は、専用チップなしで電話の親機になった小さな基板でした。それではまた、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.351
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.351,
+   "end": 29.873
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 29.873,
+   "end": 48.442
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 48.442,
+   "end": 65.71
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 65.71,
+   "end": 83.341
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 83.341,
+   "end": 101.942
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 101.942,
+   "end": 112.643
+  }
+ ],
+ "made_at": "2026-12-20T21:08:07"
+}
