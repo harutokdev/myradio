@@ -1,0 +1,351 @@
+{
+ "title": "防御モデルと開いた重み、色と傾く印刷の朝",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月十八日、金曜日の朝のニュースです。",
+   "show": "おはようございます、ものラジオです。12月18日、金曜日の朝のニュースです。"
+  }
+ ],
+ "news": [
+  {
+   "details": [
+    "Fairwind Beaconという、追加審査のある枠組みです。",
+    "5人の研究者と研究グループによる早期試験の結果です。",
+    "ChromeチームがCodeMenderで検証しました。"
+   ],
+   "label": "Gemini Titanium、防御専用モデル",
+   "lines": [
+    {
+     "say": "まずはグーグルのサイバー防御モデル、ジェミニ・チタニウムです。",
+     "show": "まずはGoogleのサイバー防御モデル「Gemini Titanium」です。"
+    },
+    {
+     "say": "追加審査を受けた承認パートナーだけが使える枠組みで提供されます。",
+     "show": "追加審査を受けた承認パートナーだけが使える枠組みで提供されます。"
+    },
+    {
+     "say": "四十八時間の早期試験では、未知の弱点が百件を超えて見つかりました。",
+     "show": "48時間の早期試験では、未知の脆弱性が100件を超えて見つかりました。"
+    }
+   ],
+   "points": [
+    "承認パートナー向けの枠組みで提供",
+    "48時間で未知の脆弱性100件超",
+    "Chromiumで未知の脆弱性140件"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "link": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "site": "Google",
+    "description": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+    "icon": "https://blog.google/static/blogv2/images/favicon.ico?version=pr20261214-1839"
+   }
+  },
+  {
+   "details": [
+    "どちらもプレビュー版で、重みが公開されています。",
+    "文章と画像を受け取り、文章を出します。",
+    "NVIDIAと共同で事前学習したとされています。"
+   ],
+   "label": "Mistral 5、FlashとNanoを公開",
+   "lines": [
+    {
+     "say": "次はミストラルの新しいモデル、ミストラルファイブのプレビュー版です。",
+     "show": "次はMistralの新しいモデル「Mistral 5」のプレビュー版です。"
+    },
+    {
+     "say": "大きいフラッシュは四千二百二十一億、小さいナノは九百五十二億です。",
+     "show": "大きいFlashは4221億、小さいNanoは952億パラメータです。"
+    },
+    {
+     "say": "どちらも百万トークンの文脈と画像入力に対応し、重みを公開しています。",
+     "show": "どちらも100万トークンの文脈と画像入力に対応し、重みを公開しています。"
+    }
+   ],
+   "points": [
+    "Flashは4221億、Nanoは952億",
+    "文脈100万トークン、画像入力対応",
+    "NanoはH100かH200の1枚で動く"
+   ],
+   "url": "https://growthengineer.ai/news/mistral-previews-mistral-5-flash-and-nano-open-models-built-with-nvidia",
+   "link": {
+    "url": "https://growthengineer.ai/news/mistral-previews-mistral-5-flash-and-nano-open-models-built-with-nvidia",
+    "title": "Mistral previews open Mistral 5 Flash and Nano models built with Nvidia",
+    "site": "GrowthEngineer.ai",
+    "description": "The 422-billion-parameter Flash scores 40.4 on Artificial Analysis's index by Mistral's own reporting, 0.2 behind DeepSeek V4.1 Flash, while the 95-billion-parameter Nano runs on one H100.",
+    "image": "https://growthengineer.ai/img/news/mistral-previews-mistral-5-flash-and-nano-open-models-built-with-nvidia.jpg",
+    "icon": "https://growthengineer.ai/favicon.svg"
+   }
+  },
+  {
+   "details": [
+    "ポンド建てでも3999ポンドとされています。",
+    "シアンなど6色と、溶けるサポート材を吹き付けます。",
+    "手作業の色塗りをなくす狙いです。"
+   ],
+   "label": "Flashforge CJ270、卓上フルカラー",
+   "lines": [
+    {
+     "say": "三つ目はフラッシュフォージの卓上プリンター、シージェー二百七十です。",
+     "show": "3つ目はFlashforgeの卓上プリンター「CJ270」です。"
+    },
+    {
+     "say": "七つのヘッドで色の樹脂を吹き付け、層の厚さは七マイクロメートルです。",
+     "show": "7つのヘッドで色の樹脂を吹き付け、層の厚さは7マイクロメートルです。"
+    },
+    {
+     "say": "価格は三千九百九十九ドルで、手塗りなしのフルカラーを狙います。",
+     "show": "価格は3999ドルで、手塗りなしのフルカラーを狙います。"
+    }
+   ],
+   "points": [
+    "価格は3999ドル",
+    "ヘッド7基、層の厚さ7マイクロメートル",
+    "1000万を超える色の組み合わせ"
+   ],
+   "url": "https://www.industryemea.com/news/118798-xaar-irix-printhead-powers-world-s-first-desktop-full-colour-3d-printer",
+   "link": {
+    "url": "https://www.industryemea.com/news/118798-xaar-irix-printhead-powers-world-s-first-desktop-full-colour-3d-printer",
+    "title": "Xaar Irix printhead powers world's first desktop full-colour 3D printer",
+    "site": "Industry EMEA",
+    "description": "Flashforge has integrated seven Xaar printheads into its compact multi-jet machine to deliver accurate UV copolymer deposition for desktop full-colour...",
+    "image": "https://cdn.induportals-media-publishing.org/Press%20Files/11/87/98/118798-Xaar-Irix-Flashforge-CJ270-full-colour-3D-printer.jpg",
+    "icon": "https://www.industryemea.com/storage/imp-icon.png"
+   }
+  },
+  {
+   "details": [
+    "他の押し出し式プリンター向けにも使えます。",
+    "初期の機体は手作りで、60人の試験者を探しています。",
+    "3本のリードスクリューで傾けます。"
+   ],
+   "label": "Melt3D、平面でない印刷の道具",
+   "lines": [
+    {
+     "say": "四つ目はチェコのメルトスリーディー、平面でない印刷の道具です。",
+     "show": "4つ目はチェコのMelt3D、平面でない印刷の道具です。"
+    },
+    {
+     "say": "スライサーは無料で、他の押し出し式プリンター向けにも使えます。",
+     "show": "スライサーは無料で、他の押し出し式プリンター向けにも使えます。"
+    },
+    {
+     "say": "ベッドが四十五度傾くメラタ・エムケーワンは、千三百ドルで発売予定です。",
+     "show": "ベッドが45度傾くMelata MK1は、1300ドルで発売予定です。"
+    }
+   ],
+   "points": [
+    "非平面スライサーは無料で使える",
+    "Melata MK1は1300ドルで発売予定",
+    "ベッドが45度傾く"
+   ],
+   "url": "https://3dprint.com/338677/melt3d-is-making-nonplanar-3d-printing-probable/",
+   "link": {
+    "url": "https://3dprint.com/338677/melt3d-is-making-nonplanar-3d-printing-probable/",
+    "title": "Melt3D is Making Nonplanar 3D Printing Probable - 3DPrint.com | Additive Manufacturing Business",
+    "site": "3DPrint.com | Additive Manufacturing Business",
+    "description": "Planar 3D printing has always been seen as the next best thing, but it has never actually become the next best thing. 3D printer architectures and slicing software would need...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/nonplanar5.webp",
+    "icon": "https://3dprint.com/wp-content/themes/lugh2019/img/favicons/favicon-32x32.png"
+   }
+  },
+  {
+   "details": [
+    "マレーシアのCytron Technologies製です。",
+    "1チャンネルあたり連続5アンペアまで流せます。",
+    "Arduino用の作例は14本公開されています。"
+   ],
+   "label": "Maker Sumo RP2350、相撲基板",
+   "lines": [
+    {
+     "say": "最後は秋月電子の相撲ロボット用基板、メーカー・スモウです。",
+     "show": "最後は秋月電子の相撲ロボット用基板「Maker Sumo RP2350」です。"
+    },
+    {
+     "say": "アールピー二千三百五十を載せ、一キロ級の駆動とセンサーをまとめました。",
+     "show": "RP2350を載せ、1kg級の駆動とセンサーをまとめました。"
+    },
+    {
+     "say": "価格は八千四百円、アルドゥイーノとサーキットパイソンで開発できます。",
+     "show": "価格は8400円、Arduino IDEとCircuitPythonで開発できます。"
+    }
+   ],
+   "points": [
+    "秋月電子で税込み8400円",
+    "1kg級、モーターは2チャンネル",
+    "Arduino IDEとCircuitPython対応"
+   ],
+   "url": "https://fabscene.com/new/news/akizuki-cytron-maker-sumo-rp2350-robot-sumo-controller/",
+   "link": {
+    "url": "https://fabscene.com/new/news/akizuki-cytron-maker-sumo-rp2350-robot-sumo-controller/",
+    "title": "秋月電子通商、RP2350搭載の相撲ロボット用基板を発売 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャーを発信するWebメディア",
+    "description": "秋月電子通商は2026年12月17日、マレーシアCytron Technologies製の相撲ロボット用コントローラー基板「Maker Sumo RP2350」を税込み8400円で発売した。RP2350と連続5A・ピーク20Aの2チャンネルのモータードライバーを載せる。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-162.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-32x32.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、卓上のフルカラープリンターでした。それではまた、ものラジオでした。",
+   "show": "今日の注目は、卓上のフルカラープリンターでした。それではまた、ものラジオでした。"
+  }
+ ],
+ "highlight": 2,
+ "format": "monoradio/news-1",
+ "date": "2026-12-18",
+ "lang": "ja",
+ "seconds": 111.22,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 8.056,
+   "show": "おはようございます、ものラジオです。12月18日、金曜日の朝のニュースです。",
+   "part": 0
+  },
+  {
+   "start": 9.106,
+   "end": 14.407,
+   "show": "まずはGoogleのサイバー防御モデル「Gemini Titanium」です。",
+   "part": 1
+  },
+  {
+   "start": 14.657,
+   "end": 19.98,
+   "show": "追加審査を受けた承認パートナーだけが使える枠組みで提供されます。",
+   "part": 1
+  },
+  {
+   "start": 20.23,
+   "end": 26.118,
+   "show": "48時間の早期試験では、未知の脆弱性が100件を超えて見つかりました。",
+   "part": 1
+  },
+  {
+   "start": 27.168,
+   "end": 32.181,
+   "show": "次はMistralの新しいモデル「Mistral 5」のプレビュー版です。",
+   "part": 2
+  },
+  {
+   "start": 32.431,
+   "end": 38.863,
+   "show": "大きいFlashは4221億、小さいNanoは952億パラメータです。",
+   "part": 2
+  },
+  {
+   "start": 39.113,
+   "end": 45.705,
+   "show": "どちらも100万トークンの文脈と画像入力に対応し、重みを公開しています。",
+   "part": 2
+  },
+  {
+   "start": 46.755,
+   "end": 51.918,
+   "show": "3つ目はFlashforgeの卓上プリンター「CJ270」です。",
+   "part": 3
+  },
+  {
+   "start": 52.168,
+   "end": 57.555,
+   "show": "7つのヘッドで色の樹脂を吹き付け、層の厚さは7マイクロメートルです。",
+   "part": 3
+  },
+  {
+   "start": 57.805,
+   "end": 63.511,
+   "show": "価格は3999ドルで、手塗りなしのフルカラーを狙います。",
+   "part": 3
+  },
+  {
+   "start": 64.561,
+   "end": 69.383,
+   "show": "4つ目はチェコのMelt3D、平面でない印刷の道具です。",
+   "part": 4
+  },
+  {
+   "start": 69.633,
+   "end": 74.475,
+   "show": "スライサーは無料で、他の押し出し式プリンター向けにも使えます。",
+   "part": 4
+  },
+  {
+   "start": 74.725,
+   "end": 81.637,
+   "show": "ベッドが45度傾くMelata MK1は、1300ドルで発売予定です。",
+   "part": 4
+  },
+  {
+   "start": 82.687,
+   "end": 88.511,
+   "show": "最後は秋月電子の相撲ロボット用基板「Maker Sumo RP2350」です。",
+   "part": 5
+  },
+  {
+   "start": 88.761,
+   "end": 94.959,
+   "show": "RP2350を載せ、1kg級の駆動とセンサーをまとめました。",
+   "part": 5
+  },
+  {
+   "start": 95.209,
+   "end": 101.129,
+   "show": "価格は8400円、Arduino IDEとCircuitPythonで開発できます。",
+   "part": 5
+  },
+  {
+   "start": 102.179,
+   "end": 109.165,
+   "show": "今日の注目は、卓上のフルカラープリンターでした。それではまた、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.106
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.106,
+   "end": 27.168
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 27.168,
+   "end": 46.755
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 46.755,
+   "end": 64.561
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 64.561,
+   "end": 82.687
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 82.687,
+   "end": 102.179
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 102.179,
+   "end": 111.215
+  }
+ ],
+ "made_at": "2026-12-26T08:23:48"
+}
