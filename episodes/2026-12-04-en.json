@@ -1,0 +1,379 @@
+{
+ "title": "Gemini 4 Live Arrives with a 0.39-Second Response",
+ "opening": [
+  {
+   "say": "Good morning! It's Friday, December fourth, and this is Mono Radio.",
+   "show": "Good morning! It's Friday, December 4, and this is Mono Radio."
+  },
+  {
+   "say": "Today we have five stories on A I and three D printing for you.",
+   "show": "Today we have five stories on AI and 3D printing for you."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's spotlight goes to Forma and Open Deck. One uses A I to build 3D models with real dimensions, and the other manages your printers all in one place.",
+   "show": "Today's spotlight: Forma and Open Deck, for AI-built 3D models and multi-printer monitoring."
+  },
+  {
+   "say": "That's Mono Radio. See you tomorrow!",
+   "show": "That's Mono Radio. See you tomorrow!"
+  }
+ ],
+ "news": [
+  {
+   "label": "Gemini 4 Live Arrives",
+   "points": [
+    "Response time cut to 0.39 seconds",
+    "Live translation in 70+ languages",
+    "On AI Studio and the Live API"
+   ],
+   "details": [
+    "Response time dropped from over one second to 0.39 seconds, and the thinking level can be adjusted. The 0.39 seconds is Google's own measurement.",
+    "Gemini 4 Live Translate, announced alongside it, supports real-time translation in more than 70 languages.",
+    "Both models are rolling out gradually on Google AI Studio and the Live API."
+   ],
+   "lines": [
+    {
+     "say": "First up, Google's Gemini 4 Live.",
+     "show": "First up, Google's Gemini 4 Live."
+    },
+    {
+     "say": "Voice replies now start in just zero point three nine seconds.",
+     "show": "Voice replies now start in just 0.39 seconds."
+    },
+    {
+     "say": "A live translation model for more than seventy languages is launching right alongside it.",
+     "show": "A live translation model for 70+ languages is launching alongside it."
+    }
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "link": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+    "site": "Google",
+    "description": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+    "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024"
+   }
+  },
+  {
+   "label": "Forma, a Lightweight 3D Engine",
+   "points": [
+    "Rust engine of about 1.2 MB",
+    "95.5 percent pass rate reported",
+    "Comes with MCP and a CLI"
+   ],
+   "details": [
+    "From a short dedicated language, it can generate solids and cut holes, then export to STL, 3MF, GLB and more.",
+    "In the developer's test of 67 pairs, the pass rate within three tries was 95.5 percent, versus 79.1 percent for Blender Python.",
+    null
+   ],
+   "lines": [
+    {
+     "say": "Next, Forma, a lightweight 3D engine built for A I agents.",
+     "show": "Next, Forma, a lightweight 3D engine built for AI agents."
+    },
+    {
+     "say": "It's pretty small, at about one point two megabytes.",
+     "show": "It's pretty small, at about 1.2 MB."
+    },
+    {
+     "say": "In the developer's comparison, it had a higher pass rate than Blender's Python.",
+     "show": "In the developer's comparison, it beat Blender's Python on pass rate."
+    }
+   ],
+   "url": "https://github.com/wrong-nebula/forma#benchmarks",
+   "link": {
+    "url": "https://github.com/wrong-nebula/forma#benchmarks",
+    "title": "GitHub - wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "site": "GitHub",
+    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server - wrong-nebula/forma",
+    "image": "https://opengraph.githubassets.com/60eba5ff18725a2a033dd436111352b88fea852e768ab4014d46e15268957f30/wrong-nebula/forma",
+    "icon": null
+   }
+  },
+  {
+   "label": "Mesa 1, a Metal 3D Printer with a Furnace",
+   "points": [
+    "Desktop printer with built-in furnace",
+    "Early-bird price of 3,500 dollars",
+    "Shipping planned for late 2027"
+   ],
+   "details": [
+    "It stacks layers of metal powder and support powder, then sinters them in the built-in furnace. It works with copper and carbon steel.",
+    "The maximum build size is 100 by 100 by 85 millimeters, and reports put the time at 24 to 48 hours including sintering.",
+    "Japan is not covered by shipping. The high-temperature furnace also calls for a dedicated workspace, and mass production hasn't been confirmed."
+   ],
+   "lines": [
+    {
+     "say": "Now, a desktop metal 3D printer with a built-in furnace, the Mesa 1.",
+     "show": "Now, a desktop metal 3D printer with a built-in furnace: the Mesa 1."
+    },
+    {
+     "say": "It handles copper and carbon steel, with an early price of thirty five hundred dollars.",
+     "show": "It handles copper and carbon steel, with an early price of $3,500."
+    },
+    {
+     "say": "But shipping is planned for late twenty twenty seven, and Japan isn't covered.",
+     "show": "But shipping is planned for late 2027, and Japan isn't covered."
+    }
+   ],
+   "url": "https://www.studio3e8.com/post/studio-3e8-launch",
+   "link": {
+    "url": "https://www.studio3e8.com/post/studio-3e8-launch",
+    "title": "Studio 3e8 Unveils the Mesa 1: Metal 3D Printing on Your Desktop | Studio 3e8",
+    "site": "Studio 3e8",
+    "description": "Studio 3e8 today revealed the Mesa 1, a desktop metal 3D printer that puts professional-quality metal parts within reach of any workspace. Launching on Kickstarter December 1, starting at $3,500.",
+    "image": "https://www.studio3e8.com/og/post-launch.jpg",
+    "icon": "https://www.studio3e8.com/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "Open Deck Printer Monitor",
+   "points": [
+    "Shows up to 8 printers at once",
+    "Talks directly over your LAN",
+    "Non-commercial license"
+   ],
+   "details": [
+    "Its 7 inch touchscreen shows print progress, time remaining and temperatures. You can also pause or stop prints.",
+    "It communicates without going through the cloud or a Raspberry Pi.",
+    "Commercial use needs the developer's permission. Support for Prusa and Klipper based printers hasn't been tested on real machines."
+   ],
+   "lines": [
+    {
+     "say": "From the maker world, here's Open Deck.",
+     "show": "From the maker world, here's Open Deck."
+    },
+    {
+     "say": "One seven inch screen shows progress for up to eight printers.",
+     "show": "One 7 inch screen shows progress for up to eight printers."
+    },
+    {
+     "say": "I like that it connects straight over your network, with no cloud in between.",
+     "show": "I like that it connects straight over your network, with no cloud."
+    }
+   ],
+   "url": "https://github.com/mateomodar/Open-Deck#features",
+   "link": {
+    "url": "https://github.com/mateomodar/Open-Deck#features",
+    "title": "GitHub - mateomodar/Open-Deck: Local multi-printer dashboard on a 7\" ESP32-S3 touchscreen: progress, time left, previews, temperatures and controls for Bambu La",
+    "site": "GitHub",
+    "description": "Local multi-printer dashboard on a 7\" ESP32-S3 touchscreen: progress, time left, previews, temperatures and controls for Bambu Lab, Creality, Prusa and Snapmaker U1. No cloud, no Raspberry Pi....",
+    "image": "https://opengraph.githubassets.com/f79b89c3e62ceaa6c05f88f867330f97ea890e24961888e8ba952a241f6a9e97/mateomodar/Open-Deck",
+    "icon": null
+   }
+  },
+  {
+   "label": "Yaskawa's 15-Axis Dual-Arm Robot",
+   "points": [
+    "7 axes per arm plus waist, 15 total",
+    "Built-in cameras and torque sensors",
+    "Open pricing"
+   ],
+   "details": [
+    "The MOTOMAN NEXT-NHC10DE has a payload of 10 kilograms per arm.",
+    "It adjusts its work to the condition of the target, and comes standard with an AI runtime environment.",
+    "It's an industrial product. How well it adapts to general tasks needs to be verified case by case."
+   ],
+   "lines": [
+    {
+     "say": "And last, from Japan, a dual-arm robot from Yaskawa Electric.",
+     "show": "And last, from Japan, a dual-arm robot from Yaskawa Electric."
+    },
+    {
+     "say": "Seven axes in each arm plus the waist makes fifteen axes in all.",
+     "show": "Seven axes in each arm plus the waist makes 15 axes in all."
+    },
+    {
+     "say": "With cameras and torque sensors, it adjusts its work to the situation.",
+     "show": "With cameras and torque sensors, it adjusts its work to the situation."
+    }
+   ],
+   "url": "https://www.yaskawa.co.jp/newsrelease/product/1850260",
+   "link": {
+    "url": "https://monoist.itmedia.co.jp/mn/spv/2512/04/news059.html",
+    "title": "安川電機が新たに自律双腕ロボット、人の動作を模倣“丁寧に確かに”箱詰め",
+    "site": "MONOist",
+    "description": "安川電機は「2025国際ロボット展（iREX2025）」において、自律双腕ロボット「MOTOMAN NEXT-NHC10DE」を参考出展した。新たな双腕ロボットで、自動化領域の拡大と人手不足の解消に挑む。",
+    "image": "https://image.itmedia.co.jp/mn/articles/2512/04/l_mn1204_yaskawa_001.jpg",
+    "icon": "https://image.itmedia.co.jp/nac/spv/mn_apple-touch-icon-152x152.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://www.yaskawa.co.jp/newsrelease/product/1850260",
+    "title": "「見て、感じて、考えて、動く」双腕AIロボット「MOTOMAN NEXT-NHC10DE」を販売開始</br>－両手を使う複雑な作業の自動化で、フィジカルAIの社会実装を加速－ | Category: 新製品 | 安川電機",
+    "site": "www.yaskawa.co.jp",
+    "description": null,
+    "image": null,
+    "icon": "https://www.yaskawa.co.jp/img/common/apple-touch-icon.png"
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-04",
+ "lang": "en",
+ "seconds": 90.56,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.589,
+   "show": "Good morning! It's Friday, December 4, and this is Mono Radio.",
+   "part": 0
+  },
+  {
+   "start": 4.839,
+   "end": 8.423,
+   "show": "Today we have five stories on AI and 3D printing for you.",
+   "part": 0
+  },
+  {
+   "start": 9.473,
+   "end": 11.82,
+   "show": "First up, Google's Gemini 4 Live.",
+   "part": 1
+  },
+  {
+   "start": 12.07,
+   "end": 15.718,
+   "show": "Voice replies now start in just 0.39 seconds.",
+   "part": 1
+  },
+  {
+   "start": 15.968,
+   "end": 21.451,
+   "show": "A live translation model for 70+ languages is launching alongside it.",
+   "part": 1
+  },
+  {
+   "start": 22.501,
+   "end": 26.405,
+   "show": "Next, Forma, a lightweight 3D engine built for AI agents.",
+   "part": 2
+  },
+  {
+   "start": 26.655,
+   "end": 29.599,
+   "show": "It's pretty small, at about 1.2 MB.",
+   "part": 2
+  },
+  {
+   "start": 29.849,
+   "end": 34.179,
+   "show": "In the developer's comparison, it beat Blender's Python on pass rate.",
+   "part": 2
+  },
+  {
+   "start": 35.229,
+   "end": 39.752,
+   "show": "Now, a desktop metal 3D printer with a built-in furnace: the Mesa 1.",
+   "part": 3
+  },
+  {
+   "start": 40.002,
+   "end": 44.909,
+   "show": "It handles copper and carbon steel, with an early price of $3,500.",
+   "part": 3
+  },
+  {
+   "start": 45.159,
+   "end": 49.425,
+   "show": "But shipping is planned for late 2027, and Japan isn't covered.",
+   "part": 3
+  },
+  {
+   "start": 50.475,
+   "end": 52.651,
+   "show": "From the maker world, here's Open Deck.",
+   "part": 4
+  },
+  {
+   "start": 52.901,
+   "end": 56.336,
+   "show": "One 7 inch screen shows progress for up to eight printers.",
+   "part": 4
+  },
+  {
+   "start": 56.586,
+   "end": 60.703,
+   "show": "I like that it connects straight over your network, with no cloud.",
+   "part": 4
+  },
+  {
+   "start": 61.753,
+   "end": 65.871,
+   "show": "And last, from Japan, a dual-arm robot from Yaskawa Electric.",
+   "part": 5
+  },
+  {
+   "start": 66.121,
+   "end": 70.217,
+   "show": "Seven axes in each arm plus the waist makes 15 axes in all.",
+   "part": 5
+  },
+  {
+   "start": 70.467,
+   "end": 74.52,
+   "show": "With cameras and torque sensors, it adjusts its work to the situation.",
+   "part": 5
+  },
+  {
+   "start": 75.57,
+   "end": 85.938,
+   "show": "Today's spotlight: Forma and Open Deck, for AI-built 3D models and multi-printer monitoring.",
+   "part": 6
+  },
+  {
+   "start": 86.188,
+   "end": 88.513,
+   "show": "That's Mono Radio. See you tomorrow!",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.473
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.473,
+   "end": 22.501
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 22.501,
+   "end": 35.229
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 35.229,
+   "end": 50.475
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 50.475,
+   "end": 61.753
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 61.753,
+   "end": 75.57
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 75.57,
+   "end": 90.563
+  }
+ ],
+ "made_at": "2026-12-04T06:13:05"
+}

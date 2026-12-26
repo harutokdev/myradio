@@ -1,0 +1,370 @@
+{
+ "title": "文章で予測を調整、アマゾンのクロノススリー",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月六日日曜日の朝です。",
+   "show": "おはようございます、ものラジオです。12月6日日曜日の朝です。"
+  },
+  {
+   "say": "今日は注目のニュースを五本、ぎゅっとお届けします。",
+   "show": "今日は注目のニュースを5本、ぎゅっとお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Amazon Chronos-3公開",
+   "points": [
+    "文章情報を予測に反映",
+    "誤差が平均約30%減",
+    "5種類のモデルサイズ"
+   ],
+   "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+   "lines": [
+    {
+     "say": "まずはアマゾンから、クロノススリーの公開です。",
+     "show": "まずはAmazonから、Chronos-3の公開です。"
+    },
+    {
+     "say": "休日やイベントといった文章の情報を、時系列の予測に反映できるモデルなんです。",
+     "show": "休日やイベントといった文章の情報を、時系列の予測に反映できるモデルなんです。"
+    },
+    {
+     "say": "文章で予測を調整できるのが面白いですよね。",
+     "show": "文章で予測を調整できるのが面白いですよね。"
+    }
+   ],
+   "details": [
+    "過去の数値データに加え、休日やイベントなどの文章情報を予測に反映できる時系列基盤モデルです。",
+    "開発元のfev-text評価では、文章情報によって平均予測誤差が約30%減少しました。",
+    "Base版は従来のChronos-2を、評価タスクの90%で上回ったとのことです。"
+   ],
+   "link": {
+    "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+    "title": "Introducing Chronos-3: Steering forecasts with natural language",
+    "site": "Amazon Science",
+    "description": "Forecast steering lets time series foundation models use textual context that numerical covariates alone can’t capture.",
+    "image": "https://cdn.amazon.science/dims4/default/a9037ec/2147483647/strip/true/crop/1200x630+0+23/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F90%2F2f%2F3662f2714528ab0c8b2b70911dff%2F02-text-forecast-easter-monday.gif",
+    "icon": "https://www.amazon.science/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "Mistral Crashtral発表",
+   "points": [
+    "衝突変形を予測する物理AI",
+    "最大15億パラメータ",
+    "早期プレビュー段階"
+   ],
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "lines": [
+    {
+     "say": "続いては、ミストラルが発表したクラッシュトラルです。",
+     "show": "続いては、Mistralが発表したCrashtralです。"
+    },
+    {
+     "say": "車の衝突で車体がどう変形するかを、エーアイで予測する物理モデルなんです。",
+     "show": "車の衝突で車体がどう変形するかを、AIで予測する物理モデルなんです。"
+    },
+    {
+     "say": "ただ、今は早期プレビューの段階ですよ。",
+     "show": "ただ、今は早期プレビューの段階ですよ。"
+    }
+   ],
+   "details": [
+    "約4万件の有限要素シミュレーションで学習した物理基盤モデルで、車体の変位・応力・塑性ひずみを予測します。",
+    "5ミリ秒刻みで予測し、衝突全体は約5分と試算されています。",
+    "重みの公開は2027年1月予定です。実測や厳密な解析の代替ではありません。"
+   ],
+   "link": {
+    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+    "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+    "site": "Mistral",
+    "description": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+    "image": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png",
+    "icon": null
+   }
+  },
+  {
+   "label": "M5Stack CoreP4X発表",
+   "points": [
+    "ESP32-P4搭載の54mm角",
+    "画面・マイク・有線LAN",
+    "国内は12月7日販売予定"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000257.000064534.html",
+   "lines": [
+    {
+     "say": "お次は、エムファイブスタックのコアピーフォーエックスです。",
+     "show": "お次は、M5StackのCoreP4Xです。"
+    },
+    {
+     "say": "画面とマイク、有線ラン、さらにスピーカーまで入った小さな開発端末なんです。",
+     "show": "画面とマイク、有線LAN、さらにスピーカーまで入った小さな開発端末なんです。"
+    },
+    {
+     "say": "音声で話すエーアイの試作がしやすそうですね。",
+     "show": "音声で話すAIの試作がしやすそうですね。"
+    }
+   ],
+   "details": [
+    "32MB PSRAMと16MBフラッシュを搭載した開発端末です。",
+    "2.64インチのタッチ画面、エコーキャンセル対応のデュアルマイク、1Wスピーカー、Ethernetを備えます。",
+    "スイッチサイエンスが販売する予定です。Wi-Fiは標準搭載ではなく、別売り拡張モジュールが必要です。"
+   ],
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000257.000064534.html",
+    "title": "スイッチサイエンス、M5Stackの新製品「M5Stack CoreP4X」を2026年12月7日に販売開始",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社スイッチサイエンスのプレスリリース（2026年12月4日 17時32分）スイッチサイエンス、M5Stackの新製品「M5Stack CoreP4X」を2026年12月7日に販売開始",
+    "image": "https://prcdn.freetls.fastly.net/release_image/64534/257/64534-257-294234def875c620b092da1002f4b2bc-1600x900.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "Klipper振動補正プラグイン",
+   "points": [
+    "モーター振動を84〜91%減",
+    "STEP信号のタイミング補正",
+    "公開試験版"
+   ],
+   "url": "https://github.com/tetsu97/klipper-phase-correction#results",
+   "lines": [
+    {
+     "say": "続いては、クリッパー系のモーター振動補正プラグインです。",
+     "show": "続いては、Klipper系のモーター振動補正プラグインです。"
+    },
+    {
+     "say": "モーターの振動を八割以上も減らせたという検証結果が出ています。",
+     "show": "モーターの振動を8割以上も減らせたという検証結果が出ています。"
+    },
+    {
+     "say": "造形物の縦縞が減るかもしれないのが楽しみですね。",
+     "show": "造形物の縦縞が減るかもしれないのが楽しみですね。"
+    }
+   ],
+   "details": [
+    "Voron Tridentでの検証で、2つのモーター由来の振動がそれぞれ84%と91%減少しました。",
+    "加速度センサーでステッピングモーターの周期的な角度誤差を計測して補正します。",
+    "実際の造形物による比較はまだなく、対応ドライバーも限定されます。"
+   ],
+   "link": {
+    "url": "https://github.com/tetsu97/klipper-phase-correction#results",
+    "title": "GitHub - tetsu97/klipper-phase-correction: Step-timing phase correction for Klipper/Kalico: calibrates and cancels stepper motor harmonic errors with an acceler",
+    "site": "GitHub",
+    "description": "Step-timing phase correction for Klipper/Kalico: calibrates and cancels stepper motor harmonic errors with an accelerometer. Plugin, no firmware fork. Inspired by Prusa's phase stepping. - tets...",
+    "image": "https://opengraph.githubassets.com/86383672d58ae8640c85e244506fef70d8c79caeab6e8e7a6c3fbfe4c5c47340/tetsu97/klipper-phase-correction",
+    "icon": null
+   }
+  },
+  {
+   "label": "SolidCraft 0.55.0公開",
+   "points": [
+    "幾何公差とデータム編集",
+    "STEP再読み込みが高速化",
+    "ケーブル経路の確認機能"
+   ],
+   "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.55.0",
+   "lines": [
+    {
+     "say": "最後は、オープンソースのシーエーディー、ソリッドクラフトです。",
+     "show": "最後は、オープンソースのCAD、SolidCraftです。"
+    },
+    {
+     "say": "幾何公差の編集に対応して、フィレットの計算もぐっと速くなりました。",
+     "show": "幾何公差の編集に対応して、フィレットの計算もぐっと速くなりました。"
+    },
+    {
+     "say": "ケーブル経路の確認機能まで入ったのが面白いところです。",
+     "show": "ケーブル経路の確認機能まで入ったのが面白いところです。"
+    }
+   ],
+   "details": [
+    "図面上の幾何公差（GD&T）とデータムの編集に対応しました。",
+    "開発元の一例では、281秒から6秒に短縮されました。",
+    "経路の長さ・曲げ・クリアランスを確認できます。プレリリースで、新形式のファイルは旧版で開けないためバックアップを推奨します。"
+   ],
+   "link": {
+    "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.55.0",
+    "title": "Release SolidCraft v0.55.0 · tangency-labs/solidcraft",
+    "site": "GitHub",
+    "description": "SolidCraft is open-source parametric 3D CAD in Rust: sketch, constrain, extrude, and change a\nparameter to watch the timeline rebuild. Documentation\n· try it in the browser ·\ncontributing ·\nissues....",
+    "image": "https://opengraph.githubassets.com/da405a96948369c9e5c6e3adbfbe57088f3cd22c2959648d7110d13c9c25dd5e/tangency-labs/solidcraft/releases/tag/v0.55.0",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、コアピーフォーエックスとクリッパーの振動補正です。試しやすいのが魅力ですね。",
+   "show": "今日の注目は、CoreP4XとKlipperの振動補正です。試しやすいのが魅力ですね。"
+  },
+  {
+   "say": "ものラジオでした、いってらっしゃい。",
+   "show": "ものラジオでした、いってらっしゃい。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-06",
+ "lang": "ja",
+ "seconds": 88.44,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.379,
+   "show": "おはようございます、ものラジオです。12月6日日曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 5.629,
+   "end": 8.969,
+   "show": "今日は注目のニュースを5本、ぎゅっとお届けします。",
+   "part": 0
+  },
+  {
+   "start": 10.019,
+   "end": 13.196,
+   "show": "まずはAmazonから、Chronos-3の公開です。",
+   "part": 1
+  },
+  {
+   "start": 13.446,
+   "end": 19.166,
+   "show": "休日やイベントといった文章の情報を、時系列の予測に反映できるモデルなんです。",
+   "part": 1
+  },
+  {
+   "start": 19.416,
+   "end": 22.698,
+   "show": "文章で予測を調整できるのが面白いですよね。",
+   "part": 1
+  },
+  {
+   "start": 23.748,
+   "end": 26.948,
+   "show": "続いては、Mistralが発表したCrashtralです。",
+   "part": 2
+  },
+  {
+   "start": 27.198,
+   "end": 32.372,
+   "show": "車の衝突で車体がどう変形するかを、AIで予測する物理モデルなんです。",
+   "part": 2
+  },
+  {
+   "start": 32.622,
+   "end": 35.416,
+   "show": "ただ、今は早期プレビューの段階ですよ。",
+   "part": 2
+  },
+  {
+   "start": 36.466,
+   "end": 39.899,
+   "show": "お次は、M5StackのCoreP4Xです。",
+   "part": 3
+  },
+  {
+   "start": 40.149,
+   "end": 45.764,
+   "show": "画面とマイク、有線LAN、さらにスピーカーまで入った小さな開発端末なんです。",
+   "part": 3
+  },
+  {
+   "start": 46.014,
+   "end": 49.133,
+   "show": "音声で話すAIの試作がしやすそうですね。",
+   "part": 3
+  },
+  {
+   "start": 50.183,
+   "end": 53.987,
+   "show": "続いては、Klipper系のモーター振動補正プラグインです。",
+   "part": 4
+  },
+  {
+   "start": 54.237,
+   "end": 58.738,
+   "show": "モーターの振動を8割以上も減らせたという検証結果が出ています。",
+   "part": 4
+  },
+  {
+   "start": 58.988,
+   "end": 62.595,
+   "show": "造形物の縦縞が減るかもしれないのが楽しみですね。",
+   "part": 4
+  },
+  {
+   "start": 63.645,
+   "end": 67.449,
+   "show": "最後は、オープンソースのCAD、SolidCraftです。",
+   "part": 5
+  },
+  {
+   "start": 67.699,
+   "end": 72.502,
+   "show": "幾何公差の編集に対応して、フィレットの計算もぐっと速くなりました。",
+   "part": 5
+  },
+  {
+   "start": 72.752,
+   "end": 76.637,
+   "show": "ケーブル経路の確認機能まで入ったのが面白いところです。",
+   "part": 5
+  },
+  {
+   "start": 77.687,
+   "end": 84.034,
+   "show": "今日の注目は、CoreP4XとKlipperの振動補正です。試しやすいのが魅力ですね。",
+   "part": 6
+  },
+  {
+   "start": 84.284,
+   "end": 86.393,
+   "show": "ものラジオでした、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.019
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.019,
+   "end": 23.748
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 23.748,
+   "end": 36.466
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 36.466,
+   "end": 50.183
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 50.183,
+   "end": 63.645
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 63.645,
+   "end": 77.687
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 77.687,
+   "end": 88.443
+  }
+ ],
+ "made_at": "2026-12-06T06:11:46"
+}

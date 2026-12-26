@@ -1,0 +1,370 @@
+{
+ "title": "3D生成が平均18秒に！Hi3D Flashが話題",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月九日、水曜日の朝です。",
+   "show": "おはようございます、ものラジオです。12月9日、水曜日の朝です。"
+  },
+  {
+   "say": "今日は五本のニュースをお届けします。",
+   "show": "今日は5本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Hi3D Flashで生成18秒",
+   "points": [
+    "画像から3D形状を生成",
+    "生成は平均18秒",
+    "形状のみ約0.003ドルから"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000009.000188344.html",
+   "lines": [
+    {
+     "say": "まずは、画像から三ディーの形を作る、ハイスリーディー ブイスリー フラッシュ。",
+     "show": "まずは、画像から3Dの形を作る、Hi3D V3.0 Flash。"
+    },
+    {
+     "say": "形の生成が平均十八秒と、かなり速いんです。",
+     "show": "形の生成が平均18秒と、かなり速いんです。"
+    },
+    {
+     "say": "価格も手ごろとのことで、案をたくさん試したくなりますね。",
+     "show": "価格も手ごろとのことで、案をたくさん試したくなりますね。"
+    }
+   ],
+   "details": [
+    "画像から3D形状を生成する新モデルが公開されました。",
+    "少ステップ蒸留、混合精度演算、メッシュ後処理の最適化で短縮したとのことです。",
+    "テクスチャ付きは約0.006ドル。月額約20ドルの標準プランで最大1,000モデルを生成できます。"
+   ],
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000188344.html",
+    "title": "Hi3D、「Hi3D AI V3.0 Flash」を発表 ― AI 3Dモデル生成のスピードとコスト効率に新たな基準",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "OCEANO HK HOLDING LIMITEDのプレスリリース（2026年12月8日 18時29分）Hi3D、「Hi3D AI V3.0 Flash」を発表 ― AI 3Dモデル生成のスピードとコスト効率に新たな基準",
+    "image": "https://prcdn.freetls.fastly.net/release_image/188344/9/188344-9-76bf0f85a3af5da8521224fd224464af-960x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "Cohereの音声認識公開",
+   "points": [
+    "日本語を含む14言語に対応",
+    "2Bと450Mの2モデル",
+    "英語の認識エラー30%減"
+   ],
+   "url": "https://docs.cohere.com/changelog/transcribe-2",
+   "lines": [
+    {
+     "say": "続いては、コヒアの音声認識エーアイ、トランスクライブ ツー。",
+     "show": "続いては、Cohereの音声認識AI、Transcribe 2。"
+    },
+    {
+     "say": "日本語を含む十四言語に対応して、誰でも使えるライセンスで公開されました。",
+     "show": "日本語を含む14言語に対応して、誰でも使えるライセンスで公開されました。"
+    },
+    {
+     "say": "小さなナノ版もあるのがうれしいところです。",
+     "show": "小さなNano版もあるのがうれしいところです。"
+    }
+   ],
+   "details": [
+    "単語単位のタイムスタンプや言語の自動判定も備えています。",
+    "Apache 2.0で公開されました。小型のNano版は450Mです。",
+    "開発元によると通常版は初代比で30%減。Nano版も初代の英語精度を上回りました。"
+   ],
+   "link": {
+    "url": "https://docs.cohere.com/changelog/transcribe-2",
+    "title": "Cohere Documentation",
+    "site": "Cohere Documentation",
+    "description": "Announcement for Cohere Transcribe 2 and Transcribe 2 Nano, open-weight speech recognition models with word-level timestamps and automatic language detection.",
+    "image": "https://docs.cohere.com/assets/images/f1cc130-cohere_meta_image.jpg",
+    "icon": null
+   }
+  },
+  {
+   "label": "組み替え式ロボットハンド",
+   "points": [
+    "ボールチェーンで動力伝達",
+    "作業に応じて指を組み替え",
+    "SI2026で展示"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000097.000106143.html",
+   "lines": [
+    {
+     "say": "お次はロボットの話題です。",
+     "show": "お次はロボットの話題です。"
+    },
+    {
+     "say": "日本のシンカーが、ボールチェーンで動く組み替え式のロボットハンド、リチェーンハンドを発表しました。",
+     "show": "日本のThinkerが、ボールチェーンで動く組み替え式のロボットハンド、ReChain Handを発表しました。"
+    },
+    {
+     "say": "指の構成を作業に合わせて変えられるのが面白いですね。",
+     "show": "指の構成を作業に合わせて変えられるのが面白いですね。"
+    }
+   ],
+   "details": [
+    "ボールチェーンを使った動力伝達機構を備えています。",
+    "作業に合わせて指などの構成を変更できる試作機です。",
+    "12月10日の研究発表では、VLAモデルを用いた物体操作への応用も紹介予定です。"
+   ],
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000097.000106143.html",
+    "title": "作業フィールドに応じて組み替えて使うモジュール型ロボットハンド コンセプトモデル「ReChain Hand」をSI2026で発表",
+    "site": "プレスリ\u0000\u0000リース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社Thinkerのプレスリリース（2026年12月8日 09時30分）作業フィールドに応じて組み替えて使うモジュール型ロボットハンド コンセプトモデル「ReChain Hand」をSI2026で発表",
+    "image": "https://prcdn.freetls.fastly.net/release_image/106143/97/106143-97-0133856b1d29c37f5ab237c296ce8b1d-1917x1065.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "3D印刷の煙突で放熱",
+   "points": [
+    "着脱式の煙突状パーツ",
+    "熱抵抗を27.4%低減",
+    "入口を丸めると有利"
+   ],
+   "url": "https://www.prnewswire.com/news-releases/seoultech-research-finds-detachable-3d-printed-chimneys-boost-passive-cooling-in-led-heat-sinks-302958065.html",
+   "lines": [
+    {
+     "say": "電子工作寄りの話も、いきましょう。",
+     "show": "電子工作寄りの話も、いきましょう。"
+    },
+    {
+     "say": "三ディープリントの着脱式煙突で、エルイーディーヒートシンクの熱抵抗を二十七・四パーセント下げる設計です。",
+     "show": "3Dプリントの着脱式煙突で、LEDヒートシンクの熱抵抗を27.4%下げる設計です。"
+    },
+    {
+     "say": "ファンなしで冷やす工夫、気になりますね。",
+     "show": "ファンなしで冷やす工夫、気になりますね。"
+    }
+   ],
+   "details": [
+    "既存の放射状ヒートシンクに追加して、自然対流を改善します。",
+    "周囲との温度差20℃の条件で得られた設計です。計算上の結果です。",
+    "入口を丸める形状が、流れの剥離と抵抗を抑える傾向を示しました。"
+   ],
+   "link": {
+    "url": "https://www.prnewswire.com/news-releases/seoultech-research-finds-detachable-3d-printed-chimneys-boost-passive-cooling-in-led-heat-sinks-302958065.html",
+    "title": "SEOULTECH Research Finds Detachable 3D-Printed Chimneys Boost Passive Cooling in LED Heat Sinks",
+    "site": "www.prnewswire.com",
+    "description": "/PRNewswire/ -- A detachable chimney could offer a practical way to improve passive cooling in extruded radial heat sinks used in high-power light-emitting...",
+    "image": "https://mmx.prnewswire.com/media/MS2047945/Chimney-geometry.jpg?id=OA3115192&p=facebook",
+    "icon": null
+   }
+  },
+  {
+   "label": "動画からモーション生成",
+   "points": [
+    "マーカーなしの動画で復元",
+    "FBX・BVH・VMDに出力",
+    "Blenderへ骨格を送信"
+   ],
+   "url": "https://github.com/toyxyz/toyxyz_RGBMocap/blob/main/README.md#features",
+   "lines": [
+    {
+     "say": "最後は、アールジービー モーキャップ。",
+     "show": "最後は、RGB MoCap。"
+    },
+    {
+     "say": "マーカーなしの動画から動きを復元して、ブレンダーで編集できます。",
+     "show": "マーカーなしの動画から動きを復元して、Blenderで編集できます。"
+    },
+    {
+     "say": "手付けの手間が減りそうですね。",
+     "show": "手付けの手間が減りそうですね。"
+    }
+   ],
+   "details": [
+    "複数人の骨格動作を復元し、足や手の接触タイミングを補正できます。",
+    "Mixamo、VRM、PMXなどのキャラクターへリターゲットできます。",
+    "骨格を送信してActionにベイクできます。オープンソースのツールです。"
+   ],
+   "link": {
+    "url": "https://github.com/toyxyz/toyxyz_RGBMocap/blob/main/README.md#features",
+    "title": "toyxyz_RGBMocap/README.md at main · toyxyz/toyxyz_RGBMocap",
+    "site": "GitHub",
+    "description": "Native Windows video motion capture, contact correction, humanoid retargeting, and FBX/VMD export. - toyxyz/toyxyz_RGBMocap",
+    "image": "https://opengraph.githubassets.com/8fba4f54a6de28a25236f5aa06795afa15e98cc602594241d31e390f74ef1d0b/toyxyz/toyxyz_RGBMocap",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、形の案を大量に比べられる三ディー生成と、ファンなしの放熱を考える煙突の研究でした。",
+   "show": "今日の注目は、形の案を大量に比べられる3D生成と、ファンなしの放熱を考える煙突の研究でした。"
+  },
+  {
+   "say": "それでは、今日もよい一日を。ものラジオでした。",
+   "show": "それでは、今日もよい一日を。ものラジオでした。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-09",
+ "lang": "ja",
+ "seconds": 90.78,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.821,
+   "show": "おはようございます、ものラジオです。12月9日、水曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.071,
+   "end": 8.25,
+   "show": "今日は5本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 9.3,
+   "end": 14.834,
+   "show": "まずは、画像から3Dの形を作る、Hi3D V3.0 Flash。",
+   "part": 1
+  },
+  {
+   "start": 15.084,
+   "end": 18.946,
+   "show": "形の生成が平均18秒と、かなり速いんです。",
+   "part": 1
+  },
+  {
+   "start": 19.196,
+   "end": 23.093,
+   "show": "価格も手ごろとのことで、案をたくさん試したくなりますね。",
+   "part": 1
+  },
+  {
+   "start": 24.143,
+   "end": 28.62,
+   "show": "続いては、Cohereの音声認識AI、Transcribe 2。",
+   "part": 2
+  },
+  {
+   "start": 28.87,
+   "end": 34.485,
+   "show": "日本語を含む14言語に対応して、誰でも使えるライセンスで公開されました。",
+   "part": 2
+  },
+  {
+   "start": 34.735,
+   "end": 37.425,
+   "show": "小さなNano版もあるのがうれしいところです。",
+   "part": 2
+  },
+  {
+   "start": 38.475,
+   "end": 40.224,
+   "show": "お次はロボットの話題です。",
+   "part": 3
+  },
+  {
+   "start": 40.474,
+   "end": 46.89,
+   "show": "日本のThinkerが、ボールチェーンで動く組み替え式のロボットハンド、ReChain Handを発表しました。",
+   "part": 3
+  },
+  {
+   "start": 47.14,
+   "end": 50.944,
+   "show": "指の構成を作業に合わせて変えられるのが面白いですね。",
+   "part": 3
+  },
+  {
+   "start": 51.994,
+   "end": 54.753,
+   "show": "電子工作寄りの話も、いきましょう。",
+   "part": 4
+  },
+  {
+   "start": 55.003,
+   "end": 62.499,
+   "show": "3Dプリントの着脱式煙突で、LEDヒートシンクの熱抵抗を27.4%下げる設計です。",
+   "part": 4
+  },
+  {
+   "start": 62.749,
+   "end": 65.52,
+   "show": "ファンなしで冷やす工夫、気になりますね。",
+   "part": 4
+  },
+  {
+   "start": 66.57,
+   "end": 69.201,
+   "show": "最後は、RGB MoCap。",
+   "part": 5
+  },
+  {
+   "start": 69.451,
+   "end": 74.056,
+   "show": "マーカーなしの動画から動きを復元して、Blenderで編集できます。",
+   "part": 5
+  },
+  {
+   "start": 74.306,
+   "end": 76.229,
+   "show": "手付けの手間が減りそうですね。",
+   "part": 5
+  },
+  {
+   "start": 77.279,
+   "end": 85.193,
+   "show": "今日の注目は、形の案を大量に比べられる3D生成と、ファンなしの放熱を考える煙突の研究でした。",
+   "part": 6
+  },
+  {
+   "start": 85.443,
+   "end": 88.725,
+   "show": "それでは、今日もよい一日を。ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.3
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.3,
+   "end": 24.143
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 24.143,
+   "end": 38.475
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 38.475,
+   "end": 51.994
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 51.994,
+   "end": 66.57
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 66.57,
+   "end": 77.279
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 77.279,
+   "end": 90.775
+  }
+ ],
+ "made_at": "2026-12-09T06:11:46"
+}

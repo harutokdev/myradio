@@ -1,0 +1,345 @@
+{
+ "title": "判定モデルとロボット、金属印刷の朝",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月十七日、木曜日の朝のニュースです。",
+   "show": "おはようございます、ものラジオです。12月17日、木曜日の朝のニュースです。"
+  }
+ ],
+ "news": [
+  {
+   "details": [
+    "文章、画像、音声、動画、PDFに対応します。",
+    "判定の指標では79点で首位に並んだとしています。",
+    "Google AI Studioなどで使えます。"
+   ],
+   "label": "Gemini Decision 2、判定を高速化",
+   "lines": [
+    {
+     "say": "まずはグーグルの判定モデル、ジェミニ・ディシジョン・ツーです。",
+     "show": "まずはGoogleの判定モデル「Gemini Decision 2」です。"
+    },
+    {
+     "say": "文章や画像、音声、動画、ピー・ディー・エフに、選択肢ごとの確率を返します。",
+     "show": "文章や画像、音声、動画、PDFに、選択肢ごとの確率を返します。"
+    },
+    {
+     "say": "応答は百二十から百七十ミリ秒で、入力百万トークンあたり十セントです。",
+     "show": "応答は120〜170ミリ秒で、入力100万トークンあたり0.10ドルです。"
+    }
+   ],
+   "points": [
+    "選択肢ごとの確率を一回で返す",
+    "応答は120〜170ミリ秒",
+    "入力100万トークン0.10ドル、出力は0ドル"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "link": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "site": "Google",
+    "description": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+    "icon": "https://blog.google/static/blogv2/images/favicon.ico?version=pr20261214-1839"
+   }
+  },
+  {
+   "details": [
+    "熟練した操作者がかける時間で測った目安です。",
+    "前のモデルより10倍の作業量に対応するとしています。",
+    "作業の計画と、体の動きの両方を考えます。"
+   ],
+   "label": "ロボットモデルπ1、作業は7分弱へ",
+   "lines": [
+    {
+     "say": "次はロボット向けモデル、パイ・ワンです。",
+     "show": "次はロボット向けモデル「π1」です。"
+    },
+    {
+     "say": "こなせる作業の目安は七分弱まで伸び、前のモデルは三十九秒でした。",
+     "show": "こなせる作業の目安は7分弱まで伸び、前のモデルは39秒でした。"
+    },
+    {
+     "say": "作業の計画と動きを考え、動作と動画の生成を一緒に学んでいます。",
+     "show": "作業の計画と動きを考え、動作と動画の生成を一緒に学んでいます。"
+    }
+   ],
+   "points": [
+    "作業時間の目安は7分弱",
+    "前のπ0.7は39秒",
+    "動作と動画生成を一緒に学習"
+   ],
+   "url": "https://www.pi.website/blog/pi1",
+   "link": {
+    "url": "https://www.pi.website/blog/pi1",
+    "error": "HTTPError",
+    "status": 429
+   }
+  },
+  {
+   "details": [
+    "金属粉末をレーザーなどで溶かして層を重ねます。",
+    "10月に報告された作例です。",
+    "GE Aerospaceの航空機エンジンでの例です。"
+   ],
+   "label": "金属3Dプリント、結晶まで調整",
+   "lines": [
+    {
+     "say": "三つ目は金属のスリーディープリントです。",
+     "show": "3つ目は金属の3Dプリントです。"
+    },
+    {
+     "say": "小さな結晶の形や大きさ、原子の並びを調整できるようになりました。",
+     "show": "小さな結晶の形や大きさ、原子の並びを調整できるようになりました。"
+    },
+    {
+     "say": "航空機エンジンでは、三百を超える部品を七つに置き換えた例があります。",
+     "show": "航空機エンジンでは、300を超える部品を7つに置き換えた例があります。"
+    }
+   ],
+   "points": [
+    "結晶の形・大きさ・原子の並びを調整",
+    "単結晶の円筒は高さ1メートル",
+    "エンジン部品300超を7つに置換した例"
+   ],
+   "url": "https://www.nature.com/articles/d41586-026-04111-x",
+   "link": {
+    "url": "https://www.nature.com/articles/d41586-026-04111-x",
+    "error": "HTTPError",
+    "status": 503
+   }
+  },
+  {
+   "details": [
+    "内蔵マイクで録った声や手拍子も鳴らせます。",
+    "M5StackのCoreS3を使っています。",
+    "2027年1月31日まで受け付けます。"
+   ],
+   "label": "KANTAN Sampler、先行販売開始",
+   "lines": [
+    {
+     "say": "四つ目は手のひらサイズの楽器、カンタン・サンプラーです。",
+     "show": "4つ目は手のひらサイズの楽器「KANTAN Sampler」です。"
+    },
+    {
+     "say": "録った声や手拍子を、十二個のパッドに割り当てて鳴らせます。",
+     "show": "録った声や手拍子を、12個のパッドに割り当てて鳴らせます。"
+    },
+    {
+     "say": "重さは百七十九グラム、価格は三万三千円で先行販売が始まりました。",
+     "show": "重さは179グラム、価格は3万3000円で先行販売が始まりました。"
+    }
+   ],
+   "points": [
+    "12個のパッドに音を割り当て",
+    "179グラム、バッテリーで3時間",
+    "価格3万3000円で先行販売"
+   ],
+   "url": "https://fabscene.com/new/news/instachord-kantan-sampler-m5stack-cores3-handheld-sampler/",
+   "link": {
+    "url": "https://fabscene.com/new/news/instachord-kantan-sampler-m5stack-cores3-handheld-sampler/",
+    "title": "InstaChord、M5Stack搭載の小型サンプラーを先行販売 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャーを発信するWebメディア",
+    "description": "InstaChordは、手のひらサイズのサンプラー「KANTAN Sampler」の先行販売をギズマートで始めた。価格は3万3000円。M5StackのCoreS3を使う電子楽器「KANTAN Play core」と同じハードウェアで、既存ユーザー向けに5500円の追加ファームウェアも販売する。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-152.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-32x32.jpg"
+   }
+  },
+  {
+   "details": [
+    "プラットフォーム名はAURIX RC1です。",
+    "演算、リアルタイム制御、管理向けに分かれます。",
+    "一部の模擬評価では競合コアの約1.7倍としています。"
+   ],
+   "label": "Infineon、RISC-V車載マイコン",
+   "lines": [
+    {
+     "say": "最後はインフィニオンの車載マイコン、オーリックス・アール・シー・ワンです。",
+     "show": "最後はInfineonの車載マイコン「AURIX RC1」です。"
+    },
+    {
+     "say": "用途の違う三種類のリスク・ファイブ・コアを用意します。",
+     "show": "用途の違う3種類のRISC-Vコアを用意します。"
+    },
+    {
+     "say": "サンプル提供は、二千二十七年上半期の予定です。",
+     "show": "サンプル提供は、2027年上半期の予定です。"
+    }
+   ],
+   "points": [
+    "同社初のRISC-V車載マイコン",
+    "32ビットのコアを3種類用意",
+    "2027年上半期にサンプル提供予定"
+   ],
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news044.html",
+   "link": {
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news044.html",
+    "title": "InfineonÌ¢ãÔÚ}CRACPU«\\Í£äÅå1.7{",
+    "site": "EE Times Japan",
+    "description": "CtBjI eNmW[Y WpÍ2026N122úA¯ÐÌRISC-VÌpÔÚ}CRvbgtH[uAURIX RC1vÉÖ·éLÒà¾ïðJÃµ½BprÉ¶½3íÞÌCPURAðpÓµA2027Nã¼úÉTvñðJn·é\\è¾B",
+    "image": "https://image.itmedia.co.jp/ee/articles/2612/16/cover_news044.jpg",
+    "icon": "https://eetimes.itmedia.co.jp/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、パイ・ワンでした。それではまた、ものラジオでした。",
+   "show": "今日の注目は、π1でした。それではまた、ものラジオでした。"
+  }
+ ],
+ "highlight": 1,
+ "format": "monoradio/news-1",
+ "date": "2026-12-17",
+ "lang": "ja",
+ "seconds": 109.47,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.917,
+   "show": "おはようございます、ものラジオです。12月17日、木曜日の朝のニュースです。",
+   "part": 0
+  },
+  {
+   "start": 8.967,
+   "end": 14.439,
+   "show": "まずはGoogleの判定モデル「Gemini Decision 2」です。",
+   "part": 1
+  },
+  {
+   "start": 14.689,
+   "end": 22.327,
+   "show": "文章や画像、音声、動画、PDFに、選択肢ごとの確率を返します。",
+   "part": 1
+  },
+  {
+   "start": 22.577,
+   "end": 29.094,
+   "show": "応答は120〜170ミリ秒で、入力100万トークンあたり0.10ドルです。",
+   "part": 1
+  },
+  {
+   "start": 30.144,
+   "end": 34.176,
+   "show": "次はロボット向けモデル「π1」です。",
+   "part": 2
+  },
+  {
+   "start": 34.426,
+   "end": 40.474,
+   "show": "こなせる作業の目安は7分弱まで伸び、前のモデルは39秒でした。",
+   "part": 2
+  },
+  {
+   "start": 40.724,
+   "end": 46.847,
+   "show": "作業の計画と動きを考え、動作と動画の生成を一緒に学んでいます。",
+   "part": 2
+  },
+  {
+   "start": 47.897,
+   "end": 50.83,
+   "show": "3つ目は金属の3Dプリントです。",
+   "part": 3
+  },
+  {
+   "start": 51.08,
+   "end": 57.096,
+   "show": "小さな結晶の形や大きさ、原子の並びを調整できるようになりました。",
+   "part": 3
+  },
+  {
+   "start": 57.346,
+   "end": 62.967,
+   "show": "航空機エンジンでは、300を超える部品を7つに置き換えた例があります。",
+   "part": 3
+  },
+  {
+   "start": 64.017,
+   "end": 69.084,
+   "show": "4つ目は手のひらサイズの楽器「KANTAN Sampler」です。",
+   "part": 4
+  },
+  {
+   "start": 69.334,
+   "end": 74.049,
+   "show": "録った声や手拍子を、12個のパッドに割り当てて鳴らせます。",
+   "part": 4
+  },
+  {
+   "start": 74.299,
+   "end": 81.019,
+   "show": "重さは179グラム、価格は3万3000円で先行販売が始まりました。",
+   "part": 4
+  },
+  {
+   "start": 82.069,
+   "end": 89.781,
+   "show": "最後はInfineonの車載マイコン「AURIX RC1」です。",
+   "part": 5
+  },
+  {
+   "start": 90.031,
+   "end": 95.033,
+   "show": "用途の違う3種類のRISC-Vコアを用意します。",
+   "part": 5
+  },
+  {
+   "start": 95.283,
+   "end": 99.966,
+   "show": "サンプル提供は、2027年上半期の予定です。",
+   "part": 5
+  },
+  {
+   "start": 101.016,
+   "end": 107.416,
+   "show": "今日の注目は、π1でした。それではまた、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.967
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.967,
+   "end": 30.144
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 30.144,
+   "end": 47.897
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 47.897,
+   "end": 64.017
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 64.017,
+   "end": 82.069
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 82.069,
+   "end": 101.016
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 101.016,
+   "end": 109.466
+  }
+ ],
+ "made_at": "2026-12-26T08:21:29"
+}

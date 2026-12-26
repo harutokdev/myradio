@@ -1,0 +1,298 @@
+{
+ "title": "判断するモデルと物理の予測、糸を織る印刷の朝",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月二十四日木曜日の朝のニュースをお届けします。",
+   "show": "おはようございます、ものラジオです。12月24日木曜日の朝のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "SenseNova Decision 4B、判断を返す",
+   "points": [
+    "文章・画像・動画を入力",
+    "文脈は最大25万6千トークン",
+    "重みと推論コードはApache 2.0"
+   ],
+   "details": [
+    "自由な文章ではなく、確率や位置、時刻を返します。",
+    "画像の物体や動画の出来事の場所も示せます。",
+    "Vision Publicは79.02で、4B級で1位とされています。"
+   ],
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+   "lines": [
+    {
+     "say": "まずはセンスノバ・ディシジョン・フォービーです。文章や画像、動画を受け取り、判断を返すモデルです。",
+     "show": "まずはSenseNova Decision 4Bです。文章や画像、動画を受け取り、判断を返すモデルです。"
+    },
+    {
+     "say": "文脈は最大二十五万六千トークンで、確率や物体の位置を出力します。重みはアパッチ・にーてんゼロで公開されました。",
+     "show": "文脈は最大25万6千トークンで、確率や物体の位置を出力します。重みはApache 2.0で公開されました。"
+    }
+   ],
+   "link": {
+    "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+    "title": "sensenova/SenseNova-Decision-4B · Hugging Face",
+    "site": "huggingface.co",
+    "description": "Text Classification model with 5B parameters. Download, explore files and run it on Hugging Face.",
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/sensenova/SenseNova-Decision-4B.png"
+   }
+  },
+  {
+   "label": "MiniCPM-o 5.5、話しながら道具を使う",
+   "points": [
+    "全体35B、動作時は約3B",
+    "聞く・見る・話すを同時に",
+    "重みはまだ未公開"
+   ],
+   "details": [
+    "混合専門家方式のモデルです。",
+    "会話を止めずに考え、道具を呼ぶとされています。",
+    "いま使えるのはAPIなどです。"
+   ],
+   "url": "https://intelligenz-welt.de/en/articles/minicpm-o-5-5-full-duplex-omnimodal-agent-api/",
+   "lines": [
+    {
+     "say": "次はミニシーピーエム・オー・ごーてんごです。聞いて、見て、話しながら、考えて道具も使うとされます。",
+     "show": "次はMiniCPM-o 5.5です。聞いて、見て、話しながら、考えて道具も使うとされます。"
+    },
+    {
+     "say": "全体は三百五十億、動くのは約三十億のパラメーターです。エーピーアイが先で、重みはこれからです。",
+     "show": "全体は350億、動くのは約30億のパラメーターです。APIが先で、重みはこれからです。"
+    }
+   ],
+   "link": {
+    "url": "https://intelligenz-welt.de/en/articles/minicpm-o-5-5-full-duplex-omnimodal-agent-api/",
+    "title": "MiniCPM-o 5.5 Listens, Watches and Calls Tools Without Pausing",
+    "site": "intelligenz-welt.de",
+    "description": "ModelBest and OpenBMB released the MiniCPM-o 5.5 API on 23 December 2026, a 35B-A3B full-duplex omnimodal agent that can think and call tools during live audio and video. Weights are still to come.",
+    "image": "https://intelligenz-welt.de/assets/en-editorial/minicpm-o-5-5-full-duplex-omnimodal-agent-api.jpg",
+    "icon": "https://intelligenz-welt.de/favicon.svg"
+   }
+  },
+  {
+   "label": "TensorAxiom、物理を約千倍速く",
+   "points": [
+    "12分野・30の模擬課題",
+    "従来解法の約千倍速いと発表",
+    "事前学習は1億超の模擬例"
+   ],
+   "details": [
+    "航空や半導体製造などを含むとされます。",
+    "会社発表の数値です。",
+    "3D形状は100万超を扱ったとされます。"
+   ],
+   "url": "https://tpsreport.news/news/tensorworld-tensoraxiom-physics-foundation-model",
+   "lines": [
+    {
+     "say": "三つ目はテンソルアクシオムです。物理の模擬計算を学ぶ、汎用の基礎モデルです。",
+     "show": "三つ目はTensorAxiomです。物理の模擬計算を学ぶ、汎用の基礎モデルです。"
+    },
+    {
+     "say": "会社によると、十二分野三十課題で産業級の精度です。速さは従来の数値解法の約千倍とされます。",
+     "show": "会社によると、12分野30課題で産業級の精度です。速さは従来の数値解法の約千倍とされます。"
+    }
+   ],
+   "link": {
+    "url": "https://tpsreport.news/news/tensorworld-tensoraxiom-physics-foundation-model",
+    "title": "TensorAxiom: TensorWorld's Physics Foundation Model, 30 Tasks",
+    "site": "tpsreport.news",
+    "description": "TensorWorld released TensorAxiom on Dec 23, 2026. It claims industrial-grade accuracy on 30 simulation tasks across 12 domains and about 1,000x faster simulatio",
+    "icon": "https://tpsreport.news/favicon.ico?favicon.0qh5ofbhw42mz.ico"
+   }
+  },
+  {
+   "label": "FilaLoom、糸を織り込む印刷",
+   "points": [
+    "Bambu Lab A1向け試作",
+    "別部品で本物の糸を置く",
+    "糸置きは秒速25ミリまで"
+   ],
+   "details": [
+    "デルフト工科大学の研究です。",
+    "糸を熱いノズルへ通さず、別に配置します。",
+    "使える造形体積は元の54パーセントと報告されています。"
+   ],
+   "url": "https://3dps.hu/news.php?lang=en&slug=filaloom-bambu-a1-fonalbeagyazas",
+   "lines": [
+    {
+     "say": "四つ目はフィラルームです。スリーディープリンターで、樹脂と一緒に本物の糸を織り込む試作です。",
+     "show": "四つ目はFilaLoomです。3Dプリンターで、樹脂と一緒に本物の糸を織り込む試作です。"
+    },
+    {
+     "say": "バンブーラボ・エーワンに、糸を置く部品を取り替えて使います。糸置きは秒速二十五ミリまでと報告されました。",
+     "show": "Bambu Lab A1に、糸を置く部品を取り替えて使います。糸置きは秒速25ミリまでと報告されました。"
+    }
+   ],
+   "link": {
+    "url": "https://3dps.hu/news.php?lang=en&slug=filaloom-bambu-a1-fonalbeagyazas",
+    "title": "FilaLoom: when a 3D printer weaves real yarn into plastic | 3DPS",
+    "site": "3DPS",
+    "description": "TU Delft researchers combine FDM printing with yarn placement using a mechanical tool changer built for the Bambu Lab A1. We examine its mechanism, demonstrated samples and practical limitations.",
+    "image": "https://github.com/johaas-ams/FilaLoom/blob/main/Media/vertical_group.jpg?raw=true",
+    "icon": "https://3dps.hu/favicon_new.ico"
+   }
+  },
+  {
+   "label": "FeatherS31[D]、アナログ電源を分ける",
+   "points": [
+    "ESP32-S31をFeather型に",
+    "Wi-Fi 6とThread、Zigbee",
+    "CircuitPythonはアルファ版"
+   ],
+   "details": [
+    "12月23日に在庫表示が確認されました。",
+    "アナログ側専用の三つ目の電源回路があります。",
+    "アナログ入力は4つです。"
+   ],
+   "url": "https://www.wevolver.com/article/esp32-s31-feather-board-separate-analog-supply",
+   "lines": [
+    {
+     "say": "最後はフェザー・エスさんじゅういちです。イーエスピーさんじゅうに・エスさんじゅういちを、小さな基板に載せました。",
+     "show": "最後はFeatherS31[D]です。ESP32-S31を、小さな基板に載せました。"
+    },
+    {
+     "say": "ワイファイ・シックスやスレッド、ジグビーが使えます。アナログ側の電源を分け、雑音を減らす狙いです。",
+     "show": "Wi-Fi 6やThread、Zigbeeが使えます。アナログ側の電源を分け、雑音を減らす狙いです。"
+    }
+   ],
+   "link": {
+    "url": "https://www.wevolver.com/article/esp32-s31-feather-board-separate-analog-supply",
+    "title": "New ESP32-S31 board in Feather format with a separate analog supply",
+    "site": "Wevolver",
+    "description": "Development board pairs Espressif's RISC-V wireless chip with three regulators and one switchable USB-C port.",
+    "image": "https://images.wevolver.com/eyJidWNrZXQiOiJ3ZXZvbHZlci1wcm9qZWN0LWltYWdlcyIsImtleSI6ImFydGljbGVzLzZiMmJhNTllY2Q0YjdmMmIxMDE0ZDNhMC9hZjExM2MyYy0zNjI1LTQ1OGUtYWU5My1hZWU1ZDRjMjllYWIuanBnIn0="
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、糸を織り込むフィラルームです。それではまた、ものラジオでした。",
+   "show": "今日の注目は、糸を織り込むFilaLoomです。それではまた、ものラジオでした。"
+  }
+ ],
+ "highlight": 3,
+ "format": "monoradio/news-1",
+ "date": "2026-12-24",
+ "lang": "ja",
+ "seconds": 113.42,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 8.152,
+   "show": "おはようございます、ものラジオです。12月24日木曜日の朝のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 9.202,
+   "end": 18.301,
+   "show": "まずはSenseNova Decision 4Bです。文章や画像、動画を受け取り、判断を返すモデルです。",
+   "part": 1
+  },
+  {
+   "start": 18.551,
+   "end": 29.516,
+   "show": "文脈は最大25万6千トークンで、確率や物体の位置を出力します。重みはApache 2.0で公開されました。",
+   "part": 1
+  },
+  {
+   "start": 30.566,
+   "end": 39.43,
+   "show": "次はMiniCPM-o 5.5です。聞いて、見て、話しながら、考えて道具も使うとされます。",
+   "part": 2
+  },
+  {
+   "start": 39.68,
+   "end": 49.205,
+   "show": "全体は350億、動くのは約30億のパラメーターです。APIが先で、重みはこれからです。",
+   "part": 2
+  },
+  {
+   "start": 50.255,
+   "end": 56.997,
+   "show": "三つ目はTensorAxiomです。物理の模擬計算を学ぶ、汎用の基礎モデルです。",
+   "part": 3
+  },
+  {
+   "start": 57.247,
+   "end": 66.431,
+   "show": "会社によると、12分野30課題で産業級の精度です。速さは従来の数値解法の約千倍とされます。",
+   "part": 3
+  },
+  {
+   "start": 67.481,
+   "end": 74.723,
+   "show": "四つ目はFilaLoomです。3Dプリンターで、樹脂と一緒に本物の糸を織り込む試作です。",
+   "part": 4
+  },
+  {
+   "start": 74.973,
+   "end": 84.296,
+   "show": "Bambu Lab A1に、糸を置く部品を取り替えて使います。糸置きは秒速25ミリまでと報告されました。",
+   "part": 4
+  },
+  {
+   "start": 85.346,
+   "end": 94.487,
+   "show": "最後はFeatherS31[D]です。ESP32-S31を、小さな基板に載せました。",
+   "part": 5
+  },
+  {
+   "start": 94.737,
+   "end": 103.793,
+   "show": "Wi-Fi 6やThread、Zigbeeが使えます。アナログ側の電源を分け、雑音を減らす狙いです。",
+   "part": 5
+  },
+  {
+   "start": 104.843,
+   "end": 111.371,
+   "show": "今日の注目は、糸を織り込むFilaLoomです。それではまた、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.202
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.202,
+   "end": 30.566
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 30.566,
+   "end": 50.255
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 50.255,
+   "end": 67.481
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 67.481,
+   "end": 85.346
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 85.346,
+   "end": 104.843
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 104.843,
+   "end": 113.421
+  }
+ ],
+ "made_at": "2026-12-26T08:32:56"
+}

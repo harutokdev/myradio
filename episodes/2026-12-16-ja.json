@@ -1,0 +1,344 @@
+{
+ "title": "束ねるモデルと立体生成、ロボットの手の朝",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月十六日、水曜日の朝のニュースです。",
+   "show": "おはようございます、ものラジオです。12月16日、水曜日の朝のニュースです。"
+  }
+ ],
+ "news": [
+  {
+   "details": [
+    "macOS向けアプリと、macOS・Linux向けCLIで使えます。",
+    "制御の流れや道具、画面をプラグインで差し替えられます。",
+    "Fugu Max v2は作業ごとに合うモデルへ割り振ります。"
+   ],
+   "label": "Sakana CodeとFugu Max v2公開",
+   "lines": [
+    {
+     "say": "サカナエーアイが、コーディングエージェントのサカナコードと、フグマックスブイツーを公開しました。",
+     "show": "Sakana AIが、コーディングエージェント「Sakana Code」と「Fugu Max v2」を公開しました。"
+    },
+    {
+     "say": "コードのコアとシーエルアイは、アパッチ二てん零で公開されています。",
+     "show": "Sakana CodeのコアとCLIは、Apache 2.0で公開されています。"
+    },
+    {
+     "say": "フグは作業ごとに合うモデルへ割り振り、入力百万トークンで一ドルです。",
+     "show": "Fuguは作業ごとに合うモデルへ割り振り、入力100万トークンで1ドルです。"
+    }
+   ],
+   "points": [
+    "コーディングエージェントを公開",
+    "コアとCLIはApache 2.0",
+    "入力100万トークンで1ドル"
+   ],
+   "url": "https://sakana.ai/sakana-code-release/",
+   "link": {
+    "url": "https://sakana.ai/sakana-code-release/",
+    "title": "Sakana AI",
+    "site": "sakana.ai",
+    "description": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+    "image": "https://sakana.ai/assets/home/sakana_ogp.png"
+   }
+  },
+  {
+   "details": [
+    "生成は十秒ほどから数分かかります。",
+    "参考画像は1枚から6枚まで使えます。",
+    "隠れた部分を補い、各部品を閉じた形にします。"
+   ],
+   "label": "Seed3D 3.0、参考画像6枚から生成",
+   "lines": [
+    {
+     "say": "バイトダンスのシードスリーディーさんてん零は、参考画像から立体モデルを作ります。",
+     "show": "ByteDanceのSeed3D 3.0は、参考画像から3Dモデルを作ります。"
+    },
+    {
+     "say": "形状の細かさは五段階で、最上位はよんケー、質感ははちケーまで扱えます。",
+     "show": "形状の細かさは5段階で、最上位は4K、質感は8Kまで扱えます。"
+    },
+    {
+     "say": "参考画像は最大六枚で、部品ごとに分けて直すこともできます。",
+     "show": "参考画像は最大6枚で、部品ごとに分けて直すこともできます。"
+    }
+   ],
+   "points": [
+    "形状の細かさは5段階",
+    "最上位は4K、質感は8Kまで",
+    "部品ごとに分けて修正可能"
+   ],
+   "url": "https://3dprinting.com/news/bytedance-seed-launches-seed3d-3-0-with-finer-detail-for-3d-printing/",
+   "link": {
+    "url": "https://3dprinting.com/news/bytedance-seed-launches-seed3d-3-0-with-finer-detail-for-3d-printing/",
+    "error": "HTTPError",
+    "status": 403
+   }
+  },
+  {
+   "details": [
+    "12月15日にRevopointの店で発売されました。",
+    "手持ちでも机の上でも使えます。",
+    "Wi-Fi 6でパソコンやスマートフォンにつながります。"
+   ],
+   "label": "Revopoint INSPIRE 3発売",
+   "lines": [
+    {
+     "say": "レボポイントのインスパイアスリーは、十二月十五日に六百九十九ドルで発売されました。",
+     "show": "RevopointのINSPIRE 3は、12月15日に699ドルで発売されました。"
+    },
+    {
+     "say": "重さ二百八十五グラムで、四つの読み取り方式を持ちます。",
+     "show": "重さ285グラムで、4つの読み取り方式を持ちます。"
+    },
+    {
+     "say": "青いレーザーは十五本で、ワイファイろくで無線接続できます。",
+     "show": "青いレーザーは15本で、Wi-Fi 6で無線接続できます。"
+    }
+   ],
+   "points": [
+    "価格は699ドル、重さ285グラム",
+    "読み取り方式は4つ",
+    "青いレーザーは15本"
+   ],
+   "url": "https://3dprinting.com/news/revopoint-inspire-3-launch/",
+   "link": {
+    "url": "https://3dprinting.com/news/revopoint-inspire-3-launch/",
+    "error": "HTTPError",
+    "status": 403
+   }
+  },
+  {
+   "details": [
+    "右手用と左手用があります。",
+    "サーボはすべて手のひらの中に収まります。",
+    "制御用のXIAOと電源アダプターは付属しません。"
+   ],
+   "label": "4本指ロボットハンドのキット発売",
+   "lines": [
+    {
+     "say": "スイッチサイエンスが、四本指のロボットハンド、アメージングハンドのキットを発売しました。",
+     "show": "スイッチサイエンスが、4本指のロボットハンド「Amazing Hand」のキットを発売しました。"
+    },
+    {
+     "say": "指一本にサーボが二個、全体で八自由度、価格は二万三百二円です。",
+     "show": "指1本にサーボが2個、全体で8自由度、価格は20,302円です。"
+    },
+    {
+     "say": "設計は公開され、部品表や印刷用データも配布されています。",
+     "show": "設計は公開され、部品表や印刷用データも配布されています。"
+    }
+   ],
+   "points": [
+    "Amazing Hand、価格は20,302円",
+    "指1本にサーボ2個、8自由度",
+    "設計と印刷用データを公開"
+   ],
+   "url": "https://fabscene.com/new/news/switch-science-amazing-hand-open-source-robot-hand-kit/",
+   "link": {
+    "url": "https://fabscene.com/new/news/switch-science-amazing-hand-open-source-robot-hand-kit/",
+    "title": "スイッチサイエンス、4本指のロボットハンド「Amazing Hand」発売 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャーを発信するWebメディア",
+    "description": "スイッチサイエンスは2026年12月14日、Pollen Roboticsが設計を公開している4本指のロボットハンド「Amazing Hand」の組み立てキットを、右手用・左手用とも2万302円（税込）で発売した。サーボ8個を手のひらに収め、8自由度で動く。制御用のXIAOと電源は別に用意する。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-130.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-32x32.jpg"
+   }
+  },
+  {
+   "details": [
+    "Adafruitとコミュニティの作業による公開です。",
+    "表示できる画面の固定上限がなくなりました。",
+    "ESP32-S2とS3でUSBホストが使えます。"
+   ],
+   "label": "CircuitPython 11.0.0安定版",
+   "lines": [
+    {
+     "say": "サーキットパイソンじゅういちてん零てん零が、安定版として公開されました。",
+     "show": "CircuitPython 11.0.0が、安定版として公開されました。"
+    },
+    {
+     "say": "一部のイーエスピー三十二向けに、新しい画面表示の仕組みが入りました。",
+     "show": "一部のESP32向けに、新しい画面表示の仕組みが入りました。"
+    },
+    {
+     "say": "ユーエスビーホストや、五ギガヘルツのワイファイにも対応します。",
+     "show": "USBホストや、5GHz Wi-Fiにも対応します。"
+    }
+   ],
+   "points": [
+    "マイコン向けPythonの新安定版",
+    "一部のESP32向けに新しい表示",
+    "USBホストと5GHz Wi-Fiに対応"
+   ],
+   "url": "https://fosswire.org/news/circuitpython-1100-ships-lvgl-based-displayio-usb-host-and-5",
+   "link": {
+    "url": "https://fosswire.org/news/circuitpython-1100-ships-lvgl-based-displayio-usb-host-and-5",
+    "title": "CircuitPython 11.0.0 ships LVGL-based displayio, USB host and 5 GHz WiFi",
+    "site": "FOSSWire",
+    "description": "Adafruit has released CircuitPython 11.0.0 as the new stable version of its Python runtime for microcontrollers, following months of work by the Adafruit team…",
+    "image": "https://fosswire.org/og/circuitpython-1100-ships-lvgl-based-displayio-usb-host-and-5.png",
+    "icon": "https://fosswire.org/favicon.ico?v=2"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、フグマックスブイツーでした。それではまた、ものラジオでした。",
+   "show": "今日の注目は、Fugu Max v2でした。それではまた、ものラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-16",
+ "lang": "ja",
+ "seconds": 113.71,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.971,
+   "show": "おはようございます、ものラジオです。12月16日、水曜日の朝のニュースです。",
+   "part": 0
+  },
+  {
+   "start": 9.021,
+   "end": 15.933,
+   "show": "Sakana AIが、コーディングエージェント「Sakana Code」と「Fugu Max v2」を公開しました。",
+   "part": 1
+  },
+  {
+   "start": 16.183,
+   "end": 21.207,
+   "show": "Sakana CodeのコアとCLIは、Apache 2.0で公開されています。",
+   "part": 1
+  },
+  {
+   "start": 21.457,
+   "end": 27.121,
+   "show": "Fuguは作業ごとに合うモデルへ割り振り、入力100万トークンで1ドルです。",
+   "part": 1
+  },
+  {
+   "start": 28.171,
+   "end": 34.453,
+   "show": "ByteDanceのSeed3D 3.0は、参考画像から3Dモデルを作ります。",
+   "part": 2
+  },
+  {
+   "start": 34.703,
+   "end": 41.797,
+   "show": "形状の細かさは5段階で、最上位は4K、質感は8Kまで扱えます。",
+   "part": 2
+  },
+  {
+   "start": 42.047,
+   "end": 47.487,
+   "show": "参考画像は最大6枚で、部品ごとに分けて直すこともできます。",
+   "part": 2
+  },
+  {
+   "start": 48.537,
+   "end": 55.683,
+   "show": "RevopointのINSPIRE 3は、12月15日に699ドルで発売されました。",
+   "part": 3
+  },
+  {
+   "start": 55.933,
+   "end": 60.883,
+   "show": "重さ285グラムで、4つの読み取り方式を持ちます。",
+   "part": 3
+  },
+  {
+   "start": 61.133,
+   "end": 65.922,
+   "show": "青いレーザーは15本で、Wi-Fi 6で無線接続できます。",
+   "part": 3
+  },
+  {
+   "start": 66.972,
+   "end": 74.321,
+   "show": "スイッチサイエンスが、4本指のロボットハンド「Amazing Hand」のキットを発売しました。",
+   "part": 4
+  },
+  {
+   "start": 74.571,
+   "end": 81.142,
+   "show": "指1本にサーボが2個、全体で8自由度、価格は20,302円です。",
+   "part": 4
+  },
+  {
+   "start": 81.392,
+   "end": 86.64,
+   "show": "設計は公開され、部品表や印刷用データも配布されています。",
+   "part": 4
+  },
+  {
+   "start": 87.69,
+   "end": 93.333,
+   "show": "CircuitPython 11.0.0が、安定版として公開されました。",
+   "part": 5
+  },
+  {
+   "start": 93.583,
+   "end": 99.311,
+   "show": "一部のESP32向けに、新しい画面表示の仕組みが入りました。",
+   "part": 5
+  },
+  {
+   "start": 99.561,
+   "end": 104.222,
+   "show": "USBホストや、5GHz Wi-Fiにも対応します。",
+   "part": 5
+  },
+  {
+   "start": 105.272,
+   "end": 111.661,
+   "show": "今日の注目は、Fugu Max v2でした。それではまた、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.021
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.021,
+   "end": 28.171
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 28.171,
+   "end": 48.537
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 48.537,
+   "end": 66.972
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 66.972,
+   "end": 87.69
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 87.69,
+   "end": 105.272
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 105.272,
+   "end": 113.711
+  }
+ ],
+ "made_at": "2026-12-26T08:16:04"
+}

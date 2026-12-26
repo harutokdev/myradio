@@ -1,0 +1,360 @@
+{
+ "title": "ローカル画像編集と軽量化ツールが話題",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月十一日金曜日の朝のニュースをお届けします。",
+   "show": "おはようございます、ものラジオです。12月11日金曜日の朝のニュースをお届けします。"
+  },
+  {
+   "say": "今日は五本、画像編集からキャドまで盛りだくさんです。",
+   "show": "今日は5本、画像編集からCADまで盛りだくさんです。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Ideogram 4.6 Dev公開",
+   "points": [
+    "繰り返し編集に強い9.3B",
+    "量子化版は24GB GPU 1基",
+    "条件付きで商用利用可"
+   ],
+   "url": "https://ideogram.ai/models/4.6-dev/",
+   "lines": [
+    {
+     "say": "まずはイデオグラム四・六デブ。",
+     "show": "まずはIdeogram 4.6 Dev。"
+    },
+    {
+     "say": "指定した所だけ直して、ほかはそのまま保つ画像編集モデルの重みが公開されました。",
+     "show": "指定した所だけ直して、ほかはそのまま保つ画像編集モデルの重みが公開されました。"
+    },
+    {
+     "say": "量子化版なら、二十四ギガのジーピーユー一基で動くそうです。",
+     "show": "量子化版なら、24GBのGPU 1基で動くそうです。"
+    }
+   ],
+   "details": [
+    "画像の指定箇所を変えながら他の要素を維持することを重視したモデルです。最大4096×4096、12ステップの推論に対応します。",
+    "重みはBF16が38GB、FP8が21GB、NF4が14GBです。量子化版は24GB GPU 1基で動作すると開発元は説明しています。",
+    "独自ライセンスで、年商100万ドル未満などの条件付きで商用利用できます。ホスティング提供には別契約が必要です。"
+   ],
+   "link": {
+    "url": "https://ideogram.ai/models/4.6-dev/",
+    "title": "Ideogram 4.6 Dev: Open-Weights Image Editing Model | Ideogram",
+    "site": "Ideogram",
+    "description": "Ideogram 4.6 Dev is an open 9.3B image editing model. Download the bf16, fp8 or nf4 weights, run it on one 24 GB GPU and use it free under $1M a year.",
+    "image": "https://storage.googleapis.com/ideogram-static/website/images/ba16d402d8d0b906.jpeg",
+    "icon": "https://ideogram.ai/favicon.png?v=new-brand-20261020"
+   }
+  },
+  {
+   "label": "Voxwerkで部品を軽量化",
+   "points": [
+    "積層方向の強度差を考慮",
+    "39種類の材料プロファイル",
+    "Apache-2.0でGPU不要"
+   ],
+   "url": "https://fabscene.com/new/make/voxwerk-fff-3d-printing-topology-optimization-free-software/",
+   "lines": [
+    {
+     "say": "続いてボックスヴェルク。",
+     "show": "続いてVoxwerk。"
+    },
+    {
+     "say": "積層方向の強度差まで考えて、部品を軽くしてくれる最適化ツールです。",
+     "show": "積層方向の強度差まで考えて、部品を軽くしてくれる最適化ツールです。"
+    },
+    {
+     "say": "アパッチ二・〇で、ジーピーユーもいりません。",
+     "show": "Apache-2.0で、GPUもいりません。"
+    }
+   ],
+   "details": [
+    "固定面と荷重面を指定して材料を減らします。積層方向の強度差やオーバーハングを考慮し、造形方向の候補も評価します。",
+    "Bambu LabとPolymakerの39種類の材料プロファイルを備え、STL・STEPへ出力できます。",
+    "ただし開発段階で、現状はほぼ100%充填が前提です。強度は実物で検証する必要があります。"
+   ],
+   "link": {
+    "url": "https://fabscene.com/new/make/voxwerk-fff-3d-printing-topology-optimization-free-software/",
+    "title": "3Dプリント部品から力のかからない部分を削るソフト「Voxwerk」、個人が公開 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "3Dプリントで作る部品から、荷重を受けていない部分を削って軽くするソフト「Voxwerk」を、ProfessorHunter氏がGitHubで公開した。FFF方式で層と層の間が弱いことと、サポートの少ない形かどうかを計算に入れる。Windows・Linux対応で、ライセンスはApache-2.0。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-91.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  },
+  {
+   "label": "Solid Edge 2027登場",
+   "points": [
+    "エージェントモードを追加",
+    "メッシュ作成を省いた解析",
+    "編集時間は最大50%短縮"
+   ],
+   "url": "https://blogs.sw.siemens.com/solidedge/whats-new-in-designcenter-solid-edge-2027/",
+   "lines": [
+    {
+     "say": "お次はシーメンスのソリッドエッジ二〇二七。",
+     "show": "お次はSiemensのSolid Edge 2027。"
+    },
+    {
+     "say": "自然言語で頼むと、複数の作業をまとめて進めてくれるエージェントモードが加わりました。",
+     "show": "自然言語で頼むと、複数の作業をまとめて進めてくれるエージェントモードが加わりました。"
+    }
+   ],
+   "details": [
+    "Design Copilotに追加され、自然言語の指示で複数工程を実行できます。図面作成や複製も自動化します。",
+    "Simcenter Simsolidとの連携で、メッシュ作成や形状簡略化を省いた構造解析が可能になりました。",
+    "これは開発元の公称値です。個人向け無償版に新機能が含まれるかは未確認です。"
+   ],
+   "link": {
+    "url": "https://blogs.sw.siemens.com/solidedge/whats-new-in-designcenter-solid-edge-2027/",
+    "title": "What’s New in Designcenter Solid Edge 2027 | Designcenter Solid Edge",
+    "site": "Solid Edge",
+    "description": "With the launch of Designcenter Solid Edge 2027, we’re publishing a series of blogs to spotlight the release’s most exciting new features and enhancements. In",
+    "image": "https://blogs.sw.siemens.com/wp-content/uploads/sites/8/2026/10/DcSE27-Marti-hero-v2-2-1-1-1280x720.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "M5StackがPocketJS対応",
+   "points": [
+    "TypeScriptでネイティブUI",
+    "WebViewなしで描画",
+    "既存ファームとUIを分離"
+   ],
+   "url": "https://shop.m5stack.com/blogs/news/m5stack-tab5-and-corep4x-now-support-pocketjs-for-native-typescript-ui",
+   "lines": [
+    {
+     "say": "マイコンの話もどうぞ。",
+     "show": "マイコンの話もどうぞ。"
+    },
+    {
+     "say": "エムファイブスタックのタブファイブで、タイプスクリプトの画面が動かせるポケットジェーエスに対応しました。",
+     "show": "M5StackのTab5で、TypeScriptの画面が動かせるPocketJSに対応しました。"
+    },
+    {
+     "say": "ウェブビューなしで描くのが面白いところです。",
+     "show": "WebViewなしで描くのが面白いところです。"
+    }
+   ],
+   "details": [
+    "Tab5とCoreP4XでMITライセンスのPocketJSが使えるようになりました。SolidやVue Vaporなどの記法とFlexboxを利用できます。",
+    "QuickJSとRustの描画エンジンにより、WebViewなしで画面を描画します。",
+    "既存のファームウェアがハードウェアを管理し、UIを分離できます。個別ボードとの統合には検証が必要です。"
+   ],
+   "link": {
+    "url": "https://shop.m5stack.com/blogs/news/m5stack-tab5-and-corep4x-now-support-pocketjs-for-native-typescript-ui",
+    "title": "M5Stack Tab5 and CoreP4X Now Support PocketJS for Native TypeScript UI",
+    "site": "M5Stack-Store",
+    "description": "December 9, 2026 — M5Stack’s software ecosystem is expanding with PocketJS, the open-source native UI runtime from Pocket Nexus. PocketJS now supports the M5Stack Tab5 and CoreP4X, giving developers a",
+    "image": "http://shop.m5stack.com/cdn/shop/articles/6a0f48436f03bf48e8c7f28f9f150b4c_dc01167f-9055-4253-8b30-a37f81f92569_1200x1200.jpg?v=1796634836",
+    "icon": null
+   }
+  },
+  {
+   "label": "GenDrawer 作図AI",
+   "points": [
+    "紙・PDF図面をCADに変換",
+    "座標はプログラムで計算",
+    "3Dから2D図面を生成"
+   ],
+   "url": "https://jinbay.co.jp/news/20261207",
+   "lines": [
+    {
+     "say": "最後は国産のジェンドロワー作図エーアイ。",
+     "show": "最後は国産のGenDrawer 作図AI。"
+    },
+    {
+     "say": "紙やピーディーエフの図面を読み取って、ディーエックスエフやステップで出力します。",
+     "show": "紙やPDFの図面を読み取って、DXFやSTEPで出力します。"
+    },
+    {
+     "say": "座標はプログラムで計算するのが特徴です。",
+     "show": "座標はプログラムで計算するのが特徴です。"
+    }
+   ],
+   "details": [
+    "AIで図面の寸法と形状を読み、DXFやSTEPを出力します。提供開始は12月1日です。",
+    "AIの認識能力と決定論的な幾何計算を分けた実用例です。",
+    "3Dモデルから投影図と寸法を生成する2D図面化にも対応します。寸法不足などは要確認として残ります。"
+   ],
+   "link": {
+    "url": "https://jinbay.co.jp/news/20261207",
+    "title": "図面AI「GenDrawer」から作図に特化した「GenDrawer 作図AI」を提供開始 〜紙やPDFの図面を、使えるCADデータに〜 | ジンベイ株式会社",
+    "site": "ジンベイ株式会社",
+    "description": "自社の図面1〜3組で試せる「無料図面診断」を受付中ジンベイ株式会社（本社：神奈川県横浜市、代表取締役：上田英介）は、図面AI「ジンベイ GenDrawer」から、作図に特化した「ジンベイ GenDrawer 作図AI」の提供を開始しました。",
+    "image": "https://jinbay.co.jp/images/og/site.png",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、ボックスヴェルクとポケットジェーエスです。",
+   "show": "今日の注目は、VoxwerkとPocketJSです。"
+  },
+  {
+   "say": "強度を考えた軽量化と、マイコンのウェブ風な画面づくり、気になりますね。それではまた、ものラジオでした。",
+   "show": "強度を考えた軽量化と、マイコンのWeb風な画面づくり、気になりますね。それではまた、ものラジオでした。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-11",
+ "lang": "ja",
+ "seconds": 84.95,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.935,
+   "show": "おはようございます、ものラジオです。12月11日金曜日の朝のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 7.185,
+   "end": 10.664,
+   "show": "今日は5本、画像編集からCADまで盛りだくさんです。",
+   "part": 0
+  },
+  {
+   "start": 11.714,
+   "end": 13.881,
+   "show": "まずはIdeogram 4.6 Dev。",
+   "part": 1
+  },
+  {
+   "start": 14.131,
+   "end": 20.257,
+   "show": "指定した所だけ直して、ほかはそのまま保つ画像編集モデルの重みが公開されました。",
+   "part": 1
+  },
+  {
+   "start": 20.507,
+   "end": 24.636,
+   "show": "量子化版なら、24GBのGPU 1基で動くそうです。",
+   "part": 1
+  },
+  {
+   "start": 25.686,
+   "end": 27.087,
+   "show": "続いてVoxwerk。",
+   "part": 2
+  },
+  {
+   "start": 27.337,
+   "end": 32.616,
+   "show": "積層方向の強度差まで考えて、部品を軽くしてくれる最適化ツールです。",
+   "part": 2
+  },
+  {
+   "start": 32.866,
+   "end": 36.043,
+   "show": "Apache-2.0で、GPUもいりません。",
+   "part": 2
+  },
+  {
+   "start": 37.093,
+   "end": 40.142,
+   "show": "お次はSiemensのSolid Edge 2027。",
+   "part": 3
+  },
+  {
+   "start": 40.392,
+   "end": 46.332,
+   "show": "自然言語で頼むと、複数の作業をまとめて進めてくれるエージェントモードが加わりました。",
+   "part": 3
+  },
+  {
+   "start": 47.382,
+   "end": 49.027,
+   "show": "マイコンの話もどうぞ。",
+   "part": 4
+  },
+  {
+   "start": 49.277,
+   "end": 55.484,
+   "show": "M5StackのTab5で、TypeScriptの画面が動かせるPocketJSに対応しました。",
+   "part": 4
+  },
+  {
+   "start": 55.734,
+   "end": 58.516,
+   "show": "WebViewなしで描くのが面白いところです。",
+   "part": 4
+  },
+  {
+   "start": 59.566,
+   "end": 62.151,
+   "show": "最後は国産のGenDrawer 作図AI。",
+   "part": 5
+  },
+  {
+   "start": 62.401,
+   "end": 67.389,
+   "show": "紙やPDFの図面を読み取って、DXFやSTEPで出力します。",
+   "part": 5
+  },
+  {
+   "start": 67.639,
+   "end": 70.549,
+   "show": "座標はプログラムで計算するのが特徴です。",
+   "part": 5
+  },
+  {
+   "start": 71.599,
+   "end": 74.95,
+   "show": "今日の注目は、VoxwerkとPocketJSです。",
+   "part": 6
+  },
+  {
+   "start": 75.2,
+   "end": 82.905,
+   "show": "強度を考えた軽量化と、マイコンのWeb風な画面づくり、気になりますね。それではまた、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 11.714
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.714,
+   "end": 25.686
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 25.686,
+   "end": 37.093
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 37.093,
+   "end": 47.382
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 47.382,
+   "end": 59.566
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 59.566,
+   "end": 71.599
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 71.599,
+   "end": 84.955
+  }
+ ],
+ "made_at": "2026-12-11T06:11:45"
+}

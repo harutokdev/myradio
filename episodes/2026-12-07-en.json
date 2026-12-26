@@ -1,0 +1,356 @@
+{
+ "title": "A Morning with MiniMax M4 and CircuitPlan",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. It's Monday, December seventh.",
+   "show": "Good morning, and welcome to Mono Radio. It's Monday, December 7."
+  },
+  {
+   "say": "We've got five stories lined up for you today.",
+   "show": "We've got five stories lined up for you today."
+  }
+ ],
+ "news": [
+  {
+   "label": "MiniMax M4 Announced",
+   "points": [
+    "2.74 trillion parameters in total",
+    "CAD-built robot dog, 3,000+ parts",
+    "Weights due within a few weeks"
+   ],
+   "details": [
+    "It's a multimodal model with 66 billion active parameters and a one million token context window.",
+    "The demo also showed exploded views built with tools like Blender and Three.js.",
+    "It isn't public yet. The demo was picked by the developer, and manufacturability hasn't been verified."
+   ],
+   "lines": [
+    {
+     "say": "First, from China: MiniMax M4 has been announced.",
+     "show": "First, from China: MiniMax M4 has been announced."
+    },
+    {
+     "say": "It designed a robot dog with more than three thousand parts, all in CAD.",
+     "show": "It designed a robot dog with more than 3,000 parts, all in CAD."
+    },
+    {
+     "say": "Building even the mechanisms in code is a fun idea.",
+     "show": "Building even the mechanisms in code is a fun idea."
+    }
+   ],
+   "url": "https://www.minimax.io/blog/m4",
+   "link": {
+    "url": "https://www.minimax.io/blog/m4",
+    "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
+    "site": "MiniMax",
+    "description": "Allow us to introduce MiniMax M4. Natively multimodal with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1-million-token context window, it is the most intelligent mode",
+    "image": "https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp",
+    "icon": "https://www.minimax.io/favicon.ico"
+   }
+  },
+  {
+   "label": "CircuitPlan",
+   "points": [
+    "Wiring steps from a schematic photo",
+    "Reads KiCad and LTspice files too",
+    "Released under the MIT license"
+   ],
+   "details": [
+    "Claude extracts parts and connections from a photo, then placement and wiring are decided after the user confirms.",
+    "Files can be loaded right in the browser, with no AI involved.",
+    "For now it supports an 830-hole breadboard. It's an early version, and electrical correctness isn't guaranteed."
+   ],
+   "lines": [
+    {
+     "say": "Next, some electronics. CircuitPlan turns a photo of a schematic into breadboard wiring steps.",
+     "show": "Next, some electronics. CircuitPlan turns a schematic photo into breadboard wiring steps."
+    },
+    {
+     "say": "AI handles the recognition and fixed rules handle the layout. Splitting the roles like that is really practical.",
+     "show": "AI handles recognition and fixed rules handle layout. Splitting the roles is really practical."
+    }
+   ],
+   "url": "https://github.com/boraiks/circuitplan.com#what-it-does",
+   "link": {
+    "url": "https://github.com/boraiks/circuitplan.com#what-it-does",
+    "title": "GitHub - boraiks/circuitplan.com: Snap your schematic. Build it on a breadboard, step by step.",
+    "site": "GitHub",
+    "description": "Snap your schematic. Build it on a breadboard, step by step. - boraiks/circuitplan.com",
+    "image": "https://opengraph.githubassets.com/f2d6beff2fb8409283a1996545aa505be0184a1b95b1125b478497704a6efe09/boraiks/circuitplan.com",
+    "icon": null
+   }
+  },
+  {
+   "label": "Fujitsu Unveils PHOTON",
+   "points": [
+    "About ten times the inference throughput",
+    "A homegrown 35B model announced",
+    "Could cut running costs"
+   ],
+   "details": [
+    "That result comes from a test processing about one million tokens of long text in parallel. It doesn't mean every single response is ten times faster.",
+    "Kozuchi PHOTON 35B A3B was trained from scratch, and trials with customers have begun.",
+    "It's promising for long-text RAG and in-house corporate AI. A public release of the weights hasn't been confirmed."
+   ],
+   "lines": [
+    {
+     "say": "Now to Japan, where Fujitsu has announced a new technology called PHOTON.",
+     "show": "Now to Japan, where Fujitsu has announced a new technology called PHOTON."
+    },
+    {
+     "say": "They say it handles long text about ten times faster in throughput.",
+     "show": "They say it handles long text with about ten times the throughput."
+    },
+    {
+     "say": "A homegrown model built on the same approach was announced alongside it.",
+     "show": "A homegrown model built on the same approach was announced alongside it."
+    }
+   ],
+   "url": "https://global.fujitsu/ja-JP/pr/news/2026/12/04-02",
+   "link": {
+    "url": "https://www.techno-edge.net/article/2026/12/04/5904.html",
+    "title": "富士通が推論処理を約10倍に高速化する「Kozuchi PHOTON」発表、既存のLLMを変換してGPUサーバー10台分を1台に | テクノエッジ TechnoEdge",
+    "site": "テクノエッジ TechnoEdge",
+    "description": "富士通は、既存のLLMを変換して推論処理を約10倍に高速化するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」を発表しました。12月4日から顧客との実証実験を開始します。",
+    "image": "https://www.techno-edge.net/imgs/ogp_f/36394.jpg",
+    "icon": "https://www.techno-edge.net/base/images/touch-icon-180.png?__=2026071401",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://global.fujitsu/ja-JP/pr/news/2026/12/04-02",
+    "error": "HTTPError",
+    "status": 429
+   }
+  },
+  {
+   "label": "Ash: AI for Robots",
+   "points": [
+    "Pi zero point five shrunk by about 60%",
+    "221 to 230 ms on Jetson 8GB",
+    "Roughly halved on an RTX 5080 too"
+   ],
+   "details": [
+    "Multiverse Computing has released Ash-Droid and Ash-Libero.",
+    "That's a single inference using TensorRT on the Orin Nano Super, with peak memory around 2.9 gigabytes.",
+    "According to the developer, inference time and memory use are nearly halved compared with the original model."
+   ],
+   "lines": [
+    {
+     "say": "Here's one for robot fans. Multiverse Computing has released Ash, an AI model for robots.",
+     "show": "Here's one for robot fans. Multiverse Computing has released Ash, an AI model for robots."
+    },
+    {
+     "say": "It's great that it runs on an eight gigabyte Jetson, with no cloud needed.",
+     "show": "It's great that it runs on an 8GB Jetson, with no cloud needed."
+    }
+   ],
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "link": {
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "site": "huggingface.co",
+    "description": "A Blog post by Multiverse Computing on Hugging Face",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "ESP32 Pinball Machine",
+   "points": [
+    "One ESP32 drives nine solenoids",
+    "About 150 3D-printed parts",
+    "STLs and wiring tables released"
+   ],
+   "details": [
+    "Sensors, score display, lights and sound are all run by a single ESP32.",
+    "The playfield is about 406 by 760 millimeters and supports multiball games.",
+    "The CAD generation scripts and firmware are public. The model data is non-commercial, and the firmware is MIT licensed."
+   ],
+   "lines": [
+    {
+     "say": "Last up, 3D printing. A tabletop pinball machine has been built around a single ESP32.",
+     "show": "Last up, 3D printing. A tabletop pinball machine has been built around a single ESP32."
+    },
+    {
+     "say": "Nine solenoids and about a hundred and fifty parts. It's impressively full-featured.",
+     "show": "Nine solenoids and about 150 parts. It's impressively full-featured."
+    }
+   ],
+   "url": "https://github.com/JackHillmann/tabletop-pinball#where-to-start",
+   "link": {
+    "url": "https://github.com/JackHillmann/tabletop-pinball#where-to-start",
+    "title": "GitHub - JackHillmann/tabletop-pinball: A fully playable 3D-printed tabletop pinball machine: printed flippers, slings, saucer, spinner, ramp and trough, 9 sole",
+    "site": "GitHub",
+    "description": "A fully playable 3D-printed tabletop pinball machine: printed flippers, slings, saucer, spinner, ramp and trough, 9 solenoids, one ESP32 - JackHillmann/tabletop-pinball",
+    "image": "https://opengraph.githubassets.com/08e5d1858cf36afff87fff39bd4d9477208122ee6636b9a355be9fb3a462c0bd/JackHillmann/tabletop-pinball",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights were CircuitPlan and MiniMax M4.",
+   "show": "Today's highlights were CircuitPlan and MiniMax M4."
+  },
+  {
+   "say": "I love the ideas of splitting up roles and building things in code.",
+   "show": "I love the ideas of splitting up roles and building things in code."
+  },
+  {
+   "say": "Alright, have a great day out there.",
+   "show": "Alright, have a great day out there."
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-07",
+ "lang": "en",
+ "seconds": 86.18,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.144,
+   "show": "Good morning, and welcome to Mono Radio. It's Monday, December 7.",
+   "part": 0
+  },
+  {
+   "start": 5.394,
+   "end": 8.018,
+   "show": "We've got five stories lined up for you today.",
+   "part": 0
+  },
+  {
+   "start": 9.068,
+   "end": 12.439,
+   "show": "First, from China: MiniMax M4 has been announced.",
+   "part": 1
+  },
+  {
+   "start": 12.689,
+   "end": 17.126,
+   "show": "It designed a robot dog with more than 3,000 parts, all in CAD.",
+   "part": 1
+  },
+  {
+   "start": 17.376,
+   "end": 20.661,
+   "show": "Building even the mechanisms in code is a fun idea.",
+   "part": 1
+  },
+  {
+   "start": 21.711,
+   "end": 27.834,
+   "show": "Next, some electronics. CircuitPlan turns a schematic photo into breadboard wiring steps.",
+   "part": 2
+  },
+  {
+   "start": 28.084,
+   "end": 35.188,
+   "show": "AI handles recognition and fixed rules handle layout. Splitting the roles is really practical.",
+   "part": 2
+  },
+  {
+   "start": 36.238,
+   "end": 40.718,
+   "show": "Now to Japan, where Fujitsu has announced a new technology called PHOTON.",
+   "part": 3
+  },
+  {
+   "start": 40.968,
+   "end": 44.616,
+   "show": "They say it handles long text with about ten times the throughput.",
+   "part": 3
+  },
+  {
+   "start": 44.866,
+   "end": 48.791,
+   "show": "A homegrown model built on the same approach was announced alongside it.",
+   "part": 3
+  },
+  {
+   "start": 49.841,
+   "end": 56.071,
+   "show": "Here's one for robot fans. Multiverse Computing has released Ash, an AI model for robots.",
+   "part": 4
+  },
+  {
+   "start": 56.321,
+   "end": 60.566,
+   "show": "It's great that it runs on an 8GB Jetson, with no cloud needed.",
+   "part": 4
+  },
+  {
+   "start": 61.616,
+   "end": 68.315,
+   "show": "Last up, 3D printing. A tabletop pinball machine has been built around a single ESP32.",
+   "part": 5
+  },
+  {
+   "start": 68.565,
+   "end": 73.493,
+   "show": "Nine solenoids and about 150 parts. It's impressively full-featured.",
+   "part": 5
+  },
+  {
+   "start": 74.543,
+   "end": 77.892,
+   "show": "Today's highlights were CircuitPlan and MiniMax M4.",
+   "part": 6
+  },
+  {
+   "start": 78.142,
+   "end": 81.982,
+   "show": "I love the ideas of splitting up roles and building things in code.",
+   "part": 6
+  },
+  {
+   "start": 82.232,
+   "end": 84.131,
+   "show": "Alright, have a great day out there.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.068
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.068,
+   "end": 21.711
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 21.711,
+   "end": 36.238
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 36.238,
+   "end": 49.841
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 49.841,
+   "end": 61.616
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 61.616,
+   "end": 74.543
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 74.543,
+   "end": 86.181
+  }
+ ],
+ "made_at": "2026-12-07T06:12:57"
+}

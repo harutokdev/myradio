@@ -1,0 +1,301 @@
+{
+ "title": "音を重ねるモデルと小さな推論、印刷の線引きの朝",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月二十五日金曜日の朝のニュースをお届けします。",
+   "show": "おはようございます、ものラジオです。12月25日金曜日の朝のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "details": [
+    "文章と画像を受け取り、文章を返します。",
+    "文脈は1,048,576トークンです。",
+    "ライセンスはTencent Hy Licenseで、ApacheやMITではありません。"
+   ],
+   "label": "Hy4.1 flash、220Bを公開",
+   "lines": [
+    {
+     "say": "まずはテンセントのエイチワイよんてんいちフラッシュです。全体二千二百億、動くのは約百二十億のパラメーターです。",
+     "show": "まずはTencentのHy4.1 flashです。全体2,200億、動くのは約120億のパラメーターです。"
+    },
+    {
+     "say": "画像も読めて、文脈は最大百万トークンです。重みは独自ライセンスで、圧縮版と一緒に公開されました。",
+     "show": "画像も読めて、文脈は最大100万トークンです。重みは独自ライセンスで、圧縮版と一緒に公開されました。"
+    }
+   ],
+   "points": [
+    "全体220B、動作時は約12B",
+    "画像入力、文脈は最大100万トークン",
+    "INT4版も同日に公開"
+   ],
+   "url": "https://gpujournal.ai/story/tencent-hy4-1-flash-open-weights-dec-24",
+   "link": {
+    "url": "https://gpujournal.ai/story/tencent-hy4-1-flash-open-weights-dec-24",
+    "title": "Tencent releases Hy4.1 flash: a 220B open-weight multimodal MoE with 12B active, a 1M context and an INT4 build on day one | GPUJournal",
+    "site": "GPUJournal",
+    "description": "Tencent released Hy4.1 flash on Dec 24, 2026 — the cost tier of its Hy line rebuilt: 220 billion total parameters with about 12 billion active per token…",
+    "image": "https://gpujournal.ai/assets/og-image.png",
+    "icon": "https://gpujournal.ai/favicon.ico"
+   }
+  },
+  {
+   "details": [
+    "文章で音とタイミングを指定します。",
+    "有料プランのウェブとデスクトップで展開中です。",
+    "APIではまだ使えません。"
+   ],
+   "label": "ChatGPTとCodex、音を重ねる",
+   "lines": [
+    {
+     "say": "次はオープンエーアイの音生成です。効果音や環境音、器楽、台本の声を、ステレオで重ねられます。",
+     "show": "次はOpenAIの音生成です。効果音や環境音、器楽、台本の声を、ステレオで重ねられます。"
+    },
+    {
+     "say": "有料プランのウェブとデスクトップで展開中です。歌や声の複製には対応しません。",
+     "show": "有料プランのウェブとデスクトップで展開中です。歌や声の複製には対応しません。"
+    }
+   ],
+   "points": [
+    "効果音・環境音・器楽・台本の声",
+    "ステレオで重ねて調整",
+    "歌と声の複製は非対応"
+   ],
+   "url": "https://latent.tokyo/en/articles/2026-12-24-openai-sound",
+   "link": {
+    "url": "https://latent.tokyo/en/articles/2026-12-24-openai-sound",
+    "title": "ChatGPT and Codex add a dedicated sound generation model",
+    "site": "LATENT",
+    "description": "Paid ChatGPT users can describe the sounds they want in a game or video and ask ChatGPT or Codex to layer them in stereo.",
+    "image": "https://latent.tokyo/media/14368fc3-c4ae-46e3-846b-127638843974.png",
+    "icon": "https://latent.tokyo/favicon.svg"
+   }
+  },
+  {
+   "details": [
+    "元の公式版は19.53GBです。",
+    "16GBメモリーのファンレス機で秒速102.1トークンと測定されています。",
+    "第三者の検証はまだありません。"
+   ],
+   "label": "Neutrino-2、26Bを4.8GBに",
+   "lines": [
+    {
+     "say": "三つ目はニュートリーノ・ツーです。二百六十四億の推論モデルを、よんてんはちギガバイトに圧縮しました。",
+     "show": "三つ目はNeutrino-2です。264億の推論モデルを、4.8GBに圧縮しました。"
+    },
+    {
+     "say": "会社測定では、九つの試験で元のきゅうじゅうはってんはちパーセントの精度です。第三者の検証はまだありません。",
+     "show": "会社測定では、9つの試験で元の98.8パーセントの精度です。第三者の検証はまだありません。"
+    }
+   ],
+   "points": [
+    "264億パラメーターを4.8GBへ",
+    "9試験で精度98.8パーセント維持と発表",
+    "数値は会社の測定"
+   ],
+   "url": "https://www.notebookcheck.net/26B-reasoning-model-squeezed-into-4-8-GB-runs-on-a-fanless-MacBook-Air.1487762.0.html",
+   "link": {
+    "url": "https://www.notebookcheck.net/26B-reasoning-model-squeezed-into-4-8-GB-runs-on-a-fanless-MacBook-Air.1487762.0.html",
+    "title": "26B reasoning model squeezed into 4.8 GB runs on a fanless MacBook Air",
+    "site": "Notebookcheck",
+    "description": "Fermion Research has now released Neutrino-2, a 26.4-billion-parameter reasoning model compressed to 4.8 GB. It reportedly keeps 98.8% of the original's accuracy and runs at up to 102 tokens per second on a fanless MacBook Air with 16 GB of RAM.",
+    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Neutrino-2.png",
+    "icon": "https://www.notebookcheck.net/fileadmin/templates/nbc_v5/images/logo_nbc_small_shaded_interior_white.svg"
+   }
+  },
+  {
+   "details": [
+    "2026年度国防権限法の条項を実施する覚書です。",
+    "情報・電子戦などに限った例外があります。",
+    "一般向けの販売禁止ではありません。"
+   ],
+   "label": "米国防総省、中国製3Dプリンターを禁じる",
+   "lines": [
+    {
+     "say": "四つ目はアメリカ国防総省のスリーディープリンター調達です。中国など四か国製の購入を禁じました。",
+     "show": "四つ目はアメリカ国防総省の3Dプリンター調達です。中国など4か国製の購入を禁じました。"
+    },
+    {
+     "say": "バンブーラボやクリアリティ、エレグーも対象です。期限はなく、一般的な免除もありません。",
+     "show": "Bambu LabやCreality、Elegooも対象です。期限はなく、一般的な免除もありません。"
+    }
+   ],
+   "points": [
+    "中国など4か国製が対象",
+    "Bambu Labなども購入不可",
+    "期限なし、一般的免除なし"
+   ],
+   "url": "https://zot.news/article/pentagon-bans-us-military-buying-chinese-3d-printers-zc0xk",
+   "link": {
+    "url": "https://zot.news/article/pentagon-bans-us-military-buying-chinese-3d-printers-zc0xk",
+    "title": "Pentagon bans US military from buying Chinese 3D printers",
+    "site": "Zotpaper",
+    "description": "The US Department of Defense has banned military agencies from buying 3D printers made in China, Russia, Iran and North Korea, according to a memo…",
+    "image": "https://zot.news/article/pentagon-bans-us-military-buying-chinese-3d-printers-zc0xk/opengraph-image",
+    "icon": "https://zot.news/favicon.ico?3ee908dc8e7a9e27"
+   }
+  },
+  {
+   "details": [
+    "ESP32-S3を載せた開発用端末です。",
+    "マイクとスピーカーも内蔵します。",
+    "ArduinoやESP-IDFに対応します。"
+   ],
+   "label": "T-Deck Max、無線を詰めた手のひら端末",
+   "lines": [
+    {
+     "say": "最後はリリーゴーのティーデック・マックスです。ローラとフォージー、ジーピーエスを手のひら端末に詰めました。",
+     "show": "最後はLILYGOのT-Deck Maxです。LoRaと4G、GPSを手のひら端末に詰めました。"
+    },
+    {
+     "say": "さんてんいちインチの電子ペーパーと物理キーボード付きです。価格はひゃくきゅうてんはちななドルで、初回分は売り切れ表示です。",
+     "show": "3.1インチの電子ペーパーと物理キーボード付きです。価格は109.87ドルで、初回分は売り切れ表示です。"
+    }
+   ],
+   "points": [
+    "LoRaと4G、GPSを内蔵",
+    "3.1インチ電子ペーパーと物理キー",
+    "109.87ドル、初回分は売り切れ表示"
+   ],
+   "url": "https://circuitdigest.com/news/lilygo-t-deck-max-packs-esp32-s3-lora-4g-lte-and-e-paper-touch-into-a-110-handheld",
+   "link": {
+    "url": "https://circuitdigest.com/news/lilygo-t-deck-max-packs-esp32-s3-lora-4g-lte-and-e-paper-touch-into-a-110-handheld",
+    "title": "LILYGO T-Deck Max Packs ESP32-S3, LoRa, 4G LTE and E-Paper Touch Into a $110 Handheld",
+    "site": "Circuit Digest",
+    "description": "Discover the LILYGO T-Deck Max, an all-in-one ESP32-S3 handheld with LoRa, 4G LTE, GPS, and e-paper touchscreen for off-grid developers.",
+    "image": "https://circuitdigest.com/sites/default/files/circuitdigest_news_images/lilygo-t-deck-max-packs-esp32-s3-lora-4g-lte-and-e-paper-touch-into-a-110-handheld.jpg",
+    "icon": "https://circuitdigest.com/sites/default/files/logocd_fevicon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、無線を詰め込んだティーデック・マックスです。それではまた、ものラジオでした。",
+   "show": "今日の注目は、無線を詰め込んだT-Deck Maxです。それではまた、ものラジオでした。"
+  }
+ ],
+ "highlight": 4,
+ "format": "monoradio/news-1",
+ "date": "2026-12-25",
+ "lang": "ja",
+ "seconds": 112.71,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 8.152,
+   "show": "おはようございます、ものラジオです。12月25日金曜日の朝のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 9.202,
+   "end": 18.717,
+   "show": "まずはTencentのHy4.1 flashです。全体2,200億、動くのは約120億のパラメーターです。",
+   "part": 1
+  },
+  {
+   "start": 18.967,
+   "end": 28.748,
+   "show": "画像も読めて、文脈は最大100万トークンです。重みは独自ライセンスで、圧縮版と一緒に公開されました。",
+   "part": 1
+  },
+  {
+   "start": 29.798,
+   "end": 39.345,
+   "show": "次はOpenAIの音生成です。効果音や環境音、器楽、台本の声を、ステレオで重ねられます。",
+   "part": 2
+  },
+  {
+   "start": 39.595,
+   "end": 46.368,
+   "show": "有料プランのウェブとデスクトップで展開中です。歌や声の複製には対応しません。",
+   "part": 2
+  },
+  {
+   "start": 47.418,
+   "end": 55.759,
+   "show": "三つ目はNeutrino-2です。264億の推論モデルを、4.8GBに圧縮しました。",
+   "part": 3
+  },
+  {
+   "start": 56.009,
+   "end": 64.937,
+   "show": "会社測定では、9つの試験で元の98.8パーセントの精度です。第三者の検証はまだありません。",
+   "part": 3
+  },
+  {
+   "start": 65.987,
+   "end": 74.243,
+   "show": "四つ目はアメリカ国防総省の3Dプリンター調達です。中国など4か国製の購入を禁じました。",
+   "part": 4
+  },
+  {
+   "start": 74.493,
+   "end": 82.227,
+   "show": "Bambu LabやCreality、Elegooも対象です。期限はなく、一般的な免除もありません。",
+   "part": 4
+  },
+  {
+   "start": 83.277,
+   "end": 91.757,
+   "show": "最後はLILYGOのT-Deck Maxです。LoRaと4G、GPSを手のひら端末に詰めました。",
+   "part": 5
+  },
+  {
+   "start": 92.007,
+   "end": 101.735,
+   "show": "3.1インチの電子ペーパーと物理キーボード付きです。価格は109.87ドルで、初回分は売り切れ表示です。",
+   "part": 5
+  },
+  {
+   "start": 102.785,
+   "end": 110.657,
+   "show": "今日の注目は、無線を詰め込んだT-Deck Maxです。それではまた、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.202
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.202,
+   "end": 29.798
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 29.798,
+   "end": 47.418
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 47.418,
+   "end": 65.987
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 65.987,
+   "end": 83.277
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 83.277,
+   "end": 102.785
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 102.785,
+   "end": 112.707
+  }
+ ],
+ "made_at": "2026-12-26T08:35:36"
+}

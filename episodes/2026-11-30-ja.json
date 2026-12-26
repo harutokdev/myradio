@@ -1,0 +1,360 @@
+{
+ "title": "積層もAI空間も！3D制作が広がる朝",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。11月30日月曜日です。",
+   "show": "おはようございます、ものラジオです。11月30日月曜日です。"
+  },
+  {
+   "say": "今日はエーアイとスリーディーの話題を、5本お届けします。",
+   "show": "今日はAIと3Dの話題を、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Liquid AI 判定モデル",
+   "points": [
+    "選択肢ごとの確率を返す",
+    "27モデル中で首位タイ",
+    "画像や音声からも抽出"
+   ],
+   "url": "https://timesof.ai/2026/11/liquid-ai-d1-3-ultra-ties-bison-31b-decision-index-60-percent-cheaper",
+   "lines": [
+    {
+     "say": "まずはエーアイから。リキッドエーアイが、判定が得意なディーワンポイントスリーウルトラを公開しました。",
+     "show": "まずはAIから。Liquid AIが、判定が得意なd1.3-ultraを公開しました。"
+    },
+    {
+     "say": "文章ではなく、選択肢ごとの確率を返すのが面白いところです。",
+     "show": "文章ではなく、選択肢ごとの確率を返すのが面白いところです。"
+    },
+    {
+     "say": "独立評価では、27モデル中の首位タイです。",
+     "show": "独立評価では、27モデル中の首位タイです。"
+    }
+   ],
+   "details": [
+    "文章を生成する代わりに、入力に対する選択肢ごとの確率を返す意思決定モデルです。",
+    "独立評価機関Artificial Analysisで76点、入力100万トークン当たり0.042ドルと掲載されています。",
+    "画像や音声からの日付・数値抽出や、音声区間の特定にも対応すると発表されています。"
+   ],
+   "link": {
+    "url": "https://timesof.ai/2026/11/liquid-ai-d1-3-ultra-ties-bison-31b-decision-index-60-percent-cheaper",
+    "title": "Liquid AI's d1.3-ultra Ties Bison 31B on the Decision Index at 60% Lower Cost",
+    "site": "Times of AI",
+    "description": "Artificial Analysis scores Liquid AI's d1.3-ultra 76, tied with Bison 31B at 60% lower cost per task. Liquid's audio.",
+    "image": "https://cdn.timesof.ai/covers/2026/11/liquid-ai-d1-3-ultra-ties-bison-31b-decision-index-60-percent-cheaper-v2.jpg?w=1200&q=80",
+    "icon": "https://timesof.ai/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "Arrival.Space 国内展開",
+   "points": [
+    "ホロラボが国内販売を担当",
+    "指示で3Dモデルを生成",
+    "XR Kaigiで事例紹介"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000162.000023638.html",
+   "lines": [
+    {
+     "say": "続いてはスリーディー空間づくり。ホロラボが、アライバルスペースの国内展開を始めました。",
+     "show": "続いては3D空間づくり。ホロラボが、Arrival.Spaceの国内展開を始めました。"
+    },
+    {
+     "say": "言葉で指示するだけで、スリーディーモデルやアニメーションを置けるそうです。",
+     "show": "言葉で指示するだけで、3Dモデルやアニメーションを置けるそうです。"
+    }
+   ],
+   "details": [
+    "オーストリアのStratum1と提携し、国内販売・技術支援を担当します。",
+    "AIエージェントへの指示で3Dモデルやアニメーションを生成・配置でき、対話型NPCも組み込めます。",
+    "12月1〜2日のXR Kaigi展示で、国内クリエイターの制作事例も紹介予定です。"
+   ],
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000162.000023638.html",
+    "title": "ホロラボとArrival.Spaceがパートナーシップを締結し、日本のエンタープライズ向けに「The Agentic 3D Web」を展開",
+    "site": "プレスリリース・ニュースリリ\u0000ース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社ホロラボのプレスリリース（2026年11月27日 12時00分）ホロラボとArrival.Spaceがパートナーシップを締結し、日本のエンタープライズ向けに「The Agentic 3D Web」を展開",
+    "image": "https://prcdn.freetls.fastly.net/release_image/23638/162/23638-162-f5a8ae8b451cafe7eefb9ea13b21425a-1706x987.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "FDMfier 1.1.1",
+   "points": [
+    "積層痕を編集可能なメッシュに",
+    "壁やインフィルを統合",
+    "Blender 5.2 LTS以降"
+   ],
+   "url": "https://extensions.blender.org/add-ons/fdmfier/versions/",
+   "lines": [
+    {
+     "say": "次はブレンダーのアドオン、エフディーエムファイアーの更新です。",
+     "show": "次はBlenderのアドオン、FDMfierの更新です。"
+    },
+    {
+     "say": "積層痕や内部の充填を、編集できるメッシュで作れます。",
+     "show": "積層痕や内部の充填を、編集できるメッシュで作れます。"
+    },
+    {
+     "say": "しかも無料なのが嬉しいですね。",
+     "show": "しかも無料なのが嬉しいですね。"
+    }
+   ],
+   "details": [
+    "積層痕、内部充填、サポートなどを編集可能なメッシュとして生成する無料アドオンです。",
+    "壁・インフィル・上下表面を一度に統合でき、ジャイロイドなどの充填パターンや断面表示も改善されました。",
+    "Apple Silicon Mac、Windows、Linux向けに配布されています。"
+   ],
+   "link": {
+    "url": "https://extensions.blender.org/add-ons/fdmfier/versions/",
+    "title": "Blender Extensions",
+    "site": "Blender Extensions",
+    "description": "Blender Extensions is a web based service developed by Blender Foundation that allows people to share open source add-ons for Blender.",
+    "image": "https://extensions.blender.org/static/common/images/extensions-website-og-image-placeholder.jpg",
+    "icon": "https://extensions.blender.org/static/icons/apple-touch-icon.1131f253faf5.png"
+   }
+  },
+  {
+   "label": "OrcaSlicer 2.5.3",
+   "points": [
+    "多色印刷の材料浪費を修正",
+    "時間推定の誤差を改善",
+    "新プロファイルを追加"
+   ],
+   "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3",
+   "lines": [
+    {
+     "say": "スライサーも更新です。オルカスライサー2.5.3が出ました。",
+     "show": "スライサーも更新です。OrcaSlicer 2.5.3が出ました。"
+    },
+    {
+     "say": "多色印刷で余分な材料が出てしまう不具合が直っています。",
+     "show": "多色印刷で余分な材料が出てしまう不具合が直っています。"
+    },
+    {
+     "say": "時間の推定のずれも改善されました。",
+     "show": "時間の推定のずれも改善されました。"
+    }
+   ],
+   "details": [
+    "G-codeを閲覧しただけでフラッシュ倍率が1になり、余分な材料が排出される問題が直りました。",
+    "Bambu Lab機のArc fitting使用時の時間推定が改善されました。",
+    "Prusa MK4S MMU3などのプリンタープロファイルが追加されました。"
+   ],
+   "link": {
+    "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3",
+    "title": "Release OrcaSlicer V2.5.3 Official Release · OrcaSlicer/OrcaSlicer",
+    "site": "GitHub",
+    "description": "What's Changed\nThis is the OrcaSlicer V2.5.3 release, a maintenance update on top of 2.5.2. Thank you to everyone who reported problems with 2.5.2!\nIt fixes crashes on the Calibration tab, in the M...",
+    "image": "https://opengraph.githubassets.com/973675a679192ca9bb1e6e8539bd5ab1baa0af5d4d34f94980b0cfb8c193740c/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3",
+    "icon": null
+   }
+  },
+  {
+   "label": "約200ドルのロボットハンド",
+   "points": [
+    "12自由度の3本指ハンド",
+    "部品代は約200ドル",
+    "力を使った作業を検証"
+   ],
+   "url": "https://fabscene.com/new/news/york-dexremo-3d-printed-three-finger-force-sensing-robot-hand-t-ro/",
+   "lines": [
+    {
+     "say": "最後はロボットです。ヨーク大学などが、約200ドルのロボットハンドを作りました。",
+     "show": "最後はロボットです。York大学などが、約200ドルのロボットハンドを作りました。"
+    },
+    {
+     "say": "スリーディープリントの部品と、市販のサーボ12個でできています。",
+     "show": "3Dプリントの部品と、市販のサーボ12個でできています。"
+    },
+    {
+     "say": "安く試せるのは、研究にも心強いですね。",
+     "show": "安く試せるのは、研究にも心強いですね。"
+    }
+   ],
+   "details": [
+    "PLA製の構造部品と12個の市販サーボを使っています。",
+    "別途装着できる3軸力覚センサーは、指1本当たり約170ドルと報じられています。",
+    "画像、関節情報、指先の力を組み合わせ、物を剥がす、拭くなどの作業を検証しています。"
+   ],
+   "link": {
+    "url": "https://fabscene.com/new/news/york-dexremo-3d-printed-three-finger-force-sensing-robot-hand-t-ro/",
+    "title": "英York大など、3Dプリントで作る約3万2000円の3本指ロボットハンドを開発 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "英York大学などの研究チームが、貼り付いた物や埋まった物を取り除く作業向けの3本指ロボットハンド「DexRemo」を開発し、設計データを公開した。部品はPLAの3Dプリントで部品代約3万2000円。指先の力を手首基準にそろえると、作業の成功率が24％から83％に上がった。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/11/image-257.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、積層を表現できるエフディーエムファイアーと、言葉でスリーディー空間を作るアライバルスペースでした。",
+   "show": "今日の注目は、積層を表現できるFDMfierと、言葉で3D空間を作るArrival.Spaceでした。"
+  },
+  {
+   "say": "それではまた、ものラジオでした。",
+   "show": "それではまた、ものラジオでした。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-30",
+ "lang": "ja",
+ "seconds": 89.65,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.542,
+   "show": "おはようございます、ものラジオです。11月30日月曜日です。",
+   "part": 0
+  },
+  {
+   "start": 5.792,
+   "end": 9.329,
+   "show": "今日はAIと3Dの話題を、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 10.379,
+   "end": 16.981,
+   "show": "まずはAIから。Liquid AIが、判定が得意なd1.3-ultraを公開しました。",
+   "part": 1
+  },
+  {
+   "start": 17.231,
+   "end": 21.952,
+   "show": "文章ではなく、選択肢ごとの確率を返すのが面白いところです。",
+   "part": 1
+  },
+  {
+   "start": 22.202,
+   "end": 25.809,
+   "show": "独立評価では、27モデル中の首位タイです。",
+   "part": 1
+  },
+  {
+   "start": 26.859,
+   "end": 32.869,
+   "show": "続いては3D空間づくり。ホロラボが、Arrival.Spaceの国内展開を始めました。",
+   "part": 2
+  },
+  {
+   "start": 33.119,
+   "end": 37.55,
+   "show": "言葉で指示するだけで、3Dモデルやアニメーションを置けるそうです。",
+   "part": 2
+  },
+  {
+   "start": 38.6,
+   "end": 42.358,
+   "show": "次はBlenderのアドオン、FDMfierの更新です。",
+   "part": 3
+  },
+  {
+   "start": 42.608,
+   "end": 46.784,
+   "show": "積層痕や内部の充填を、編集できるメッシュで作れます。",
+   "part": 3
+  },
+  {
+   "start": 47.034,
+   "end": 49.097,
+   "show": "しかも無料なのが嬉しいですね。",
+   "part": 3
+  },
+  {
+   "start": 50.147,
+   "end": 54.357,
+   "show": "スライサーも更新です。OrcaSlicer 2.5.3が出ました。",
+   "part": 4
+  },
+  {
+   "start": 54.607,
+   "end": 58.713,
+   "show": "多色印刷で余分な材料が出てしまう不具合が直っています。",
+   "part": 4
+  },
+  {
+   "start": 58.963,
+   "end": 61.571,
+   "show": "時間の推定のずれも改善されました。",
+   "part": 4
+  },
+  {
+   "start": 62.621,
+   "end": 68.248,
+   "show": "最後はロボットです。York大学などが、約200ドルのロボットハンドを作りました。",
+   "part": 5
+  },
+  {
+   "start": 68.498,
+   "end": 72.546,
+   "show": "3Dプリントの部品と、市販のサーボ12個でできています。",
+   "part": 5
+  },
+  {
+   "start": 72.796,
+   "end": 76.287,
+   "show": "安く試せるのは、研究にも心強いですね。",
+   "part": 5
+  },
+  {
+   "start": 77.337,
+   "end": 85.1,
+   "show": "今日の注目は、積層を表現できるFDMfierと、言葉で3D空間を作るArrival.Spaceでした。",
+   "part": 6
+  },
+  {
+   "start": 85.35,
+   "end": 87.598,
+   "show": "それではまた、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.379
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.379,
+   "end": 26.859
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 26.859,
+   "end": 38.6
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 38.6,
+   "end": 50.147
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 50.147,
+   "end": 62.621
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 62.621,
+   "end": 77.337
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 77.337,
+   "end": 89.648
+  }
+ ],
+ "made_at": "2026-11-30T06:11:54"
+}

@@ -1,0 +1,292 @@
+{
+ "title": "安いフラッシュと会話の設計、高速印刷と無線の朝",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月二十三日水曜日の朝のニュースをお届けします。",
+   "show": "おはようございます、ものラジオです。12月23日水曜日の朝のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Kimi K3.2 Flash、安く速く",
+   "points": [
+    "文脈は100万トークン",
+    "画像と動画を入力できる",
+    "APIと重みは数週間先"
+   ],
+   "details": [
+    "Moonshot AIの初めてのFlashモデルです。",
+    "Kimiの製品へ順に届けられています。",
+    "予定価格は入力100万トークン0.30ドルです。"
+   ],
+   "url": "https://www.redeyeeagle.com/2026/12/moonshot-launches-kimi-k32-flash.html",
+   "lines": [
+    {
+     "say": "まずはムーンショットのキミ・ケーさんてんにフラッシュです。速さと安さを狙うモデルです。",
+     "show": "まずはMoonshotのKimi K3.2 Flashです。速さと安さを狙う、初めてのFlashモデルです。"
+    },
+    {
+     "say": "文脈は百万トークンで、画像と動画も受け付けます。エーピーアイと重みの公開は、数週間先の予定です。",
+     "show": "文脈は100万トークンで、画像と動画も受け付けます。APIと重みの公開は、数週間先の予定です。"
+    }
+   ],
+   "link": {
+    "url": "https://www.redeyeeagle.com/2026/12/moonshot-launches-kimi-k32-flash.html",
+    "error": "HTTPError",
+    "status": 429
+   }
+  },
+  {
+   "label": "Claude 3D Builds、会話で設計",
+   "points": [
+    "説明・写真・スケッチから設計",
+    "物理シミュレーションで試せる",
+    "STL・3MF・STEPで書き出し"
+   ],
+   "details": [
+    "CADの経験は要らないとAnthropicは言います。",
+    "強さの試験は見積もりで、実物での確認が要ります。",
+    "Pro、Max、Ultraのベータです。"
+   ],
+   "url": "https://www.datacamp.com/blog/claude-3d-builds",
+   "lines": [
+    {
+     "say": "アンソロピックはクロード・スリーディー・ビルドを始めました。説明や写真、スケッチから、実物のモデルを作ります。",
+     "show": "AnthropicはClaude 3D Buildsを始めました。説明や写真、スケッチから、実物のモデルを作ります。"
+    },
+    {
+     "say": "物理の試しや強さの見積もりもでき、エスティーエルなどで書き出せます。いまは有料プランのベータです。",
+     "show": "物理の試しや強さの見積もりもでき、STLなどで書き出せます。いまは有料プランのベータです。"
+    }
+   ],
+   "link": {
+    "url": "https://www.datacamp.com/blog/claude-3d-builds",
+    "error": "HTTPError",
+    "status": 403
+   }
+  },
+  {
+   "label": "PETG-HF、秒速900ミリ試験",
+   "points": [
+    "試験で最大900mm/s",
+    "従来PETGは約250mm/s",
+    "曲げ強さは76.1MPa"
+   ],
+   "details": [
+    "FLSUN T1 Proでの会社の試験です。",
+    "PETG+HSは約300mm/sとされます。",
+    "層のくっつきも保つと説明されています。"
+   ],
+   "url": "https://www.montserratdailynews.com/article/964221039-esun-introduces-petg-hf-filament-for-high-speed-3d-printing-with-tested-speeds-reaching-900mm-s",
+   "lines": [
+    {
+     "say": "イーサンのペットジー・エイチエフは、高速印刷向けのフィラメントです。会社の試験では秒速九百ミリに達しました。",
+     "show": "eSUNのPETG-HFは、高速印刷向けのフィラメントです。会社の試験では秒速900mmに達しました。"
+    },
+    {
+     "say": "従来のペットジーは秒速二百五十ミリほどとされます。強さや表面の細かさも保つと、会社は説明しています。",
+     "show": "従来のPETGは秒速250mmほどとされます。強さや表面の細かさも保つと、会社は説明しています。"
+    }
+   ],
+   "link": {
+    "url": "https://www.montserratdailynews.com/article/964221039-esun-introduces-petg-hf-filament-for-high-speed-3d-printing-with-tested-speeds-reaching-900mm-s",
+    "title": "Making sure you're not a bot!",
+    "site": "www.montserratdailynews.com"
+   }
+  },
+  {
+   "label": "NoModem、ESP32でLTE",
+   "points": [
+    "Wi-Fi無線をLTEに転用",
+    "試験24回とも接続",
+    "公共の基地局では未試験"
+   ],
+   "details": [
+    "SoftSIMが物理SIMの代わりをします。",
+    "IPアドレスを取り、DNS、UDP、TCPを通しました。",
+    "送信コードは初期状態で切られています。"
+   ],
+   "url": "https://www.notebookcheck.net/New-open-source-hack-lets-a-5-Wi-Fi-chip-connect-to-4G-with-no-modem-or-SIM-with-a-catch.1485889.0.html",
+   "lines": [
+    {
+     "say": "ノーモデムは、イーエスピーさんじゅうに・エススリーでエルティーイーにつなぐ試みです。モデムもシムも使いません。",
+     "show": "NoModemは、ESP32-S3だけでLTEにつなぐ試みです。モデムもSIMカードも使いません。"
+    },
+    {
+     "say": "試験では二十四回ともつながりましたが、相手は実験室の基地局です。送信は初期状態で切られています。",
+     "show": "試験では24回ともつながりましたが、相手は実験室の基地局です。送信は初期状態で切られています。"
+    }
+   ],
+   "link": {
+    "url": "https://www.notebookcheck.net/New-open-source-hack-lets-a-5-Wi-Fi-chip-connect-to-4G-with-no-modem-or-SIM-with-a-catch.1485889.0.html",
+    "title": "New open-source hack lets a $5 Wi-Fi chip connect to 4G with no modem or SIM, with a catch",
+    "site": "Notebookcheck",
+    "description": "NoModem, an open-source project, turns the Wi-Fi radio of a $5 ESP32-S3 into a software-defined LTE device with a SoftSIM, no modem chip and no SIM card. It signed in 24 of 24 times in tests, but only on a lab cell, and links last about a minute.",
+    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/gNI5MWqzkBM69.png",
+    "icon": "https://www.notebookcheck.net/fileadmin/templates/nbc_v5/images/logo_nbc_small_shaded_interior_white.svg"
+   }
+  },
+  {
+   "label": "LFM3、スマホで4.5倍速",
+   "points": [
+    "下書きモデルで先読み",
+    "スマホで178トークン/秒",
+    "従来比4.5倍と報告"
+   ],
+   "details": [
+    "LFM3-1.7BとLFM3-VL-2B向けです。",
+    "Galaxy S26 Ultraでの会社の計測です。",
+    "Hugging Faceで公開されています。"
+   ],
+   "url": "https://www.liquid.ai/blog/lfm3-dflash2",
+   "lines": [
+    {
+     "say": "リキッドエーアイはエルエフエムスリーの下書きモデルを出しました。小さなモデルが先を当て、本体が確かめます。",
+     "show": "Liquid AIはLFM3の下書きモデルを出しました。小さなモデルが先を当て、本体がまとめて確かめます。"
+    },
+    {
+     "say": "スマートフォンでは秒間百七十八トークン、四てん五倍と報告されています。モデルはハギングフェイスで公開中です。",
+     "show": "スマートフォンでは秒間178トークン、4.5倍と報告されています。モデルはHugging Faceで公開中です。"
+    }
+   ],
+   "link": {
+    "url": "https://www.liquid.ai/blog/lfm3-dflash2",
+    "title": "LFM3-DFlash2: Hardware-Aware Draft Trees for Edge Devices | Blog",
+    "site": "Liquid AI",
+    "description": "LFM3 DFlash2 drafters size the speculative decoding draft tree to each chip, for up to 3.3x faster decoding on M5 Max and 4.5x on Galaxy S26 Ultra.",
+    "image": "https://www.liquid.ai/og/og-default.jpg",
+    "icon": "https://www.liquid.ai/favicon.ico?favicon.43wnstbsw1juf.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目はクロード・スリーディー・ビルドです。それではまた、ものラジオでした。",
+   "show": "今日の注目はClaude 3D Buildsです。それではまた、ものラジオでした。"
+  }
+ ],
+ "highlight": 1,
+ "format": "monoradio/news-1",
+ "date": "2026-12-23",
+ "lang": "ja",
+ "seconds": 110.81,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 8.259,
+   "show": "おはようございます、ものラジオです。12月23日水曜日の朝のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 9.309,
+   "end": 15.997,
+   "show": "まずはMoonshotのKimi K3.2 Flashです。速さと安さを狙う、初めてのFlashモデルです。",
+   "part": 1
+  },
+  {
+   "start": 16.247,
+   "end": 25.569,
+   "show": "文脈は100万トークンで、画像と動画も受け付けます。APIと重みの公開は、数週間先の予定です。",
+   "part": 1
+  },
+  {
+   "start": 26.619,
+   "end": 35.441,
+   "show": "AnthropicはClaude 3D Buildsを始めました。説明や写真、スケッチから、実物のモデルを作ります。",
+   "part": 2
+  },
+  {
+   "start": 35.691,
+   "end": 43.637,
+   "show": "物理の試しや強さの見積もりもでき、STLなどで書き出せます。いまは有料プランのベータです。",
+   "part": 2
+  },
+  {
+   "start": 44.687,
+   "end": 54.245,
+   "show": "eSUNのPETG-HFは、高速印刷向けのフィラメントです。会社の試験では秒速900mmに達しました。",
+   "part": 3
+  },
+  {
+   "start": 54.495,
+   "end": 64.159,
+   "show": "従来のPETGは秒速250mmほどとされます。強さや表面の細かさも保つと、会社は説明しています。",
+   "part": 3
+  },
+  {
+   "start": 65.209,
+   "end": 73.742,
+   "show": "NoModemは、ESP32-S3だけでLTEにつなぐ試みです。モデムもSIMカードも使いません。",
+   "part": 4
+  },
+  {
+   "start": 73.992,
+   "end": 82.803,
+   "show": "試験では24回ともつながりましたが、相手は実験室の基地局です。送信は初期状態で切られています。",
+   "part": 4
+  },
+  {
+   "start": 83.853,
+   "end": 92.055,
+   "show": "Liquid AIはLFM3の下書きモデルを出しました。小さなモデルが先を当て、本体がまとめて確かめます。",
+   "part": 5
+  },
+  {
+   "start": 92.305,
+   "end": 101.724,
+   "show": "スマートフォンでは秒間178トークン、4.5倍と報告されています。モデルはHugging Faceで公開中です。",
+   "part": 5
+  },
+  {
+   "start": 102.774,
+   "end": 108.758,
+   "show": "今日の注目はClaude 3D Buildsです。それではまた、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.309
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.309,
+   "end": 26.619
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 26.619,
+   "end": 44.687
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 44.687,
+   "end": 65.209
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 65.209,
+   "end": 83.853
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 83.853,
+   "end": 102.774
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 102.774,
+   "end": 110.808
+  }
+ ],
+ "made_at": "2026-12-26T08:30:52"
+}

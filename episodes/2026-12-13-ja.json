@@ -1,0 +1,299 @@
+{
+ "title": "一文から印刷へ、端末AIと無線の朝",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月十三日日曜日の朝のニュースをお届けします。",
+   "show": "おはようございます、ものラジオです。12月13日日曜日の朝のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "一文から動く3D玩具へ",
+   "points": [
+    "Meshy Agent Desktop Appが公開ベータに",
+    "一文から印刷できる3Dモデルを作る",
+    "スライサーの印刷設定まで行う"
+   ],
+   "details": [
+    "MacとWindows向けの公開ベータです",
+    "動く部品や組み合う部品も作ります",
+    "印刷前に止まって確認を求めます"
+   ],
+   "url": "https://news.wisconsinchronicle.com/story/594519/from-one-sentence-to-a-3dprinted-toy-that-moves-meshys-new-desktop-ai-agent-builds-printable-models-and-sets-up-the-print.html",
+   "lines": [
+    {
+     "say": "まずはメッシーの新しいデスクトップアプリです。一文の説明から、動く部品のある印刷用モデルを作ります。",
+     "show": "まずはMeshyの新しいデスクトップアプリです。一文の説明から、動く部品のある印刷用モデルを作ります。"
+    },
+    {
+     "say": "スライサーの設定まで済ませ、印刷の前で確認を求めます。マックとウィンドウズで公開ベータが始まりました。",
+     "show": "スライサーの設定まで済ませ、印刷の前で確認を求めます。MacとWindowsで公開ベータが始まりました。"
+    }
+   ],
+   "link": {
+    "url": "https://news.wisconsinchronicle.com/story/594519/from-one-sentence-to-a-3dprinted-toy-that-moves-meshys-new-desktop-ai-agent-builds-printable-models-and-sets-up-the-print.html",
+    "title": "From One Sentence to a 3D-Printed Toy That Moves: Meshy’s New Desktop AI Agent Builds Printable Models and Sets Up the Print – Wisconsinchronicle",
+    "site": "news.wisconsinchronicle.com",
+    "icon": "https://news.wisconsinchronicle.com/wp-content/themes/gadgetine-theme/images/favicon.ico"
+   }
+  },
+  {
+   "label": "ラズパイZero WがESP-NOW対応",
+   "points": [
+    "RPINOWが追加部品なしで通信",
+    "内蔵Wi-Fiチップだけを使う",
+    "返信はユニキャストで受ける"
+   ],
+   "details": [
+    "Raspberry Pi Zero Wの内蔵チップを使います",
+    "外部ドングルもESP32の橋渡しも不要です",
+    "ESP32側はPi宛てにユニキャストで返します"
+   ],
+   "url": "http://pinoutfeed.com/article/rpinow-raspberry-pi-zero-w-esp-now-onboard-wifi-december-2026",
+   "lines": [
+    {
+     "say": "次はラズベリーパイゼロダブリューでイーエスピーナウを使う仕組みです。内蔵チップだけで、追加部品なしに通信します。",
+     "show": "次はRaspberry Pi Zero WでESP-NOWを使うRPINOWです。内蔵チップだけで、追加部品なしに通信します。"
+    },
+    {
+     "say": "イーエスピー三十二側は宛先を指定して返します。使う間は通常のワイファイ接続を止めます。",
+     "show": "ESP32側は宛先を指定して返します。使う間は通常のWi-Fi接続を止めます。"
+    }
+   ],
+   "link": {
+    "url": "http://pinoutfeed.com/article/rpinow-raspberry-pi-zero-w-esp-now-onboard-wifi-december-2026",
+    "title": "RPINOW: A Raspberry Pi Zero W Talks ESP-NOW to ESP32 Nodes Using Only Its Onboard Wi-Fi Chip",
+    "site": "PinoutFeed",
+    "description": "RPINOW, a pure standard-library Python library from Rinachan (chrmlinux), gets a stock Raspberry Pi Zero W sending and receiving ESP-NOW with its onboard BCM43438 and no dongle or ESP32 bridge. Because the stock firmware hides broadcast replies, the ESP nodes answer the Pi by unicast.",
+    "image": "https://pinoutfeed.com/static/img/articles/rpinow-raspberry-pi-zero-w-esp-now-onboard-wifi-december-2026.jpg",
+    "icon": "https://pinoutfeed.com/favicon.ico?v=2"
+   }
+  },
+  {
+   "label": "CloudflareのClef 2登場",
+   "points": [
+    "Workers AIで提供開始",
+    "画像は一度に最大32枚",
+    "典型的な応答は約100ミリ秒"
+   ],
+   "details": [
+    "判定モデルの第二世代です",
+    "従来の4枚から増えました",
+    "長い入力では最大2.7倍速いとしています"
+   ],
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+   "lines": [
+    {
+     "say": "クラウドフレアは判定モデルのクレフツーを出しました。文字やジェイソン、画像を一度に読んで質問に答えます。",
+     "show": "Cloudflareは判定モデルのClef 2を出しました。文字やJSON、画像を一度に読んで質問に答えます。"
+    },
+    {
+     "say": "画像は最大三十二枚まで扱え、典型的な応答はおよそ百ミリ秒です。重みはアパッチ二点零で公開されています。",
+     "show": "画像は最大32枚まで扱え、典型的な応答はおよそ100ミリ秒です。重みはApache 2.0で公開されています。"
+    }
+   ],
+   "link": {
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+    "title": "Introducing Clef 2: our most accurate decision model, now on Workers AI",
+    "site": "Cloudflare Docs",
+    "description": "Clef 2, the second generation of Cloudflare's open-weight decision models, is now on Workers AI. It is more accurate than Clef on classification, reasoning, and tool-calling benchmarks, reads text, JSON, and up to 32 images per request, is faster than Clef on almost every benchmark and up to 2.7x faster on long inputs, and costs the same as Clef.",
+    "image": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/og.png?v=f2a983107bd6a582",
+    "icon": "https://developers.cloudflare.com/favicon.ico"
+   }
+  },
+  {
+   "label": "スマホで見る聞くKanana",
+   "points": [
+    "Kanana-2-o-1.3Bを公開",
+    "画像・音声・文字を端末で理解",
+    "韓国語の画像理解で74.1点"
+   ],
+   "details": [
+    "Hugging Faceで公開されました",
+    "外部サーバーにつながずに使えます",
+    "Kakaoの評価による数値です"
+   ],
+   "url": "https://www.mk.co.kr/en/it/12231852",
+   "lines": [
+    {
+     "say": "カカオはスマホで動く小型モデル、カナナツーオーを公開しました。画像と音声と文字を、外部サーバーなしでまとめて理解します。",
+     "show": "Kakaoはスマホで動く小型モデル、Kanana-2-o-1.3Bを公開しました。画像と音声と文字を、外部サーバーなしでまとめて理解します。"
+    },
+    {
+     "say": "パラメーターはおよそ十三億で、韓国語の画像理解では七十四点一を記録しました。",
+     "show": "パラメーターはおよそ13億で、韓国語の画像理解では74.1を記録しました。"
+    }
+   ],
+   "link": {
+    "url": "https://www.mk.co.kr/en/it/12231852",
+    "title": "Kakao Unveils Lightweight On-Device AI Model That Sees and Hears on Smartphones - MK",
+    "site": "매일경제",
+    "description": "Kakao has developed an artificial intelligence (AI) model that can understand images, audio and text simultaneously on smartphones and other devices without connecting to external servers.The lightwei..",
+    "image": "https://pimg.mk.co.kr/news/cms/202612/11/news-p.v1.20261211.4aeb8d42327448f7a227082b3e52b5d2_R.png",
+    "icon": "https://static.mk.co.kr/favicon_4848.png"
+   }
+  },
+  {
+   "label": "3D-BioplotterがLintonへ",
+   "points": [
+    "Linton Lifesciencesが取得",
+    "2000年登場の生体造形基盤",
+    "販売と技術支援を続ける"
+   ],
+   "details": [
+    "EnvisionTECから事業ごと移ります",
+    "セラミックスや細胞入り材料などを扱えます",
+    "今後の開発への投資も計画しています"
+   ],
+   "url": "https://3dprint.com/338404/3d-printing-news-briefs-12-12-2026/",
+   "lines": [
+    {
+     "say": "最後は生体造形のスリーディーバイオプロッターです。リントンがエンビジョンテックから事業を取得しました。",
+     "show": "最後は生体造形の3D-Bioplotterです。Linton LifesciencesがEnvisionTECから事業を取得しました。"
+    },
+    {
+     "say": "二千年からある装置で、細胞を含む材料なども扱えます。販売や技術支援は続け、今後の開発にも投資する計画です。",
+     "show": "2000年からある装置で、細胞を含む材料なども扱えます。販売や技術支援は続け、今後の開発にも投資する計画です。"
+    }
+   ],
+   "link": {
+    "url": "https://3dprint.com/338404/3d-printing-news-briefs-12-12-2026/",
+    "title": "3D Printing News Briefs, December 12, 2026: Acquisition, Credit Guarantee, Ghost Guns, & More - 3DPrint.com | Additive Manufacturing Business",
+    "site": "3DPrint.com | Additive Manufacturing Business",
+    "description": "We’ve got a variety of news for you in this weekend’s 3D Printing News Briefs, from business and aerospace to lenses and ghost guns. Read on for all the details!...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/Lohia-Aerospace-Facility-Kanpur-India.jpg",
+    "icon": "https://3dprint.com/wp-content/themes/lugh2019/img/favicons/favicon-32x32.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目はメッシーのアプリでした。それではまた、ものラジオでした。",
+   "show": "今日の注目はMeshyのアプリでした。それではまた、ものラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-13",
+ "lang": "ja",
+ "seconds": 112.57,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 8.152,
+   "show": "おはようございます、ものラジオです。12月13日日曜日の朝のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 9.202,
+   "end": 18.397,
+   "show": "まずはMeshyの新しいデスクトップアプリです。一文の説明から、動く部品のある印刷用モデルを作ります。",
+   "part": 1
+  },
+  {
+   "start": 18.647,
+   "end": 27.543,
+   "show": "スライサーの設定まで済ませ、印刷の前で確認を求めます。MacとWindowsで公開ベータが始まりました。",
+   "part": 1
+  },
+  {
+   "start": 28.593,
+   "end": 37.585,
+   "show": "次はRaspberry Pi Zero WでESP-NOWを使うRPINOWです。内蔵チップだけで、追加部品なしに通信します。",
+   "part": 2
+  },
+  {
+   "start": 37.835,
+   "end": 45.643,
+   "show": "ESP32側は宛先を指定して返します。使う間は通常のWi-Fi接続を止めます。",
+   "part": 2
+  },
+  {
+   "start": 46.693,
+   "end": 54.917,
+   "show": "Cloudflareは判定モデルのClef 2を出しました。文字やJSON、画像を一度に読んで質問に答えます。",
+   "part": 3
+  },
+  {
+   "start": 55.167,
+   "end": 65.407,
+   "show": "画像は最大32枚まで扱え、典型的な応答はおよそ100ミリ秒です。重みはApache 2.0で公開されています。",
+   "part": 3
+  },
+  {
+   "start": 66.457,
+   "end": 76.761,
+   "show": "Kakaoはスマホで動く小型モデル、Kanana-2-o-1.3Bを公開しました。画像と音声と文字を、外部サーバーなしでまとめて理解します。",
+   "part": 4
+  },
+  {
+   "start": 77.011,
+   "end": 84.232,
+   "show": "パラメーターはおよそ13億で、韓国語の画像理解では74.1を記録しました。",
+   "part": 4
+  },
+  {
+   "start": 85.282,
+   "end": 92.93,
+   "show": "最後は生体造形の3D-Bioplotterです。Linton LifesciencesがEnvisionTECから事業を取得しました。",
+   "part": 5
+  },
+  {
+   "start": 93.18,
+   "end": 103.921,
+   "show": "2000年からある装置で、細胞を含む材料なども扱えます。販売や技術支援は続け、今後の開発にも投資する計画です。",
+   "part": 5
+  },
+  {
+   "start": 104.971,
+   "end": 110.518,
+   "show": "今日の注目はMeshyのアプリでした。それではまた、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.202
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.202,
+   "end": 28.593
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 28.593,
+   "end": 46.693
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 46.693,
+   "end": 66.457
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 66.457,
+   "end": 85.282
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 85.282,
+   "end": 104.971
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 104.971,
+   "end": 112.568
+  }
+ ],
+ "made_at": "2026-12-14T07:30:32"
+}

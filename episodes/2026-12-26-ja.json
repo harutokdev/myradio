@@ -1,0 +1,300 @@
+{
+ "title": "日本語モデルと大きな重み、小さな3Dと5Gの朝",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月二十六日土曜日の朝のニュースをお届けします。",
+   "show": "おはようございます、ものラジオです。12月26日土曜日の朝のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "details": [
+    "LLM-jp-4.2シリーズの第1弾です。",
+    "5分野の平均で、前世代33Bモデルの65.16も上回りました。",
+    "事後学習に強化学習を新たに導入しています。"
+   ],
+   "label": "LLM-jp-4.2、8Bで前世代33B超え",
+   "lines": [
+    {
+     "say": "まずは国立情報学研究所のエルエルエム・ジェーピーよんてんにです。約八十六億の八ビーモデルです。",
+     "show": "まずは国立情報学研究所のLLM-jp-4.2です。約86億の8Bモデルです。"
+    },
+    {
+     "say": "事後学習に強化学習を加え、総合スコアはごじゅうごてんよんごから、ろくじゅうななてんいちよんへ上がりました。",
+     "show": "事後学習に強化学習を加え、総合スコアは55.45から67.14へ上がりました。"
+    }
+   ],
+   "points": [
+    "約86億パラメーターの8Bモデル",
+    "総合スコア55.45から67.14へ",
+    "FP8版とGGUF版も公開"
+   ],
+   "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+   "link": {
+    "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+    "title": "大規模言語モデル「LLM-jp-4.2」シリーズの8Bモデルを公開 ｜ 国立情報学研究所 大規模言語モデル研究開発センター",
+    "site": "llmc.nii.ac.jp",
+    "description": "国立情報学研究所 大規模言語モデル研究開発センターのWebサイトです。",
+    "icon": "https://llmc.nii.ac.jp/wp-content/uploads/2024/08/fabicon-150x150.png"
+   }
+  },
+  {
+   "details": [
+    "混合専門家方式のマルチモーダルモデルです。",
+    "重みはMITライセンスでダウンロードできます。",
+    "第三者による再現はまだありません。"
+   ],
+   "label": "Ling-3.3-flash、560BをMITで公開",
+   "lines": [
+    {
+     "say": "次はアントグループのリンさんてんさんフラッシュです。全体五千六百億、動くのは二百五十億パラメーターです。",
+     "show": "次はAnt GroupのLing-3.3-flashです。全体5,600億、動くのは250億パラメーターです。"
+    },
+    {
+     "say": "文章と画像、動画を受け取り、文脈は最大百万トークンです。重みはエムアイティーライセンスで公開されました。",
+     "show": "文章と画像、動画を受け取り、文脈は最大100万トークンです。重みはMITライセンスで公開されました。"
+    }
+   ],
+   "points": [
+    "全体560B、動作時は25B",
+    "文章・画像・動画入力、文脈は最大100万トークン",
+    "スコア41は開発元の申告"
+   ],
+   "url": "https://chipdispatch.com/articles/ant-s-inclusionai-ships-ling-3-3-flash-560b-open-weights-1m-context",
+   "link": {
+    "url": "https://chipdispatch.com/articles/ant-s-inclusionai-ships-ling-3-3-flash-560b-open-weights-1m-context",
+    "title": "Ant's inclusionAI ships Ling-3.3-flash: 560B open weights, 1M context",
+    "site": "Chip Dispatch",
+    "description": "Ant Group's inclusionAI released Ling-3.3-flash, a 560B-parameter MoE model with 25B active per token, 1M-token multimodal context and MIT-licensed weights. All benchmarks are self-reported.",
+    "image": "https://chipdispatch.com/media/5c/5c6bb4bca5111dff.1280.webp",
+    "icon": "https://chipdispatch.com/api/favicon"
+   }
+  },
+  {
+   "details": [
+    "2026年12月24日にv1.3が公開されました。人間向け画面ではなく、短いスクリプトで操作します。",
+    "面の数や体積、触れていない部品への警告が返ります。",
+    "描画とGLB書き出しまで0.84秒でした。"
+   ],
+   "label": "Bob、AI専用3Dエンジンがv1.3に",
+   "lines": [
+    {
+     "say": "三つ目はエージェント専用のスリーディーエンジン、ボブのバージョンいちてんさんです。",
+     "show": "三つ目はエージェント専用の3Dエンジン、Bobのv1.3です。"
+    },
+    {
+     "say": "短いスクリプトで形を作り、部品ごとの検査結果を文字で返します。机の検査はにてんいちななミリ秒でした。",
+     "show": "短いスクリプトで形を作り、部品ごとの検査結果を文字で返します。机の検査は2.17ミリ秒でした。"
+    }
+   ],
+   "points": [
+    "Linux版は1,253,449バイト、MITライセンス",
+    "検査結果を部品ごとに文字で返す",
+    "机の形状検査は2.17ミリ秒"
+   ],
+   "url": "https://gogashare.com/ja/news/bob-agent-3d-engine-20261225/",
+   "link": {
+    "url": "https://gogashare.com/ja/news/bob-agent-3d-engine-20261225/",
+    "title": "1.25MBの3Dエンジン「Bob」、AIエージェント専用に作られv1.3公開　実際に机を作って測った",
+    "site": "Gogashare",
+    "description": "AIエージェントがスクリプトで3Dモデルを作り、壊れていないかを文字の検査結果で受け取る道具「Bob」が、2026年12月18日の公開から6日でv1.3になりました。実行ファイルは1,253,449バイト、MITライセンスで無料です。実際にダウンロードして机のモデルを作ったところ、形状の検査は2.17ミリ秒、描画とGLB書き出しまで0.84秒で終わりました。触れていない部品には場所付きの警告も出ました。",
+    "image": "https://gogashare.com/assets/news/bob-agent-3d-engine-20261225.jpg",
+    "icon": "https://gogashare.com/assets/gogashare-icon.svg?v=1"
+   }
+  },
+  {
+   "details": [
+    "2か月の募集期間を経て投票が始まりました。",
+    "投票にはアカウント確認が必要です。",
+    "投票結果が資金や支援を保証するものではありません。"
+   ],
+   "label": "Snapmaker U1、240件の投票開始",
+   "lines": [
+    {
+     "say": "四つ目はスナップメーカー・ユーワンの投票です。合わせて二百四十件が集まりました。",
+     "show": "四つ目はSnapmaker U1の投票です。合わせて240件が集まりました。"
+    },
+    {
+     "say": "投票は一月三日までで、結果は最終審査の参考の一つです。資金や支援の保証ではありません。",
+     "show": "投票は1月3日までで、結果は最終審査の参考の一つです。資金や支援の保証ではありません。"
+    }
+   ],
+   "points": [
+    "現金基金143件、機材支援97件",
+    "投票は2027年1月3日23時59分UTCまで",
+    "結果は最終審査の参考の一つ"
+   ],
+   "url": "https://forum.snapmaker.com/t/innovation-fund-phase-2-community-voting-is-now-open/45573",
+   "link": {
+    "url": "https://forum.snapmaker.com/t/innovation-fund-phase-2-community-voting-is-now-open/45573",
+    "title": "Innovation Fund Phase 2 Community Voting is Now Open",
+    "site": "Snapmaker: where creation happens",
+    "description": "Hi everyone,  The Innovation Fund Phase 2 community vote is now open. Please take your time to review all submitted projects and vote for projects you believe will unlock more potential and bring lasting value to the Snapmaker U1 community.  Voting Overview After a two-month submission window, we have received:   143 valid submissions for the Cash Fund     97 valid submissions for the Hardware Sponsorship     If you find your submitted project is not listed in the voting gallery, please leave...",
+    "image": "https://us1.discourse-cdn.com/flex022/uploads/snapmaker/optimized/3X/9/d/9d3d851fa46dab10701742c25d8b13251b623d2e_2_1024x776.jpeg",
+    "icon": "https://us1.discourse-cdn.com/flex022/uploads/snapmaker/optimized/1X/a2956f08bf39311fa1c57592ccb02d63b1145e1b_2_32x32.ico"
+   }
+  },
+  {
+   "details": [
+    "Rustで書かれた5G NRの端末側プロトコル群です。",
+    "遅延の中央値は111ミリ秒でした。",
+    "実送信には許可か遮蔽環境が必要です。"
+   ],
+   "label": "newmodem、ESP32-S3で5G接続",
+   "lines": [
+    {
+     "say": "最後はイーエスピーさんじゅうに・エススリーで五ジーにつなぐニューモデムです。",
+     "show": "最後はESP32-S3で5Gにつなぐnewmodemです。"
+    },
+    {
+     "say": "遮蔽した私設網の試験では、十回すべてつながり、五十個のパケットも失われませんでした。商用網では未検証です。",
+     "show": "遮蔽した私設網の試験では、10回すべてつながり、50個のパケットも失われませんでした。商用網では未検証です。"
+    }
+   ],
+   "points": [
+    "Wi-Fi無線だけで5G網に接続",
+    "試験10回成功、50パケット損失なし",
+    "遮蔽した私設網、商用網は未検証"
+   ],
+   "url": "https://grom.press/en/read/developer-fits-5g-nr-protocol-stack-onto-a-5-esp32-s3-microcontroller-using-only-its-wi-fi-radio-b99ddb790a8a/",
+   "link": {
+    "url": "https://grom.press/en/read/developer-fits-5g-nr-protocol-stack-onto-a-5-esp32-s3-microcontroller-using-only-its-wi-fi-radio-b99ddb790a8a/",
+    "title": "Developer fits 5G NR protocol stack onto a $5 ESP32-S3 microcontroller using only its Wi-Fi radio",
+    "site": "GROM.PRESS",
+    "description": "A developer known as newmodem has successfully connected an ESP32-S3 microcontroller to a 5G network using nothing more than the chip's built-in Wi-Fi radio, eliminating the need for a dedicated 5G modem. The project relies on a custom 5G …",
+    "image": "https://grom.press/en/read/developer-fits-5g-nr-protocol-stack-onto-a-5-esp32-s3-microcontroller-using-only-its-wi-fi-radio-b99ddb790a8a/share.jpg?inline=1&format=headline",
+    "icon": "https://grom.press/static/icons/favicon.7659af383775.ico?v=2"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、文字で形を検査するボブです。それではまた、ものラジオでした。",
+   "show": "今日の注目は、文字で形を検査するBobです。それではまた、ものラジオでした。"
+  }
+ ],
+ "highlight": 2,
+ "format": "monoradio/news-1",
+ "date": "2026-12-26",
+ "lang": "ja",
+ "seconds": 106.63,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 8.184,
+   "show": "おはようございます、ものラジオです。12月26日土曜日の朝のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 9.234,
+   "end": 17.853,
+   "show": "まずは国立情報学研究所のLLM-jp-4.2です。約86億の8Bモデルです。",
+   "part": 1
+  },
+  {
+   "start": 18.103,
+   "end": 26.721,
+   "show": "事後学習に強化学習を加え、総合スコアは55.45から67.14へ上がりました。",
+   "part": 1
+  },
+  {
+   "start": 27.771,
+   "end": 36.977,
+   "show": "次はAnt GroupのLing-3.3-flashです。全体5,600億、動くのは250億パラメーターです。",
+   "part": 2
+  },
+  {
+   "start": 37.227,
+   "end": 46.976,
+   "show": "文章と画像、動画を受け取り、文脈は最大100万トークンです。重みはMITライセンスで公開されました。",
+   "part": 2
+  },
+  {
+   "start": 48.026,
+   "end": 53.722,
+   "show": "三つ目はエージェント専用の3Dエンジン、Bobのv1.3です。",
+   "part": 3
+  },
+  {
+   "start": 53.972,
+   "end": 63.22,
+   "show": "短いスクリプトで形を作り、部品ごとの検査結果を文字で返します。机の検査は2.17ミリ秒でした。",
+   "part": 3
+  },
+  {
+   "start": 64.27,
+   "end": 71.385,
+   "show": "四つ目はSnapmaker U1の投票です。合わせて240件が集まりました。",
+   "part": 4
+  },
+  {
+   "start": 71.635,
+   "end": 80.008,
+   "show": "投票は1月3日までで、結果は最終審査の参考の一つです。資金や支援の保証ではありません。",
+   "part": 4
+  },
+  {
+   "start": 81.058,
+   "end": 86.402,
+   "show": "最後はESP32-S3で5Gにつなぐnewmodemです。",
+   "part": 5
+  },
+  {
+   "start": 86.652,
+   "end": 96.721,
+   "show": "遮蔽した私設網の試験では、10回すべてつながり、50個のパケットも失われませんでした。商用網では未検証です。",
+   "part": 5
+  },
+  {
+   "start": 97.771,
+   "end": 104.577,
+   "show": "今日の注目は、文字で形を検査するBobです。それではまた、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.234
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.234,
+   "end": 27.771
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 27.771,
+   "end": 48.026
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 48.026,
+   "end": 64.27
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 64.27,
+   "end": 81.058
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 81.058,
+   "end": 97.771
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 97.771,
+   "end": 106.627
+  }
+ ],
+ "made_at": "2026-12-26T08:37:46"
+}

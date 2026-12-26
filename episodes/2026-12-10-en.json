@@ -1,0 +1,340 @@
+{
+ "title": "Nano Banana 3 Edits Images in Layers",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio! It's Thursday, December tenth, and here's your morning news.",
+   "show": "Good morning, and welcome to Mono Radio! It's Thursday, December 10, and here's your morning news."
+  },
+  {
+   "say": "We've got five stories today, from A I all the way to machine tools. Let's jump in!",
+   "show": "We've got five stories today, from AI all the way to machine tools. Let's jump in!"
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights are Nano Banana three and SeizuCutter. Drawing with A I and cutting it right away sounds like a lot of fun.",
+   "show": "Today's highlights are Nano Banana 3 and SeizuCutter. Drawing with AI and cutting it right away sounds like fun."
+  },
+  {
+   "say": "Have a wonderful day, everyone. This was Mono Radio!",
+   "show": "Have a wonderful day, everyone. This was Mono Radio!"
+  }
+ ],
+ "news": [
+  {
+   "label": "Nano Banana 3 Arrives",
+   "points": [
+    "Splits background, objects, and text",
+    "Outputs editable SVG",
+    "Upscales up to 8K"
+   ],
+   "details": [
+    "This image generation model even fills in backgrounds that were hidden.",
+    "Through the API and Google Flow, it can also output SVG files with editable text.",
+    "It also supports HEX color codes, font choices, and transparent backgrounds."
+   ],
+   "lines": [
+    {
+     "say": "First up, Nano Banana three has arrived from Google!",
+     "show": "First up, Nano Banana 3 has arrived from Google!"
+    },
+    {
+     "say": "It splits an image into layers for background, objects, and text, and it can even export editable S V G files.",
+     "show": "It splits an image into background, object, and text layers, and can even export editable SVG files."
+    }
+   ],
+   "url": "https://blog.google/intl/ja-jp/company-news/technology/nano-banana-3/",
+   "link": {
+    "url": "https://blog.google/intl/ja-jp/company-news/technology/nano-banana-3/",
+    "title": "Nano Banana 3 で、画像制作に緻密なクリエイティブ コントロールを",
+    "site": "Google",
+    "description": "Nano Banana 3は、透明な背景、一貫性のあるキャラクター、耐久性のある複数ターン編集機能を備えた、当社で最も精度の高い画像モデルです。",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+    "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024"
+   }
+  },
+  {
+   "label": "World Labs Introduces Atlas",
+   "points": [
+    "14B autoregressive diffusion model",
+    "Trained on 128 views as standard",
+    "Atlas-3D also introduced"
+   ],
+   "details": [
+    "Using text, images, depth, and camera position as conditions, it generates consistent images from new viewpoints.",
+    "Its training context is 128 views at 1280 by 720, and hierarchical generation extends it to even more continuous views.",
+    "It estimates depth and Gaussian Splatting. Code and weights are planned for release in early 2027."
+   ],
+   "lines": [
+    {
+     "say": "Next, a story from the world of three D: Atlas from World Labs.",
+     "show": "Next, a story from the world of 3D: Atlas from World Labs."
+    },
+    {
+     "say": "It's a world model that creates consistent images from different viewpoints.",
+     "show": "It's a world model that creates consistent images from different viewpoints."
+    },
+    {
+     "say": "The code and weights are planned for release in early twenty twenty-seven.",
+     "show": "The code and weights are planned for release in early 2027."
+    }
+   ],
+   "url": "https://worldlabs.ai/blog/atlas-paper",
+   "link": {
+    "url": "https://worldlabs.ai/blog/atlas-paper",
+    "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
+    "site": "worldlabs.ai",
+    "description": "Atlas is an autoregressive diffusion model that unifies generation and reconstruction through view synthesis.",
+    "image": "https://worldlabs.ai/images/atlas-paper/social-card.jpg",
+    "icon": null
+   }
+  },
+  {
+   "label": "The P1S Becomes a Cutter",
+   "points": [
+    "Use the P1S as a cutter",
+    "Loads SVG and flat STL files",
+    "MIT license, works on 3 OSes"
+   ],
+   "details": [
+    "It uses a 3D-printed mount and a commercially available drag knife.",
+    "There's no heating or extruding, and the cutting motion is controlled over LAN.",
+    "It supports Windows, macOS, and Linux, and has a built-in simulator."
+   ],
+   "lines": [
+    {
+     "say": "Now for a three D printing story: the Bambu Lab P one S is turning into a cutting plotter.",
+     "show": "Now for a 3D printing story: the Bambu Lab P1S is turning into a cutting plotter."
+    },
+    {
+     "say": "It's called SeizuCutter, and you can make stickers and stencils with it!",
+     "show": "It's called SeizuCutter, and you can make stickers and stencils with it!"
+    }
+   ],
+   "url": "https://github.com/seizu/seizuCutter#what-it-does",
+   "link": {
+    "url": "https://github.com/seizu/seizuCutter#what-it-does",
+    "title": "GitHub - seizu/seizuCutter: Turn your Bambu Lab printer into a vinyl cutter with a drag knife. Desktop app for Windows, macOS and Linux.",
+    "site": "GitHub",
+    "description": "Turn your Bambu Lab printer into a vinyl cutter with a drag knife. Desktop app for Windows, macOS and Linux. - seizu/seizuCutter",
+    "image": "https://opengraph.githubassets.com/c13c26ca022073a7473e842854010a3f2fd66246bd7e73efac02afe29f86c10e/seizu/seizuCutter",
+    "icon": null
+   }
+  },
+  {
+   "label": "Desktop CNC MiniForge A4",
+   "points": [
+    "Work area 60 x 100 x 50 mm",
+    "4-axis with optional rotary axis",
+    "Early-bird price: 269 dollars"
+   ],
+   "details": [
+    "It's a compact CNC with a footprint of 280 by 240 millimeters.",
+    "It can machine material up to 50 millimeters in diameter and 100 millimeters long.",
+    "It's on crowdfunding now, with shipping planned for May 2027."
+   ],
+   "lines": [
+    {
+     "say": "And next, a desktop C N C: the MiniForge A four.",
+     "show": "And next, a desktop CNC: the MiniForge A4."
+    },
+    {
+     "say": "It has a small body, and with the optional rotary axis, it can even do four axis machining.",
+     "show": "It has a small body, and with the optional rotary axis, it can even do 4-axis machining."
+    },
+    {
+     "say": "The backer price is two hundred sixty-nine dollars, which is nice and affordable.",
+     "show": "The backer price is 269 dollars, which is nice and affordable."
+    }
+   ],
+   "url": "https://fabscene.com/new/news/miniforge-a4-compact-4-axis-desktop-cnc-kickstarter/",
+   "link": {
+    "url": "https://fabscene.com/new/news/miniforge-a4-compact-4-axis-desktop-cnc-kickstarter/",
+    "title": "4軸加工もできるA4サイズの卓上CNC「MiniForge A4」、米企業がクラファン開始 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "米ロサンゼルスのMiniForgeは、設置面積がA4用紙ほどの卓上CNCフライス「MiniForge A4」の支援をKickstarterで募っている。アルミや銅を削れ、別売りの回転軸で4軸加工もできる。早期支援の価格は269ドル（約4万3000円）で、配送は2027年5月の予定。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-86.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  },
+  {
+   "label": "Mitsubishi Electric Maglev Actuator",
+   "points": [
+    "Stop accuracy of ±1 to 4 nm",
+    "Vibration cut to 26% of before",
+    "Heat at 43% of comparison"
+   ],
+   "details": [
+    "In-house tests confirmed X within ±1 nanometer, Y within ±2, and Z within ±4.",
+    "These results come from a new linear motor.",
+    "A levitation mechanism using permanent magnets kept it down. They aim to offer it in 2030."
+   ],
+   "lines": [
+    {
+     "say": "Last, a story from Japan: Mitsubishi Electric's magnetic levitation actuator.",
+     "show": "Last, a story from Japan: Mitsubishi Electric's magnetic levitation actuator."
+    },
+    {
+     "say": "Its stopping accuracy is at the nanometer level, and by floating while it moves, it gets rid of friction.",
+     "show": "Its stopping accuracy is at the nanometer level, and by floating as it moves, it eliminates friction."
+    }
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000475.000120285.html",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000475.000120285.html",
+    "title": "半導体製造装置でナノメートル級の位置決めを実現するアクチュエーターを開発",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "三菱電機株式会社のプレスリリース（2026年12月8日 12時30分）半導体製造装置でナノメートル級の位置決めを実現するアクチュエーターを開発",
+    "image": "https://prcdn.freetls.fastly.net/release_image/120285/475/120285-475-0e8f52b0e75c37b8fdda0d5c3c3d9ff4-1500x835.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-10",
+ "lang": "en",
+ "seconds": 89.83,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.488,
+   "show": "Good morning, and welcome to Mono Radio! It's Thursday, December 10, and here's your morning news.",
+   "part": 0
+  },
+  {
+   "start": 6.738,
+   "end": 11.453,
+   "show": "We've got five stories today, from AI all the way to machine tools. Let's jump in!",
+   "part": 0
+  },
+  {
+   "start": 12.503,
+   "end": 15.681,
+   "show": "First up, Nano Banana 3 has arrived from Google!",
+   "part": 1
+  },
+  {
+   "start": 15.931,
+   "end": 23.249,
+   "show": "It splits an image into background, object, and text layers, and can even export editable SVG files.",
+   "part": 1
+  },
+  {
+   "start": 24.299,
+   "end": 28.267,
+   "show": "Next, a story from the world of 3D: Atlas from World Labs.",
+   "part": 2
+  },
+  {
+   "start": 28.517,
+   "end": 32.634,
+   "show": "It's a world model that creates consistent images from different viewpoints.",
+   "part": 2
+  },
+  {
+   "start": 32.884,
+   "end": 37.023,
+   "show": "The code and weights are planned for release in early 2027.",
+   "part": 2
+  },
+  {
+   "start": 38.073,
+   "end": 43.811,
+   "show": "Now for a 3D printing story: the Bambu Lab P1S is turning into a cutting plotter.",
+   "part": 3
+  },
+  {
+   "start": 44.061,
+   "end": 47.667,
+   "show": "It's called SeizuCutter, and you can make stickers and stencils with it!",
+   "part": 3
+  },
+  {
+   "start": 48.717,
+   "end": 51.981,
+   "show": "And next, a desktop CNC: the MiniForge A4.",
+   "part": 4
+  },
+  {
+   "start": 52.231,
+   "end": 57.884,
+   "show": "It has a small body, and with the optional rotary axis, it can even do 4-axis machining.",
+   "part": 4
+  },
+  {
+   "start": 58.134,
+   "end": 62.721,
+   "show": "The backer price is 269 dollars, which is nice and affordable.",
+   "part": 4
+  },
+  {
+   "start": 63.771,
+   "end": 69.168,
+   "show": "Last, a story from Japan: Mitsubishi Electric's magnetic levitation actuator.",
+   "part": 5
+  },
+  {
+   "start": 69.418,
+   "end": 75.242,
+   "show": "Its stopping accuracy is at the nanometer level, and by floating as it moves, it eliminates friction.",
+   "part": 5
+  },
+  {
+   "start": 76.292,
+   "end": 84.1,
+   "show": "Today's highlights are Nano Banana 3 and SeizuCutter. Drawing with AI and cutting it right away sounds like fun.",
+   "part": 6
+  },
+  {
+   "start": 84.35,
+   "end": 87.785,
+   "show": "Have a wonderful day, everyone. This was Mono Radio!",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 12.503
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 12.503,
+   "end": 24.299
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 24.299,
+   "end": 38.073
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 38.073,
+   "end": 48.717
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 48.717,
+   "end": 63.771
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 63.771,
+   "end": 76.292
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 76.292,
+   "end": 89.835
+  }
+ ],
+ "made_at": "2026-12-10T06:12:34"
+}

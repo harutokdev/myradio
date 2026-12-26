@@ -1,0 +1,367 @@
+{
+ "title": "AI Runs Your 3D Printer! Prusa Launches Its MCP",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. It's Tuesday, December first.",
+   "show": "Good morning, and welcome to Mono Radio. It's Tuesday, December 1."
+  },
+  {
+   "say": "Today we have five stories from the worlds of A I and three D.",
+   "show": "Today we have five stories from the worlds of AI and 3D."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Our highlights today are Prusa's M C P and Meshy version seven point five. The path from a model to a real object keeps getting more connected.",
+   "show": "Our highlights today are Prusa's MCP and Meshy 7.5. The path from a model to a real object keeps getting more connected."
+  },
+  {
+   "say": "That's Mono Radio. See you tomorrow!",
+   "show": "That's Mono Radio. See you tomorrow!"
+  }
+ ],
+ "news": [
+  {
+   "label": "Prusa launches its official MCP",
+   "points": [
+    "Search and slice models by chatting",
+    "Start prints and check progress too",
+    "Sign in with your Prusa account"
+   ],
+   "details": [
+    "From tools like Claude or ChatGPT, you can search Printables models and slice them with EasyPrint, all in one conversation.",
+    "Through Prusa Connect you can start prints and check progress, and it also supports checking filament levels and pausing a print.",
+    null
+   ],
+   "lines": [
+    {
+     "say": "First up, Prusa has released its official M C P.",
+     "show": "First up, Prusa has released its official MCP."
+    },
+    {
+     "say": "Just by chatting, you can go from finding a model to slicing it and starting the print.",
+     "show": "Just by chatting, you can go from finding a model to slicing and printing it."
+    },
+    {
+     "say": "Still, it's nice to keep a human in charge of the final check.",
+     "show": "Still, it's nice to keep a human in charge of the final check."
+    }
+   ],
+   "url": "https://fabscene.com/new/news/prusa-mcp-claude-chatgpt-ai-assistant-3d-printer-control/",
+   "link": {
+    "url": "https://fabscene.com/new/news/prusa-mcp-claude-chatgpt-ai-assistant-3d-printer-control/",
+    "title": "Prusa、AIとの会話で3Dプリンターを操作できる「Prusa MCP」公開 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "チェコのPrusa Researchは、ClaudeやChatGPTなどのAIアシスタントから3Dプリンターを操作できる公式のMCPサーバー「Prusa MCP」をベータ版として無料で公開している。会話の中で、Printablesでのモデル探しからスライス、印刷の開始、進み具合の確認までを済ませられる。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/11/image-262.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  },
+  {
+   "label": "Meshy 7.5 is now available",
+   "points": [
+    "High detail and light meshes together",
+    "Light mesh gets UVs and normal map",
+    "Better embossed and engraved text"
+   ],
+   "details": [
+    "In a single generation, you get a high detail mesh and a lightweight mesh with about two percent of the faces.",
+    "The lightweight version comes with UVs and a normal map baked from the high detail model.",
+    "Reproduction of embossed and engraved text has also improved."
+   ],
+   "lines": [
+    {
+     "say": "Next, Meshy version seven point five.",
+     "show": "Next, Meshy version 7.5."
+    },
+    {
+     "say": "It can create a high detail model and a lightweight model together in one generation.",
+     "show": "It creates a high detail model and a lightweight one in a single generation."
+    },
+    {
+     "say": "That could save a lot of effort reducing faces in Blender.",
+     "show": "That could save a lot of face-reduction work in Blender."
+    }
+   ],
+   "url": "https://www.meshy.ai/ja/blog/meshy-7-5-launch",
+   "link": {
+    "url": "https://www.meshy.ai/ja/blog/meshy-7-5-launch",
+    "error": "HTTPError",
+    "status": 403
+   }
+  },
+  {
+   "label": "Granite Docling V2 released",
+   "points": [
+    "Turns page images into structured data",
+    "500M and 2B models, Apache 2.0",
+    "Works with vLLM and MLX-VLM"
+   ],
+   "details": [
+    "It converts pages into data that keeps structure such as text, tables, equations, and reading order.",
+    "By the company's measurements, the 500M model processes 18.49 pages per second on a single GPU, while the 2B model focuses on accuracy.",
+    null
+   ],
+   "lines": [
+    {
+     "say": "Now, I B M's document parsing model, Granite Docling version two.",
+     "show": "Now, IBM's document parsing model, Granite Docling V2."
+    },
+    {
+     "say": "It reads page images and picks up tables and equations along with their structure.",
+     "show": "It reads page images, including tables and equations, with their structure."
+    },
+    {
+     "say": "And it's great that you can run it locally.",
+     "show": "And it's great that you can run it locally."
+    }
+   ],
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "link": {
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "site": "huggingface.co",
+    "description": "A Blog post by IBM Granite on Hugging Face",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "Ai2's small LLMs, Olmicro",
+   "points": [
+    "Five models from 275M to 2.7B",
+    "Training data and checkpoints shared",
+    "All models support 64K context"
+   ],
+   "details": [
+    "Five base models were released, so keep in mind that these are base models.",
+    "Training data, code, and 1,707 intermediate checkpoints are also provided.",
+    "The estimated memory for holding 64K context on the 2.7B model is 1.55 gibibytes, smaller than 7.50 gibibytes for an all-attention setup."
+   ],
+   "lines": [
+    {
+     "say": "A I two has released five small language models called Olmicro.",
+     "show": "Ai2 has released five small language models called Olmicro."
+    },
+    {
+     "say": "It's generous of them to share even the training data and intermediate weights.",
+     "show": "It's generous that they share even the training data and intermediate weights."
+    },
+    {
+     "say": "It's also interesting that every one of them handles long context.",
+     "show": "It's also interesting that every model handles long context."
+    }
+   ],
+   "url": "https://huggingface.co/blog/allenai/olmicro",
+   "link": {
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "site": "huggingface.co",
+    "description": "A Blog post by Ai2 on Hugging Face",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "Dual-arm robot AirZero",
+   "points": [
+    "Four independently steered wheels",
+    "Two arms and a lifting mechanism",
+    "Example setup: 7.15M yen with tax"
+   ],
+   "details": [
+    "It can move in any direction without changing which way the body faces.",
+    "This is the price of an example setup with a mobile base, and it's a made-to-order product for research and development.",
+    null
+   ],
+   "lines": [
+    {
+     "say": "Last up, a robot from Japan. Vstone has started taking orders for AirZero.",
+     "show": "Last up, a robot from Japan. Vstone has started taking orders for AirZero."
+    },
+    {
+     "say": "Its four wheels steer independently, so it can move in every direction.",
+     "show": "Its four wheels steer independently, so it can move in every direction."
+    },
+    {
+     "say": "A design that doesn't insist on two legs feels refreshing.",
+     "show": "A design that doesn't insist on two legs feels refreshing."
+    }
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000116.000038478.html",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000116.000038478.html",
+    "title": "【フィジカルAI対応】上半身はヒューマノイド、足元は4輪独立ステアリング。双腕ロボット「AirZero（エアゼロ）」販売開始",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "ヴイストン株式会社のプレスリリース（2026年11月30日 17時00分）【フィジカルAI対応】上半身はヒューマノイド、足元は4輪独立ステアリング。双腕ロボット「AirZero（エアゼロ）」販売開始",
+    "image": "https://prcdn.freetls.fastly.net/release_image/38478/116/38478-116-b09979e94a66c5c67053004774785bc3-3200x2400.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-01",
+ "lang": "en",
+ "seconds": 89.65,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.08,
+   "show": "Good morning, and welcome to Mono Radio. It's Tuesday, December 1.",
+   "part": 0
+  },
+  {
+   "start": 5.33,
+   "end": 8.957,
+   "show": "Today we have five stories from the worlds of AI and 3D.",
+   "part": 0
+  },
+  {
+   "start": 10.007,
+   "end": 13.164,
+   "show": "First up, Prusa has released its official MCP.",
+   "part": 1
+  },
+  {
+   "start": 13.414,
+   "end": 18.342,
+   "show": "Just by chatting, you can go from finding a model to slicing and printing it.",
+   "part": 1
+  },
+  {
+   "start": 18.592,
+   "end": 22.24,
+   "show": "Still, it's nice to keep a human in charge of the final check.",
+   "part": 1
+  },
+  {
+   "start": 23.29,
+   "end": 25.658,
+   "show": "Next, Meshy version 7.5.",
+   "part": 2
+  },
+  {
+   "start": 25.908,
+   "end": 30.9,
+   "show": "It creates a high detail model and a lightweight one in a single generation.",
+   "part": 2
+  },
+  {
+   "start": 31.15,
+   "end": 34.542,
+   "show": "That could save a lot of face-reduction work in Blender.",
+   "part": 2
+  },
+  {
+   "start": 35.592,
+   "end": 39.901,
+   "show": "Now, IBM's document parsing model, Granite Docling V2.",
+   "part": 3
+  },
+  {
+   "start": 40.151,
+   "end": 44.93,
+   "show": "It reads page images, including tables and equations, with their structure.",
+   "part": 3
+  },
+  {
+   "start": 45.18,
+   "end": 47.313,
+   "show": "And it's great that you can run it locally.",
+   "part": 3
+  },
+  {
+   "start": 48.363,
+   "end": 52.182,
+   "show": "Ai2 has released five small language models called Olmicro.",
+   "part": 4
+  },
+  {
+   "start": 52.432,
+   "end": 56.805,
+   "show": "It's generous that they share even the training data and intermediate weights.",
+   "part": 4
+  },
+  {
+   "start": 57.055,
+   "end": 60.725,
+   "show": "It's also interesting that every model handles long context.",
+   "part": 4
+  },
+  {
+   "start": 61.775,
+   "end": 66.937,
+   "show": "Last up, a robot from Japan. Vstone has started taking orders for AirZero.",
+   "part": 5
+  },
+  {
+   "start": 67.187,
+   "end": 71.006,
+   "show": "Its four wheels steer independently, so it can move in every direction.",
+   "part": 5
+  },
+  {
+   "start": 71.256,
+   "end": 74.605,
+   "show": "A design that doesn't insist on two legs feels refreshing.",
+   "part": 5
+  },
+  {
+   "start": 75.655,
+   "end": 85.021,
+   "show": "Our highlights today are Prusa's MCP and Meshy 7.5. The path from a model to a real object keeps getting more connected.",
+   "part": 6
+  },
+  {
+   "start": 85.271,
+   "end": 87.596,
+   "show": "That's Mono Radio. See you tomorrow!",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.007
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.007,
+   "end": 23.29
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 23.29,
+   "end": 35.592
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 35.592,
+   "end": 48.363
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 48.363,
+   "end": 61.775
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 61.775,
+   "end": 75.655
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 75.655,
+   "end": 89.646
+  }
+ ],
+ "made_at": "2026-12-01T06:12:49"
+}

@@ -1,0 +1,379 @@
+{
+ "title": "写真から3Dへ！Molmo 3と工具収納スキル",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。12月5日土曜日です。",
+   "show": "おはようございます、ものラジオです。12月5日土曜日です。"
+  },
+  {
+   "say": "今日は五本、エーアイとスリーディーの話題をお届けします。",
+   "show": "今日は5本、AIと3Dの話題をお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Qwen4初のオープンモデル",
+   "points": [
+    "Apache 2.0で公開",
+    "100万トークンの文脈に対応",
+    "活性部分は約3.8B"
+   ],
+   "url": "https://huggingface.co/blog/qwen4",
+   "lines": [
+    {
+     "say": "まずは、クウェンフォー初のオープンウェイトモデルです。",
+     "show": "まずは、Qwen4初のオープンウェイトモデルです。"
+    },
+    {
+     "say": "文字と画像と動画を入力できて、アパッチにてんゼロで公開されました。",
+     "show": "文字と画像と動画を入力できて、Apache 2.0で公開されました。"
+    },
+    {
+     "say": "百万トークンの文脈にも対応しています。",
+     "show": "100万トークンの文脈にも対応しています。"
+    }
+   ],
+   "details": [
+    "テキスト・画像・動画を入力できるMoEモデルが、Apache 2.0で公開されました。",
+    "GGUFやFP8などの配布と、llama.cpp、vLLM、MLXなどの対応が初日から用意されました。",
+    "主要部分は約35Bですが、追加の埋め込みを含めると総規模は約56Bです。活性数だけで必要メモリは決まりません。"
+   ],
+   "link": {
+    "url": "https://huggingface.co/blog/qwen4",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "site": "huggingface.co",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+    "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "Molmo 3が3D位置を推定",
+   "points": [
+    "距離・面の向き・3D位置",
+    "点・マスク・3D枠で指示",
+    "Depth-Evalで83.0%"
+   ],
+   "url": "https://allenai.org/blog/molmo3",
+   "lines": [
+    {
+     "say": "続いて、エーアイツーのモルモスリーです。",
+     "show": "続いて、Ai2のMolmo 3です。"
+    },
+    {
+     "say": "画像から距離や面の向き、スリーディー位置まで推定します。",
+     "show": "画像から距離や面の向き、3D位置まで推定します。"
+    },
+    {
+     "say": "言葉で指定したものを点や箱で示せるのが面白いです。",
+     "show": "言葉で指定したものを点や箱で示せるのが面白いです。"
+    }
+   ],
+   "details": [
+    "4Bと8Bの視覚言語モデルで、複数視点の対応点や奥行きも推定できます。",
+    "自然言語で指定した対象を、点・マスク・3Dバウンディングボックスで示します。",
+    "8B版が83.0%、Gemini 4 Argonが62.0%でした。評価は開発元によるものです。"
+   ],
+   "link": {
+    "url": "https://allenai.org/blog/molmo3",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model  | Ai2",
+    "site": "allenai.org",
+    "description": "Molmo 3 is an open vision-language model family combining 3D perception, visual grounding, and spatial and embodied reasoning with general image and video understanding, with 4B and 8B weights, traini",
+    "image": "https://www.datocms-assets.com/64837/1796287726-image4.png",
+    "icon": "https://allenai.org/icon.png?56c26b049606f4e5"
+   }
+  },
+  {
+   "label": "FreeCAD 26.3公開",
+   "points": [
+    "体積・質量・重心パネル",
+    "バックグラウンド再計算",
+    "傾斜面で3+2軸加工"
+   ],
+   "url": "https://www.freecad.org/news/freecad-26-3-is-out/",
+   "lines": [
+    {
+     "say": "キャドからは、フリーキャドにじゅうろくてんさんです。",
+     "show": "CADからは、FreeCAD 26.3です。"
+    },
+    {
+     "say": "体積や質量、重心を出すパネルが入りました。",
+     "show": "体積や質量、重心を出すパネルが入りました。"
+    },
+    {
+     "say": "傾斜面での多軸加工にも対応です。",
+     "show": "傾斜面での多軸加工にも対応です。"
+    }
+   ],
+   "details": [
+    "体積・質量・重心・慣性を表示する新パネルが追加されました。",
+    "複数文書の並行編集にも対応し、年3回のリリース周期に移行した最初の版です。",
+    "CAMが傾斜平面での3+2軸加工に対応しました。Sketcherには文字ツールも入りました。"
+   ],
+   "link": {
+    "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+    "title": "Release FreeCAD 26.3 · FreeCAD/FreeCAD",
+    "site": "GitHub",
+    "description": "🎉 FreeCAD 26.3 is out!\nThis is the first release on our new schedule of three releases per year with calendar-based version numbers, so 26.3 follows 1.1: nothing was skipped and nothing was renamed...",
+    "image": "https://opengraph.githubassets.com/3aaf91ec2d30716006ee14e81b2420c4bb5a8c5470727170f504d71d1fe9690b/FreeCAD/FreeCAD/releases/tag/26.3",
+    "icon": null,
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://www.freecad.org/news/freecad-26-3-is-out/",
+    "title": "FreeCAD 26.3 is out!",
+    "site": "FreeCAD",
+    "description": "We’ve just released FreeCAD 26.3 with numerous new features, quality-of-life improvements, and fixes.\nThis is the first release on our new schedule of three releases per year with calendar-based versi",
+    "image": null,
+    "icon": "https://www.freecad.org/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "写真から工具の収納を生成",
+   "points": [
+    "紙の上で撮影して実寸化",
+    "OpenSCADでSTL出力",
+    "SVG/DXF出力にも対応"
+   ],
+   "url": "https://github.com/aaldrich29/gridfinity-workshop#example-photo-to-printed-bin",
+   "lines": [
+    {
+     "say": "次は、工具の写真から収納を作るクロードのスキルです。",
+     "show": "次は、工具の写真から収納を作るClaudeのスキルです。"
+    },
+    {
+     "say": "紙の上で撮った写真から、実寸の輪郭を取り出します。",
+     "show": "紙の上で撮った写真から、実寸の輪郭を取り出します。"
+    },
+    {
+     "say": "そこからグリッドフィニティの収納を作って、エスティーエルを出します。",
+     "show": "そこからGridfinityの収納を作って、STLを出します。"
+    }
+   ],
+   "details": [
+    "目印を印刷した紙の上に工具を置いて撮影すると、遠近の歪みを補正し実寸の輪郭を抽出します。",
+    "Claudeが配置や指を入れるくぼみを判断し、Gridfinity規格の収納を生成してSTLを出力します。",
+    "実寸の紙による嵌合確認にも対応します。実物との嵌合は事前確認が必要です。"
+   ],
+   "link": {
+    "url": "https://github.com/aaldrich29/gridfinity-workshop#example-photo-to-printed-bin",
+    "title": "GitHub - aaldrich29/gridfinity-workshop: Claude skill + Claude Code plugin: design Gridfinity bins, baseplates and custom tool bins traced from a photo (OpenSCA",
+    "site": "GitHub",
+    "description": "Claude skill + Claude Code plugin: design Gridfinity bins, baseplates and custom tool bins traced from a photo (OpenSCAD) - aaldrich29/gridfinity-workshop",
+    "image": "https://opengraph.githubassets.com/dd91df8b9da9d3196d717f8e6b8e783367fc471be59f6568ba8de7bd1f795e3a/aaldrich29/gridfinity-workshop",
+    "icon": null
+   }
+  },
+  {
+   "label": "ロボット関節RMD-X V4.1",
+   "points": [
+    "5機種を国内発売",
+    "デイジーチェーン接続",
+    "最小機は税込54,670円"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000255.000064534.html",
+   "lines": [
+    {
+     "say": "最後は、スイッチサイエンスのロボット関節用モジュールです。",
+     "show": "最後は、スイッチサイエンスのロボット関節用モジュールです。"
+    },
+    {
+     "say": "アールエムディーエックス ブイよんてんいちが、五機種で国内発売されました。",
+     "show": "RMD-X V4.1が、5機種で国内発売されました。"
+    },
+    {
+     "say": "最小モデルは税込ごまんよんせんろっぴゃくななじゅう円です。",
+     "show": "最小モデルは税込54,670円です。"
+    }
+   ],
+   "details": [
+    "モーター、減速機、駆動回路、デュアルエンコーダを統合した新シリーズです。",
+    "前後両面からの固定やPIDの自動調整にも対応します。",
+    "最小モデルは直径55mm・330g・ピークトルク11N·mです。ピークトルクは連続定格ではありません。"
+   ],
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000255.000064534.html",
+    "title": "スイッチサイエンス 、 MyActuatorのロボット向け統合型アクチュエータ「RMD-X」の最新シリーズ「V4.1」を販売開始",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社スイッチサイエンスのプレスリリース（2026年12月3日 16時57分）スイッチサイエンス 、 MyActuatorのロボット向け統合型アクチュエータ「RMD-X」の最新シリーズ「V4.1」を販売開始",
+    "image": "https://prcdn.freetls.fastly.net/release_image/64534/255/64534-255-8776822732af5268916e83a01c1639bf-1600x900.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、モルモスリーとグリッドフィニティのスキルです。写真から実世界をつかんで、キャドへつなぐ流れが面白いですね。",
+   "show": "今日の注目は、Molmo 3とGridfinityのスキルです。写真から実世界をつかんで、CADへつなぐ流れが面白いですね。"
+  },
+  {
+   "say": "以上、ものラジオでした。",
+   "show": "以上、ものラジオでした。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-05",
+ "lang": "ja",
+ "seconds": 84.4,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.88,
+   "show": "おはようございます、ものラジオです。12月5日土曜日です。",
+   "part": 0
+  },
+  {
+   "start": 5.13,
+   "end": 8.69,
+   "show": "今日は5本、AIと3Dの話題をお届けします。",
+   "part": 0
+  },
+  {
+   "start": 9.74,
+   "end": 12.906,
+   "show": "まずは、Qwen4初のオープンウェイトモデルです。",
+   "part": 1
+  },
+  {
+   "start": 13.156,
+   "end": 17.959,
+   "show": "文字と画像と動画を入力できて、Apache 2.0で公開されました。",
+   "part": 1
+  },
+  {
+   "start": 18.209,
+   "end": 21.003,
+   "show": "100万トークンの文脈にも対応しています。",
+   "part": 1
+  },
+  {
+   "start": 22.053,
+   "end": 24.684,
+   "show": "続いて、Ai2のMolmo 3です。",
+   "part": 2
+  },
+  {
+   "start": 24.934,
+   "end": 28.796,
+   "show": "画像から距離や面の向き、3D位置まで推定します。",
+   "part": 2
+  },
+  {
+   "start": 29.046,
+   "end": 32.711,
+   "show": "言葉で指定したものを点や箱で示せるのが面白いです。",
+   "part": 2
+  },
+  {
+   "start": 33.761,
+   "end": 36.706,
+   "show": "CADからは、FreeCAD 26.3です。",
+   "part": 3
+  },
+  {
+   "start": 36.956,
+   "end": 40.4,
+   "show": "体積や質量、重心を出すパネルが入りました。",
+   "part": 3
+  },
+  {
+   "start": 40.65,
+   "end": 43.223,
+   "show": "傾斜面での多軸加工にも対応です。",
+   "part": 3
+  },
+  {
+   "start": 44.273,
+   "end": 48.089,
+   "show": "次は、工具の写真から収納を作るClaudeのスキルです。",
+   "part": 4
+  },
+  {
+   "start": 48.339,
+   "end": 52.201,
+   "show": "紙の上で撮った写真から、実寸の輪郭を取り出します。",
+   "part": 4
+  },
+  {
+   "start": 52.451,
+   "end": 56.638,
+   "show": "そこからGridfinityの収納を作って、STLを出します。",
+   "part": 4
+  },
+  {
+   "start": 57.688,
+   "end": 61.457,
+   "show": "最後は、スイッチサイエンスのロボット関節用モジュールです。",
+   "part": 5
+  },
+  {
+   "start": 61.707,
+   "end": 66.835,
+   "show": "RMD-X V4.1が、5機種で国内発売されました。",
+   "part": 5
+  },
+  {
+   "start": 67.085,
+   "end": 70.877,
+   "show": "最小モデルは税込54,670円です。",
+   "part": 5
+  },
+  {
+   "start": 71.927,
+   "end": 80.271,
+   "show": "今日の注目は、Molmo 3とGridfinityのスキルです。写真から実世界をつかんで、CADへつなぐ流れが面白いですね。",
+   "part": 6
+  },
+  {
+   "start": 80.521,
+   "end": 82.351,
+   "show": "以上、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.74
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.74,
+   "end": 22.053
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 22.053,
+   "end": 33.761
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 33.761,
+   "end": 44.273
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 44.273,
+   "end": 57.688
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 57.688,
+   "end": 71.927
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 71.927,
+   "end": 84.401
+  }
+ ],
+ "made_at": "2026-12-05T06:12:11"
+}
